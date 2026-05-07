@@ -1,0 +1,1122 @@
+2026-05-05 19:54:54.266 | INFO     | __main__:run:433 - ==================================================
+2026-05-05 19:54:54.269 | INFO     | __main__:run:434 - 开始数据要素资讯采集任务
+2026-05-05 19:54:54.269 | INFO     | __main__:run:435 - 时间: 2026-05-05T19:54:54.269353
+2026-05-05 19:54:54.269 | INFO     | __main__:run:436 - ==================================================
+2026-05-05 19:54:54.270 | INFO     | __main__:crawl_policy_sources:158 - 开始采集政策法规类资讯...
+2026-05-05 19:54:57.871 | INFO     | __main__:_make_request:63 - 正在请求: https://www.nda.gov.cn/search?q=%E6%95%B0%E6%8D%AE%E4%BA%8C%E5%8D%81%E6%9D%A1
+2026-05-05 19:54:58.247 | WARNING  | __main__:_make_request:68 - 请求失败: https://www.nda.gov.cn/search?q=%E6%95%B0%E6%8D%AE%E4%BA%8C%E5%8D%81%E6%9D%A1, 错误: 404 Client Error: Not Found for url: https://www.nda.gov.cn/search?q=%E6%95%B0%E6%8D%AE%E4%BA%8C%E5%8D%81%E6%9D%A1
+2026-05-05 19:55:02.252 | INFO     | __main__:_make_request:63 - 正在请求: https://www.nda.gov.cn/search?q=%E6%95%B0%E6%8D%AE%E4%BA%8C%E5%8D%81%E6%9D%A1
+2026-05-05 19:55:02.453 | WARNING  | __main__:_make_request:68 - 请求失败: https://www.nda.gov.cn/search?q=%E6%95%B0%E6%8D%AE%E4%BA%8C%E5%8D%81%E6%9D%A1, 错误: 404 Client Error: Not Found for url: https://www.nda.gov.cn/search?q=%E6%95%B0%E6%8D%AE%E4%BA%8C%E5%8D%81%E6%9D%A1
+2026-05-05 19:55:06.454 | INFO     | __main__:_make_request:63 - 正在请求: https://www.nda.gov.cn/search?q=%E6%95%B0%E6%8D%AE%E4%BA%8C%E5%8D%81%E6%9D%A1
+2026-05-05 19:55:06.715 | WARNING  | __main__:_make_request:68 - 请求失败: https://www.nda.gov.cn/search?q=%E6%95%B0%E6%8D%AE%E4%BA%8C%E5%8D%81%E6%9D%A1, 错误: 404 Client Error: Not Found for url: https://www.nda.gov.cn/search?q=%E6%95%B0%E6%8D%AE%E4%BA%8C%E5%8D%81%E6%9D%A1
+2026-05-05 19:55:10.729 | INFO     | __main__:_make_request:63 - 正在请求: https://www.nda.gov.cn/search?q=%E6%95%B0%E6%8D%AE%E4%BA%8C%E5%8D%81%E6%9D%A1
+2026-05-05 19:55:11.061 | WARNING  | __main__:_make_request:68 - 请求失败: https://www.nda.gov.cn/search?q=%E6%95%B0%E6%8D%AE%E4%BA%8C%E5%8D%81%E6%9D%A1, 错误: 404 Client Error: Not Found for url: https://www.nda.gov.cn/search?q=%E6%95%B0%E6%8D%AE%E4%BA%8C%E5%8D%81%E6%9D%A1
+2026-05-05 19:55:11.061 | INFO     | __main__:_make_request:63 - 正在请求: https://www.nda.gov.cn/search?keyword=%E6%95%B0%E6%8D%AE%E4%BA%8C%E5%8D%81%E6%9D%A1
+2026-05-05 19:55:11.373 | WARNING  | __main__:_make_request:68 - 请求失败: https://www.nda.gov.cn/search?keyword=%E6%95%B0%E6%8D%AE%E4%BA%8C%E5%8D%81%E6%9D%A1, 错误: 404 Client Error: Not Found for url: https://www.nda.gov.cn/search?keyword=%E6%95%B0%E6%8D%AE%E4%BA%8C%E5%8D%81%E6%9D%A1
+2026-05-05 19:55:15.373 | INFO     | __main__:_make_request:63 - 正在请求: https://www.nda.gov.cn/search?keyword=%E6%95%B0%E6%8D%AE%E4%BA%8C%E5%8D%81%E6%9D%A1
+2026-05-05 19:55:15.712 | WARNING  | __main__:_make_request:68 - 请求失败: https://www.nda.gov.cn/search?keyword=%E6%95%B0%E6%8D%AE%E4%BA%8C%E5%8D%81%E6%9D%A1, 错误: 404 Client Error: Not Found for url: https://www.nda.gov.cn/search?keyword=%E6%95%B0%E6%8D%AE%E4%BA%8C%E5%8D%81%E6%9D%A1
+2026-05-05 19:55:19.728 | INFO     | __main__:_make_request:63 - 正在请求: https://www.nda.gov.cn/search?keyword=%E6%95%B0%E6%8D%AE%E4%BA%8C%E5%8D%81%E6%9D%A1
+2026-05-05 19:55:19.908 | WARNING  | __main__:_make_request:68 - 请求失败: https://www.nda.gov.cn/search?keyword=%E6%95%B0%E6%8D%AE%E4%BA%8C%E5%8D%81%E6%9D%A1, 错误: 404 Client Error: Not Found for url: https://www.nda.gov.cn/search?keyword=%E6%95%B0%E6%8D%AE%E4%BA%8C%E5%8D%81%E6%9D%A1
+2026-05-05 19:55:23.910 | INFO     | __main__:_make_request:63 - 正在请求: https://www.nda.gov.cn/search?keyword=%E6%95%B0%E6%8D%AE%E4%BA%8C%E5%8D%81%E6%9D%A1
+2026-05-05 19:55:24.211 | WARNING  | __main__:_make_request:68 - 请求失败: https://www.nda.gov.cn/search?keyword=%E6%95%B0%E6%8D%AE%E4%BA%8C%E5%8D%81%E6%9D%A1, 错误: 404 Client Error: Not Found for url: https://www.nda.gov.cn/search?keyword=%E6%95%B0%E6%8D%AE%E4%BA%8C%E5%8D%81%E6%9D%A1
+2026-05-05 19:55:24.211 | INFO     | __main__:_make_request:63 - 正在请求: https://www.nda.gov.cn/s?q=%E6%95%B0%E6%8D%AE%E4%BA%8C%E5%8D%81%E6%9D%A1
+2026-05-05 19:55:24.507 | WARNING  | __main__:_make_request:68 - 请求失败: https://www.nda.gov.cn/s?q=%E6%95%B0%E6%8D%AE%E4%BA%8C%E5%8D%81%E6%9D%A1, 错误: 404 Client Error: Not Found for url: https://www.nda.gov.cn/s?q=%E6%95%B0%E6%8D%AE%E4%BA%8C%E5%8D%81%E6%9D%A1
+2026-05-05 19:55:28.513 | INFO     | __main__:_make_request:63 - 正在请求: https://www.nda.gov.cn/s?q=%E6%95%B0%E6%8D%AE%E4%BA%8C%E5%8D%81%E6%9D%A1
+2026-05-05 19:55:29.035 | WARNING  | __main__:_make_request:68 - 请求失败: https://www.nda.gov.cn/s?q=%E6%95%B0%E6%8D%AE%E4%BA%8C%E5%8D%81%E6%9D%A1, 错误: 404 Client Error: Not Found for url: https://www.nda.gov.cn/s?q=%E6%95%B0%E6%8D%AE%E4%BA%8C%E5%8D%81%E6%9D%A1
+2026-05-05 19:55:33.039 | INFO     | __main__:_make_request:63 - 正在请求: https://www.nda.gov.cn/s?q=%E6%95%B0%E6%8D%AE%E4%BA%8C%E5%8D%81%E6%9D%A1
+2026-05-05 19:55:33.273 | WARNING  | __main__:_make_request:68 - 请求失败: https://www.nda.gov.cn/s?q=%E6%95%B0%E6%8D%AE%E4%BA%8C%E5%8D%81%E6%9D%A1, 错误: 404 Client Error: Not Found for url: https://www.nda.gov.cn/s?q=%E6%95%B0%E6%8D%AE%E4%BA%8C%E5%8D%81%E6%9D%A1
+2026-05-05 19:55:37.278 | INFO     | __main__:_make_request:63 - 正在请求: https://www.nda.gov.cn/s?q=%E6%95%B0%E6%8D%AE%E4%BA%8C%E5%8D%81%E6%9D%A1
+2026-05-05 19:55:37.519 | WARNING  | __main__:_make_request:68 - 请求失败: https://www.nda.gov.cn/s?q=%E6%95%B0%E6%8D%AE%E4%BA%8C%E5%8D%81%E6%9D%A1, 错误: 404 Client Error: Not Found for url: https://www.nda.gov.cn/s?q=%E6%95%B0%E6%8D%AE%E4%BA%8C%E5%8D%81%E6%9D%A1
+2026-05-05 19:55:37.520 | INFO     | __main__:_make_request:63 - 正在请求: https://www.nda.gov.cn/s/%E6%95%B0%E6%8D%AE%E4%BA%8C%E5%8D%81%E6%9D%A1
+2026-05-05 19:55:37.792 | WARNING  | __main__:_make_request:68 - 请求失败: https://www.nda.gov.cn/s/%E6%95%B0%E6%8D%AE%E4%BA%8C%E5%8D%81%E6%9D%A1, 错误: 404 Client Error: Not Found for url: https://www.nda.gov.cn/s/%E6%95%B0%E6%8D%AE%E4%BA%8C%E5%8D%81%E6%9D%A1
+2026-05-05 19:55:41.806 | INFO     | __main__:_make_request:63 - 正在请求: https://www.nda.gov.cn/s/%E6%95%B0%E6%8D%AE%E4%BA%8C%E5%8D%81%E6%9D%A1
+2026-05-05 19:55:42.097 | WARNING  | __main__:_make_request:68 - 请求失败: https://www.nda.gov.cn/s/%E6%95%B0%E6%8D%AE%E4%BA%8C%E5%8D%81%E6%9D%A1, 错误: 404 Client Error: Not Found for url: https://www.nda.gov.cn/s/%E6%95%B0%E6%8D%AE%E4%BA%8C%E5%8D%81%E6%9D%A1
+2026-05-05 19:55:46.111 | INFO     | __main__:_make_request:63 - 正在请求: https://www.nda.gov.cn/s/%E6%95%B0%E6%8D%AE%E4%BA%8C%E5%8D%81%E6%9D%A1
+2026-05-05 19:55:46.309 | WARNING  | __main__:_make_request:68 - 请求失败: https://www.nda.gov.cn/s/%E6%95%B0%E6%8D%AE%E4%BA%8C%E5%8D%81%E6%9D%A1, 错误: 404 Client Error: Not Found for url: https://www.nda.gov.cn/s/%E6%95%B0%E6%8D%AE%E4%BA%8C%E5%8D%81%E6%9D%A1
+2026-05-05 19:55:50.310 | INFO     | __main__:_make_request:63 - 正在请求: https://www.nda.gov.cn/s/%E6%95%B0%E6%8D%AE%E4%BA%8C%E5%8D%81%E6%9D%A1
+2026-05-05 19:55:50.593 | WARNING  | __main__:_make_request:68 - 请求失败: https://www.nda.gov.cn/s/%E6%95%B0%E6%8D%AE%E4%BA%8C%E5%8D%81%E6%9D%A1, 错误: 404 Client Error: Not Found for url: https://www.nda.gov.cn/s/%E6%95%B0%E6%8D%AE%E4%BA%8C%E5%8D%81%E6%9D%A1
+2026-05-05 19:55:50.593 | INFO     | __main__:_make_request:63 - 正在请求: https://www.nda.gov.cn/?s=%E6%95%B0%E6%8D%AE%E4%BA%8C%E5%8D%81%E6%9D%A1
+2026-05-05 19:55:52.664 | INFO     | __main__:_make_request:63 - 正在请求: https://www.nda.gov.cn/news/search?q=%E6%95%B0%E6%8D%AE%E4%BA%8C%E5%8D%81%E6%9D%A1
+2026-05-05 19:55:52.888 | WARNING  | __main__:_make_request:68 - 请求失败: https://www.nda.gov.cn/news/search?q=%E6%95%B0%E6%8D%AE%E4%BA%8C%E5%8D%81%E6%9D%A1, 错误: 404 Client Error: Not Found for url: https://www.nda.gov.cn/news/search?q=%E6%95%B0%E6%8D%AE%E4%BA%8C%E5%8D%81%E6%9D%A1
+2026-05-05 19:55:56.895 | INFO     | __main__:_make_request:63 - 正在请求: https://www.nda.gov.cn/news/search?q=%E6%95%B0%E6%8D%AE%E4%BA%8C%E5%8D%81%E6%9D%A1
+2026-05-05 19:55:57.101 | WARNING  | __main__:_make_request:68 - 请求失败: https://www.nda.gov.cn/news/search?q=%E6%95%B0%E6%8D%AE%E4%BA%8C%E5%8D%81%E6%9D%A1, 错误: 404 Client Error: Not Found for url: https://www.nda.gov.cn/news/search?q=%E6%95%B0%E6%8D%AE%E4%BA%8C%E5%8D%81%E6%9D%A1
+2026-05-05 19:56:01.112 | INFO     | __main__:_make_request:63 - 正在请求: https://www.nda.gov.cn/news/search?q=%E6%95%B0%E6%8D%AE%E4%BA%8C%E5%8D%81%E6%9D%A1
+2026-05-05 19:56:01.273 | WARNING  | __main__:_make_request:68 - 请求失败: https://www.nda.gov.cn/news/search?q=%E6%95%B0%E6%8D%AE%E4%BA%8C%E5%8D%81%E6%9D%A1, 错误: 404 Client Error: Not Found for url: https://www.nda.gov.cn/news/search?q=%E6%95%B0%E6%8D%AE%E4%BA%8C%E5%8D%81%E6%9D%A1
+2026-05-05 19:56:05.274 | INFO     | __main__:_make_request:63 - 正在请求: https://www.nda.gov.cn/news/search?q=%E6%95%B0%E6%8D%AE%E4%BA%8C%E5%8D%81%E6%9D%A1
+2026-05-05 19:56:05.607 | WARNING  | __main__:_make_request:68 - 请求失败: https://www.nda.gov.cn/news/search?q=%E6%95%B0%E6%8D%AE%E4%BA%8C%E5%8D%81%E6%9D%A1, 错误: 404 Client Error: Not Found for url: https://www.nda.gov.cn/news/search?q=%E6%95%B0%E6%8D%AE%E4%BA%8C%E5%8D%81%E6%9D%A1
+2026-05-05 19:56:05.608 | INFO     | __main__:_make_request:63 - 正在请求: https://www.nda.gov.cn/search?q=%E6%95%B0%E6%8D%AE%E8%A6%81%E7%B4%A0%C3%97
+2026-05-05 19:56:05.866 | WARNING  | __main__:_make_request:68 - 请求失败: https://www.nda.gov.cn/search?q=%E6%95%B0%E6%8D%AE%E8%A6%81%E7%B4%A0%C3%97, 错误: 404 Client Error: Not Found for url: https://www.nda.gov.cn/search?q=%E6%95%B0%E6%8D%AE%E8%A6%81%E7%B4%A0%C3%97
+2026-05-05 19:56:09.871 | INFO     | __main__:_make_request:63 - 正在请求: https://www.nda.gov.cn/search?q=%E6%95%B0%E6%8D%AE%E8%A6%81%E7%B4%A0%C3%97
+2026-05-05 19:56:10.189 | WARNING  | __main__:_make_request:68 - 请求失败: https://www.nda.gov.cn/search?q=%E6%95%B0%E6%8D%AE%E8%A6%81%E7%B4%A0%C3%97, 错误: 404 Client Error: Not Found for url: https://www.nda.gov.cn/search?q=%E6%95%B0%E6%8D%AE%E8%A6%81%E7%B4%A0%C3%97
+2026-05-05 19:56:14.189 | INFO     | __main__:_make_request:63 - 正在请求: https://www.nda.gov.cn/search?q=%E6%95%B0%E6%8D%AE%E8%A6%81%E7%B4%A0%C3%97
+2026-05-05 19:56:14.497 | WARNING  | __main__:_make_request:68 - 请求失败: https://www.nda.gov.cn/search?q=%E6%95%B0%E6%8D%AE%E8%A6%81%E7%B4%A0%C3%97, 错误: 404 Client Error: Not Found for url: https://www.nda.gov.cn/search?q=%E6%95%B0%E6%8D%AE%E8%A6%81%E7%B4%A0%C3%97
+2026-05-05 19:56:18.506 | INFO     | __main__:_make_request:63 - 正在请求: https://www.nda.gov.cn/search?q=%E6%95%B0%E6%8D%AE%E8%A6%81%E7%B4%A0%C3%97
+2026-05-05 19:56:18.721 | WARNING  | __main__:_make_request:68 - 请求失败: https://www.nda.gov.cn/search?q=%E6%95%B0%E6%8D%AE%E8%A6%81%E7%B4%A0%C3%97, 错误: 404 Client Error: Not Found for url: https://www.nda.gov.cn/search?q=%E6%95%B0%E6%8D%AE%E8%A6%81%E7%B4%A0%C3%97
+2026-05-05 19:56:18.722 | INFO     | __main__:_make_request:63 - 正在请求: https://www.nda.gov.cn/search?keyword=%E6%95%B0%E6%8D%AE%E8%A6%81%E7%B4%A0%C3%97
+2026-05-05 19:56:18.865 | WARNING  | __main__:_make_request:68 - 请求失败: https://www.nda.gov.cn/search?keyword=%E6%95%B0%E6%8D%AE%E8%A6%81%E7%B4%A0%C3%97, 错误: 404 Client Error: Not Found for url: https://www.nda.gov.cn/search?keyword=%E6%95%B0%E6%8D%AE%E8%A6%81%E7%B4%A0%C3%97
+2026-05-05 19:56:22.875 | INFO     | __main__:_make_request:63 - 正在请求: https://www.nda.gov.cn/search?keyword=%E6%95%B0%E6%8D%AE%E8%A6%81%E7%B4%A0%C3%97
+2026-05-05 19:56:23.188 | WARNING  | __main__:_make_request:68 - 请求失败: https://www.nda.gov.cn/search?keyword=%E6%95%B0%E6%8D%AE%E8%A6%81%E7%B4%A0%C3%97, 错误: 404 Client Error: Not Found for url: https://www.nda.gov.cn/search?keyword=%E6%95%B0%E6%8D%AE%E8%A6%81%E7%B4%A0%C3%97
+2026-05-05 19:56:27.200 | INFO     | __main__:_make_request:63 - 正在请求: https://www.nda.gov.cn/search?keyword=%E6%95%B0%E6%8D%AE%E8%A6%81%E7%B4%A0%C3%97
+2026-05-05 19:56:27.407 | WARNING  | __main__:_make_request:68 - 请求失败: https://www.nda.gov.cn/search?keyword=%E6%95%B0%E6%8D%AE%E8%A6%81%E7%B4%A0%C3%97, 错误: 404 Client Error: Not Found for url: https://www.nda.gov.cn/search?keyword=%E6%95%B0%E6%8D%AE%E8%A6%81%E7%B4%A0%C3%97
+2026-05-05 19:56:31.418 | INFO     | __main__:_make_request:63 - 正在请求: https://www.nda.gov.cn/search?keyword=%E6%95%B0%E6%8D%AE%E8%A6%81%E7%B4%A0%C3%97
+2026-05-05 19:56:31.655 | WARNING  | __main__:_make_request:68 - 请求失败: https://www.nda.gov.cn/search?keyword=%E6%95%B0%E6%8D%AE%E8%A6%81%E7%B4%A0%C3%97, 错误: 404 Client Error: Not Found for url: https://www.nda.gov.cn/search?keyword=%E6%95%B0%E6%8D%AE%E8%A6%81%E7%B4%A0%C3%97
+2026-05-05 19:56:31.656 | INFO     | __main__:_make_request:63 - 正在请求: https://www.nda.gov.cn/s?q=%E6%95%B0%E6%8D%AE%E8%A6%81%E7%B4%A0%C3%97
+2026-05-05 19:56:31.892 | WARNING  | __main__:_make_request:68 - 请求失败: https://www.nda.gov.cn/s?q=%E6%95%B0%E6%8D%AE%E8%A6%81%E7%B4%A0%C3%97, 错误: 404 Client Error: Not Found for url: https://www.nda.gov.cn/s?q=%E6%95%B0%E6%8D%AE%E8%A6%81%E7%B4%A0%C3%97
+2026-05-05 19:56:35.905 | INFO     | __main__:_make_request:63 - 正在请求: https://www.nda.gov.cn/s?q=%E6%95%B0%E6%8D%AE%E8%A6%81%E7%B4%A0%C3%97
+2026-05-05 19:56:36.352 | WARNING  | __main__:_make_request:68 - 请求失败: https://www.nda.gov.cn/s?q=%E6%95%B0%E6%8D%AE%E8%A6%81%E7%B4%A0%C3%97, 错误: 404 Client Error: Not Found for url: https://www.nda.gov.cn/s?q=%E6%95%B0%E6%8D%AE%E8%A6%81%E7%B4%A0%C3%97
+2026-05-05 19:56:40.361 | INFO     | __main__:_make_request:63 - 正在请求: https://www.nda.gov.cn/s?q=%E6%95%B0%E6%8D%AE%E8%A6%81%E7%B4%A0%C3%97
+2026-05-05 19:56:40.542 | WARNING  | __main__:_make_request:68 - 请求失败: https://www.nda.gov.cn/s?q=%E6%95%B0%E6%8D%AE%E8%A6%81%E7%B4%A0%C3%97, 错误: 404 Client Error: Not Found for url: https://www.nda.gov.cn/s?q=%E6%95%B0%E6%8D%AE%E8%A6%81%E7%B4%A0%C3%97
+2026-05-05 19:56:44.557 | INFO     | __main__:_make_request:63 - 正在请求: https://www.nda.gov.cn/s?q=%E6%95%B0%E6%8D%AE%E8%A6%81%E7%B4%A0%C3%97
+2026-05-05 19:56:44.777 | WARNING  | __main__:_make_request:68 - 请求失败: https://www.nda.gov.cn/s?q=%E6%95%B0%E6%8D%AE%E8%A6%81%E7%B4%A0%C3%97, 错误: 404 Client Error: Not Found for url: https://www.nda.gov.cn/s?q=%E6%95%B0%E6%8D%AE%E8%A6%81%E7%B4%A0%C3%97
+2026-05-05 19:56:44.777 | INFO     | __main__:_make_request:63 - 正在请求: https://www.nda.gov.cn/s/%E6%95%B0%E6%8D%AE%E8%A6%81%E7%B4%A0%C3%97
+2026-05-05 19:56:45.031 | WARNING  | __main__:_make_request:68 - 请求失败: https://www.nda.gov.cn/s/%E6%95%B0%E6%8D%AE%E8%A6%81%E7%B4%A0%C3%97, 错误: 404 Client Error: Not Found for url: https://www.nda.gov.cn/s/%E6%95%B0%E6%8D%AE%E8%A6%81%E7%B4%A0%C3%97
+2026-05-05 19:56:49.040 | INFO     | __main__:_make_request:63 - 正在请求: https://www.nda.gov.cn/s/%E6%95%B0%E6%8D%AE%E8%A6%81%E7%B4%A0%C3%97
+2026-05-05 19:56:49.449 | WARNING  | __main__:_make_request:68 - 请求失败: https://www.nda.gov.cn/s/%E6%95%B0%E6%8D%AE%E8%A6%81%E7%B4%A0%C3%97, 错误: 404 Client Error: Not Found for url: https://www.nda.gov.cn/s/%E6%95%B0%E6%8D%AE%E8%A6%81%E7%B4%A0%C3%97
+2026-05-05 19:56:53.453 | INFO     | __main__:_make_request:63 - 正在请求: https://www.nda.gov.cn/s/%E6%95%B0%E6%8D%AE%E8%A6%81%E7%B4%A0%C3%97
+2026-05-05 19:56:53.574 | WARNING  | __main__:_make_request:68 - 请求失败: https://www.nda.gov.cn/s/%E6%95%B0%E6%8D%AE%E8%A6%81%E7%B4%A0%C3%97, 错误: 404 Client Error: Not Found for url: https://www.nda.gov.cn/s/%E6%95%B0%E6%8D%AE%E8%A6%81%E7%B4%A0%C3%97
+2026-05-05 19:56:57.577 | INFO     | __main__:_make_request:63 - 正在请求: https://www.nda.gov.cn/s/%E6%95%B0%E6%8D%AE%E8%A6%81%E7%B4%A0%C3%97
+2026-05-05 19:56:57.741 | WARNING  | __main__:_make_request:68 - 请求失败: https://www.nda.gov.cn/s/%E6%95%B0%E6%8D%AE%E8%A6%81%E7%B4%A0%C3%97, 错误: 404 Client Error: Not Found for url: https://www.nda.gov.cn/s/%E6%95%B0%E6%8D%AE%E8%A6%81%E7%B4%A0%C3%97
+2026-05-05 19:56:57.742 | INFO     | __main__:_make_request:63 - 正在请求: https://www.nda.gov.cn/?s=%E6%95%B0%E6%8D%AE%E8%A6%81%E7%B4%A0%C3%97
+2026-05-05 19:56:59.870 | INFO     | __main__:_make_request:63 - 正在请求: https://www.nda.gov.cn/news/search?q=%E6%95%B0%E6%8D%AE%E8%A6%81%E7%B4%A0%C3%97
+2026-05-05 19:57:00.079 | WARNING  | __main__:_make_request:68 - 请求失败: https://www.nda.gov.cn/news/search?q=%E6%95%B0%E6%8D%AE%E8%A6%81%E7%B4%A0%C3%97, 错误: 404 Client Error: Not Found for url: https://www.nda.gov.cn/news/search?q=%E6%95%B0%E6%8D%AE%E8%A6%81%E7%B4%A0%C3%97
+2026-05-05 19:57:04.088 | INFO     | __main__:_make_request:63 - 正在请求: https://www.nda.gov.cn/news/search?q=%E6%95%B0%E6%8D%AE%E8%A6%81%E7%B4%A0%C3%97
+2026-05-05 19:57:04.415 | WARNING  | __main__:_make_request:68 - 请求失败: https://www.nda.gov.cn/news/search?q=%E6%95%B0%E6%8D%AE%E8%A6%81%E7%B4%A0%C3%97, 错误: 404 Client Error: Not Found for url: https://www.nda.gov.cn/news/search?q=%E6%95%B0%E6%8D%AE%E8%A6%81%E7%B4%A0%C3%97
+2026-05-05 19:57:08.419 | INFO     | __main__:_make_request:63 - 正在请求: https://www.nda.gov.cn/news/search?q=%E6%95%B0%E6%8D%AE%E8%A6%81%E7%B4%A0%C3%97
+2026-05-05 19:57:08.764 | WARNING  | __main__:_make_request:68 - 请求失败: https://www.nda.gov.cn/news/search?q=%E6%95%B0%E6%8D%AE%E8%A6%81%E7%B4%A0%C3%97, 错误: 404 Client Error: Not Found for url: https://www.nda.gov.cn/news/search?q=%E6%95%B0%E6%8D%AE%E8%A6%81%E7%B4%A0%C3%97
+2026-05-05 19:57:12.780 | INFO     | __main__:_make_request:63 - 正在请求: https://www.nda.gov.cn/news/search?q=%E6%95%B0%E6%8D%AE%E8%A6%81%E7%B4%A0%C3%97
+2026-05-05 19:57:12.954 | WARNING  | __main__:_make_request:68 - 请求失败: https://www.nda.gov.cn/news/search?q=%E6%95%B0%E6%8D%AE%E8%A6%81%E7%B4%A0%C3%97, 错误: 404 Client Error: Not Found for url: https://www.nda.gov.cn/news/search?q=%E6%95%B0%E6%8D%AE%E8%A6%81%E7%B4%A0%C3%97
+2026-05-05 19:57:12.955 | INFO     | __main__:_make_request:63 - 正在请求: https://www.nda.gov.cn/search?q=%E5%9B%BD%E5%AE%B6%E6%95%B0%E6%8D%AE%E5%B1%80
+2026-05-05 19:57:13.104 | WARNING  | __main__:_make_request:68 - 请求失败: https://www.nda.gov.cn/search?q=%E5%9B%BD%E5%AE%B6%E6%95%B0%E6%8D%AE%E5%B1%80, 错误: 404 Client Error: Not Found for url: https://www.nda.gov.cn/search?q=%E5%9B%BD%E5%AE%B6%E6%95%B0%E6%8D%AE%E5%B1%80
+2026-05-05 19:57:17.115 | INFO     | __main__:_make_request:63 - 正在请求: https://www.nda.gov.cn/search?q=%E5%9B%BD%E5%AE%B6%E6%95%B0%E6%8D%AE%E5%B1%80
+2026-05-05 19:57:17.542 | WARNING  | __main__:_make_request:68 - 请求失败: https://www.nda.gov.cn/search?q=%E5%9B%BD%E5%AE%B6%E6%95%B0%E6%8D%AE%E5%B1%80, 错误: 404 Client Error: Not Found for url: https://www.nda.gov.cn/search?q=%E5%9B%BD%E5%AE%B6%E6%95%B0%E6%8D%AE%E5%B1%80
+2026-05-05 19:57:21.552 | INFO     | __main__:_make_request:63 - 正在请求: https://www.nda.gov.cn/search?q=%E5%9B%BD%E5%AE%B6%E6%95%B0%E6%8D%AE%E5%B1%80
+2026-05-05 19:57:21.774 | WARNING  | __main__:_make_request:68 - 请求失败: https://www.nda.gov.cn/search?q=%E5%9B%BD%E5%AE%B6%E6%95%B0%E6%8D%AE%E5%B1%80, 错误: 404 Client Error: Not Found for url: https://www.nda.gov.cn/search?q=%E5%9B%BD%E5%AE%B6%E6%95%B0%E6%8D%AE%E5%B1%80
+2026-05-05 19:57:25.790 | INFO     | __main__:_make_request:63 - 正在请求: https://www.nda.gov.cn/search?q=%E5%9B%BD%E5%AE%B6%E6%95%B0%E6%8D%AE%E5%B1%80
+2026-05-05 19:57:25.910 | WARNING  | __main__:_make_request:68 - 请求失败: https://www.nda.gov.cn/search?q=%E5%9B%BD%E5%AE%B6%E6%95%B0%E6%8D%AE%E5%B1%80, 错误: 404 Client Error: Not Found for url: https://www.nda.gov.cn/search?q=%E5%9B%BD%E5%AE%B6%E6%95%B0%E6%8D%AE%E5%B1%80
+2026-05-05 19:57:25.911 | INFO     | __main__:_make_request:63 - 正在请求: https://www.nda.gov.cn/search?keyword=%E5%9B%BD%E5%AE%B6%E6%95%B0%E6%8D%AE%E5%B1%80
+2026-05-05 19:57:26.166 | WARNING  | __main__:_make_request:68 - 请求失败: https://www.nda.gov.cn/search?keyword=%E5%9B%BD%E5%AE%B6%E6%95%B0%E6%8D%AE%E5%B1%80, 错误: 404 Client Error: Not Found for url: https://www.nda.gov.cn/search?keyword=%E5%9B%BD%E5%AE%B6%E6%95%B0%E6%8D%AE%E5%B1%80
+2026-05-05 19:57:30.168 | INFO     | __main__:_make_request:63 - 正在请求: https://www.nda.gov.cn/search?keyword=%E5%9B%BD%E5%AE%B6%E6%95%B0%E6%8D%AE%E5%B1%80
+2026-05-05 19:57:30.387 | WARNING  | __main__:_make_request:68 - 请求失败: https://www.nda.gov.cn/search?keyword=%E5%9B%BD%E5%AE%B6%E6%95%B0%E6%8D%AE%E5%B1%80, 错误: 404 Client Error: Not Found for url: https://www.nda.gov.cn/search?keyword=%E5%9B%BD%E5%AE%B6%E6%95%B0%E6%8D%AE%E5%B1%80
+2026-05-05 19:57:34.396 | INFO     | __main__:_make_request:63 - 正在请求: https://www.nda.gov.cn/search?keyword=%E5%9B%BD%E5%AE%B6%E6%95%B0%E6%8D%AE%E5%B1%80
+2026-05-05 19:57:34.729 | WARNING  | __main__:_make_request:68 - 请求失败: https://www.nda.gov.cn/search?keyword=%E5%9B%BD%E5%AE%B6%E6%95%B0%E6%8D%AE%E5%B1%80, 错误: 404 Client Error: Not Found for url: https://www.nda.gov.cn/search?keyword=%E5%9B%BD%E5%AE%B6%E6%95%B0%E6%8D%AE%E5%B1%80
+2026-05-05 19:57:38.734 | INFO     | __main__:_make_request:63 - 正在请求: https://www.nda.gov.cn/search?keyword=%E5%9B%BD%E5%AE%B6%E6%95%B0%E6%8D%AE%E5%B1%80
+2026-05-05 19:57:38.995 | WARNING  | __main__:_make_request:68 - 请求失败: https://www.nda.gov.cn/search?keyword=%E5%9B%BD%E5%AE%B6%E6%95%B0%E6%8D%AE%E5%B1%80, 错误: 404 Client Error: Not Found for url: https://www.nda.gov.cn/search?keyword=%E5%9B%BD%E5%AE%B6%E6%95%B0%E6%8D%AE%E5%B1%80
+2026-05-05 19:57:38.995 | INFO     | __main__:_make_request:63 - 正在请求: https://www.nda.gov.cn/s?q=%E5%9B%BD%E5%AE%B6%E6%95%B0%E6%8D%AE%E5%B1%80
+2026-05-05 19:57:39.169 | WARNING  | __main__:_make_request:68 - 请求失败: https://www.nda.gov.cn/s?q=%E5%9B%BD%E5%AE%B6%E6%95%B0%E6%8D%AE%E5%B1%80, 错误: 404 Client Error: Not Found for url: https://www.nda.gov.cn/s?q=%E5%9B%BD%E5%AE%B6%E6%95%B0%E6%8D%AE%E5%B1%80
+2026-05-05 19:57:43.174 | INFO     | __main__:_make_request:63 - 正在请求: https://www.nda.gov.cn/s?q=%E5%9B%BD%E5%AE%B6%E6%95%B0%E6%8D%AE%E5%B1%80
+2026-05-05 19:57:43.446 | WARNING  | __main__:_make_request:68 - 请求失败: https://www.nda.gov.cn/s?q=%E5%9B%BD%E5%AE%B6%E6%95%B0%E6%8D%AE%E5%B1%80, 错误: 404 Client Error: Not Found for url: https://www.nda.gov.cn/s?q=%E5%9B%BD%E5%AE%B6%E6%95%B0%E6%8D%AE%E5%B1%80
+2026-05-05 19:57:47.449 | INFO     | __main__:_make_request:63 - 正在请求: https://www.nda.gov.cn/s?q=%E5%9B%BD%E5%AE%B6%E6%95%B0%E6%8D%AE%E5%B1%80
+2026-05-05 19:57:47.665 | WARNING  | __main__:_make_request:68 - 请求失败: https://www.nda.gov.cn/s?q=%E5%9B%BD%E5%AE%B6%E6%95%B0%E6%8D%AE%E5%B1%80, 错误: 404 Client Error: Not Found for url: https://www.nda.gov.cn/s?q=%E5%9B%BD%E5%AE%B6%E6%95%B0%E6%8D%AE%E5%B1%80
+2026-05-05 19:57:51.666 | INFO     | __main__:_make_request:63 - 正在请求: https://www.nda.gov.cn/s?q=%E5%9B%BD%E5%AE%B6%E6%95%B0%E6%8D%AE%E5%B1%80
+2026-05-05 19:57:51.870 | WARNING  | __main__:_make_request:68 - 请求失败: https://www.nda.gov.cn/s?q=%E5%9B%BD%E5%AE%B6%E6%95%B0%E6%8D%AE%E5%B1%80, 错误: 404 Client Error: Not Found for url: https://www.nda.gov.cn/s?q=%E5%9B%BD%E5%AE%B6%E6%95%B0%E6%8D%AE%E5%B1%80
+2026-05-05 19:57:51.871 | INFO     | __main__:_make_request:63 - 正在请求: https://www.nda.gov.cn/s/%E5%9B%BD%E5%AE%B6%E6%95%B0%E6%8D%AE%E5%B1%80
+2026-05-05 19:57:52.272 | WARNING  | __main__:_make_request:68 - 请求失败: https://www.nda.gov.cn/s/%E5%9B%BD%E5%AE%B6%E6%95%B0%E6%8D%AE%E5%B1%80, 错误: 404 Client Error: Not Found for url: https://www.nda.gov.cn/s/%E5%9B%BD%E5%AE%B6%E6%95%B0%E6%8D%AE%E5%B1%80
+2026-05-05 19:57:56.285 | INFO     | __main__:_make_request:63 - 正在请求: https://www.nda.gov.cn/s/%E5%9B%BD%E5%AE%B6%E6%95%B0%E6%8D%AE%E5%B1%80
+2026-05-05 19:57:56.844 | WARNING  | __main__:_make_request:68 - 请求失败: https://www.nda.gov.cn/s/%E5%9B%BD%E5%AE%B6%E6%95%B0%E6%8D%AE%E5%B1%80, 错误: 404 Client Error: Not Found for url: https://www.nda.gov.cn/s/%E5%9B%BD%E5%AE%B6%E6%95%B0%E6%8D%AE%E5%B1%80
+2026-05-05 19:58:00.857 | INFO     | __main__:_make_request:63 - 正在请求: https://www.nda.gov.cn/s/%E5%9B%BD%E5%AE%B6%E6%95%B0%E6%8D%AE%E5%B1%80
+2026-05-05 19:58:01.030 | WARNING  | __main__:_make_request:68 - 请求失败: https://www.nda.gov.cn/s/%E5%9B%BD%E5%AE%B6%E6%95%B0%E6%8D%AE%E5%B1%80, 错误: 404 Client Error: Not Found for url: https://www.nda.gov.cn/s/%E5%9B%BD%E5%AE%B6%E6%95%B0%E6%8D%AE%E5%B1%80
+2026-05-05 19:58:05.032 | INFO     | __main__:_make_request:63 - 正在请求: https://www.nda.gov.cn/s/%E5%9B%BD%E5%AE%B6%E6%95%B0%E6%8D%AE%E5%B1%80
+2026-05-05 19:58:05.195 | WARNING  | __main__:_make_request:68 - 请求失败: https://www.nda.gov.cn/s/%E5%9B%BD%E5%AE%B6%E6%95%B0%E6%8D%AE%E5%B1%80, 错误: 404 Client Error: Not Found for url: https://www.nda.gov.cn/s/%E5%9B%BD%E5%AE%B6%E6%95%B0%E6%8D%AE%E5%B1%80
+2026-05-05 19:58:05.195 | INFO     | __main__:_make_request:63 - 正在请求: https://www.nda.gov.cn/?s=%E5%9B%BD%E5%AE%B6%E6%95%B0%E6%8D%AE%E5%B1%80
+2026-05-05 19:58:07.308 | INFO     | __main__:_make_request:63 - 正在请求: https://www.nda.gov.cn/news/search?q=%E5%9B%BD%E5%AE%B6%E6%95%B0%E6%8D%AE%E5%B1%80
+2026-05-05 19:58:07.575 | WARNING  | __main__:_make_request:68 - 请求失败: https://www.nda.gov.cn/news/search?q=%E5%9B%BD%E5%AE%B6%E6%95%B0%E6%8D%AE%E5%B1%80, 错误: 404 Client Error: Not Found for url: https://www.nda.gov.cn/news/search?q=%E5%9B%BD%E5%AE%B6%E6%95%B0%E6%8D%AE%E5%B1%80
+2026-05-05 19:58:11.587 | INFO     | __main__:_make_request:63 - 正在请求: https://www.nda.gov.cn/news/search?q=%E5%9B%BD%E5%AE%B6%E6%95%B0%E6%8D%AE%E5%B1%80
+2026-05-05 19:58:11.857 | WARNING  | __main__:_make_request:68 - 请求失败: https://www.nda.gov.cn/news/search?q=%E5%9B%BD%E5%AE%B6%E6%95%B0%E6%8D%AE%E5%B1%80, 错误: 404 Client Error: Not Found for url: https://www.nda.gov.cn/news/search?q=%E5%9B%BD%E5%AE%B6%E6%95%B0%E6%8D%AE%E5%B1%80
+2026-05-05 19:58:15.869 | INFO     | __main__:_make_request:63 - 正在请求: https://www.nda.gov.cn/news/search?q=%E5%9B%BD%E5%AE%B6%E6%95%B0%E6%8D%AE%E5%B1%80
+2026-05-05 19:58:16.017 | WARNING  | __main__:_make_request:68 - 请求失败: https://www.nda.gov.cn/news/search?q=%E5%9B%BD%E5%AE%B6%E6%95%B0%E6%8D%AE%E5%B1%80, 错误: 404 Client Error: Not Found for url: https://www.nda.gov.cn/news/search?q=%E5%9B%BD%E5%AE%B6%E6%95%B0%E6%8D%AE%E5%B1%80
+2026-05-05 19:58:20.030 | INFO     | __main__:_make_request:63 - 正在请求: https://www.nda.gov.cn/news/search?q=%E5%9B%BD%E5%AE%B6%E6%95%B0%E6%8D%AE%E5%B1%80
+2026-05-05 19:58:20.225 | WARNING  | __main__:_make_request:68 - 请求失败: https://www.nda.gov.cn/news/search?q=%E5%9B%BD%E5%AE%B6%E6%95%B0%E6%8D%AE%E5%B1%80, 错误: 404 Client Error: Not Found for url: https://www.nda.gov.cn/news/search?q=%E5%9B%BD%E5%AE%B6%E6%95%B0%E6%8D%AE%E5%B1%80
+2026-05-05 19:58:20.225 | INFO     | __main__:_make_request:63 - 正在请求: https://www.nda.gov.cn
+2026-05-05 19:58:20.338 | INFO     | __main__:crawl_policy_sources:176 - 从 国家数据局 采集到 0 条政策资讯
+2026-05-05 19:58:25.145 | INFO     | __main__:_make_request:63 - 正在请求: https://www.gov.cn/search?q=%E6%95%B0%E6%8D%AE%E4%BA%8C%E5%8D%81%E6%9D%A1
+2026-05-05 19:58:27.757 | INFO     | __main__:_make_request:63 - 正在请求: https://www.gov.cn/search?keyword=%E6%95%B0%E6%8D%AE%E4%BA%8C%E5%8D%81%E6%9D%A1
+2026-05-05 19:58:30.101 | INFO     | __main__:_make_request:63 - 正在请求: https://www.gov.cn/s?q=%E6%95%B0%E6%8D%AE%E4%BA%8C%E5%8D%81%E6%9D%A1
+2026-05-05 19:58:30.244 | WARNING  | __main__:_make_request:68 - 请求失败: https://www.gov.cn/s?q=%E6%95%B0%E6%8D%AE%E4%BA%8C%E5%8D%81%E6%9D%A1, 错误: 404 Client Error: Not Found for url: https://www.gov.cn/s?q=%E6%95%B0%E6%8D%AE%E4%BA%8C%E5%8D%81%E6%9D%A1
+2026-05-05 19:58:34.257 | INFO     | __main__:_make_request:63 - 正在请求: https://www.gov.cn/s?q=%E6%95%B0%E6%8D%AE%E4%BA%8C%E5%8D%81%E6%9D%A1
+2026-05-05 19:58:34.414 | WARNING  | __main__:_make_request:68 - 请求失败: https://www.gov.cn/s?q=%E6%95%B0%E6%8D%AE%E4%BA%8C%E5%8D%81%E6%9D%A1, 错误: 404 Client Error: Not Found for url: https://www.gov.cn/s?q=%E6%95%B0%E6%8D%AE%E4%BA%8C%E5%8D%81%E6%9D%A1
+2026-05-05 19:58:38.426 | INFO     | __main__:_make_request:63 - 正在请求: https://www.gov.cn/s?q=%E6%95%B0%E6%8D%AE%E4%BA%8C%E5%8D%81%E6%9D%A1
+2026-05-05 19:58:38.556 | WARNING  | __main__:_make_request:68 - 请求失败: https://www.gov.cn/s?q=%E6%95%B0%E6%8D%AE%E4%BA%8C%E5%8D%81%E6%9D%A1, 错误: 404 Client Error: Not Found for url: https://www.gov.cn/s?q=%E6%95%B0%E6%8D%AE%E4%BA%8C%E5%8D%81%E6%9D%A1
+2026-05-05 19:58:42.561 | INFO     | __main__:_make_request:63 - 正在请求: https://www.gov.cn/s?q=%E6%95%B0%E6%8D%AE%E4%BA%8C%E5%8D%81%E6%9D%A1
+2026-05-05 19:58:42.710 | WARNING  | __main__:_make_request:68 - 请求失败: https://www.gov.cn/s?q=%E6%95%B0%E6%8D%AE%E4%BA%8C%E5%8D%81%E6%9D%A1, 错误: 404 Client Error: Not Found for url: https://www.gov.cn/s?q=%E6%95%B0%E6%8D%AE%E4%BA%8C%E5%8D%81%E6%9D%A1
+2026-05-05 19:58:42.710 | INFO     | __main__:_make_request:63 - 正在请求: https://www.gov.cn/s/%E6%95%B0%E6%8D%AE%E4%BA%8C%E5%8D%81%E6%9D%A1
+2026-05-05 19:58:42.889 | WARNING  | __main__:_make_request:68 - 请求失败: https://www.gov.cn/s/%E6%95%B0%E6%8D%AE%E4%BA%8C%E5%8D%81%E6%9D%A1, 错误: 404 Client Error: Not Found for url: https://www.gov.cn/s/%E6%95%B0%E6%8D%AE%E4%BA%8C%E5%8D%81%E6%9D%A1
+2026-05-05 19:58:46.898 | INFO     | __main__:_make_request:63 - 正在请求: https://www.gov.cn/s/%E6%95%B0%E6%8D%AE%E4%BA%8C%E5%8D%81%E6%9D%A1
+2026-05-05 19:58:47.042 | WARNING  | __main__:_make_request:68 - 请求失败: https://www.gov.cn/s/%E6%95%B0%E6%8D%AE%E4%BA%8C%E5%8D%81%E6%9D%A1, 错误: 404 Client Error: Not Found for url: https://www.gov.cn/s/%E6%95%B0%E6%8D%AE%E4%BA%8C%E5%8D%81%E6%9D%A1
+2026-05-05 19:58:51.043 | INFO     | __main__:_make_request:63 - 正在请求: https://www.gov.cn/s/%E6%95%B0%E6%8D%AE%E4%BA%8C%E5%8D%81%E6%9D%A1
+2026-05-05 19:58:51.201 | WARNING  | __main__:_make_request:68 - 请求失败: https://www.gov.cn/s/%E6%95%B0%E6%8D%AE%E4%BA%8C%E5%8D%81%E6%9D%A1, 错误: 404 Client Error: Not Found for url: https://www.gov.cn/s/%E6%95%B0%E6%8D%AE%E4%BA%8C%E5%8D%81%E6%9D%A1
+2026-05-05 19:58:55.213 | INFO     | __main__:_make_request:63 - 正在请求: https://www.gov.cn/s/%E6%95%B0%E6%8D%AE%E4%BA%8C%E5%8D%81%E6%9D%A1
+2026-05-05 19:58:55.381 | WARNING  | __main__:_make_request:68 - 请求失败: https://www.gov.cn/s/%E6%95%B0%E6%8D%AE%E4%BA%8C%E5%8D%81%E6%9D%A1, 错误: 404 Client Error: Not Found for url: https://www.gov.cn/s/%E6%95%B0%E6%8D%AE%E4%BA%8C%E5%8D%81%E6%9D%A1
+2026-05-05 19:58:55.381 | INFO     | __main__:_make_request:63 - 正在请求: https://www.gov.cn/?s=%E6%95%B0%E6%8D%AE%E4%BA%8C%E5%8D%81%E6%9D%A1
+2026-05-05 19:58:57.505 | INFO     | __main__:_make_request:63 - 正在请求: https://www.gov.cn/news/search?q=%E6%95%B0%E6%8D%AE%E4%BA%8C%E5%8D%81%E6%9D%A1
+2026-05-05 19:58:57.676 | WARNING  | __main__:_make_request:68 - 请求失败: https://www.gov.cn/news/search?q=%E6%95%B0%E6%8D%AE%E4%BA%8C%E5%8D%81%E6%9D%A1, 错误: 404 Client Error: Not Found for url: https://www.gov.cn/news/search?q=%E6%95%B0%E6%8D%AE%E4%BA%8C%E5%8D%81%E6%9D%A1
+2026-05-05 19:59:01.689 | INFO     | __main__:_make_request:63 - 正在请求: https://www.gov.cn/news/search?q=%E6%95%B0%E6%8D%AE%E4%BA%8C%E5%8D%81%E6%9D%A1
+2026-05-05 19:59:01.835 | WARNING  | __main__:_make_request:68 - 请求失败: https://www.gov.cn/news/search?q=%E6%95%B0%E6%8D%AE%E4%BA%8C%E5%8D%81%E6%9D%A1, 错误: 404 Client Error: Not Found for url: https://www.gov.cn/news/search?q=%E6%95%B0%E6%8D%AE%E4%BA%8C%E5%8D%81%E6%9D%A1
+2026-05-05 19:59:05.842 | INFO     | __main__:_make_request:63 - 正在请求: https://www.gov.cn/news/search?q=%E6%95%B0%E6%8D%AE%E4%BA%8C%E5%8D%81%E6%9D%A1
+2026-05-05 19:59:05.974 | WARNING  | __main__:_make_request:68 - 请求失败: https://www.gov.cn/news/search?q=%E6%95%B0%E6%8D%AE%E4%BA%8C%E5%8D%81%E6%9D%A1, 错误: 404 Client Error: Not Found for url: https://www.gov.cn/news/search?q=%E6%95%B0%E6%8D%AE%E4%BA%8C%E5%8D%81%E6%9D%A1
+2026-05-05 19:59:09.974 | INFO     | __main__:_make_request:63 - 正在请求: https://www.gov.cn/news/search?q=%E6%95%B0%E6%8D%AE%E4%BA%8C%E5%8D%81%E6%9D%A1
+2026-05-05 19:59:10.140 | WARNING  | __main__:_make_request:68 - 请求失败: https://www.gov.cn/news/search?q=%E6%95%B0%E6%8D%AE%E4%BA%8C%E5%8D%81%E6%9D%A1, 错误: 404 Client Error: Not Found for url: https://www.gov.cn/news/search?q=%E6%95%B0%E6%8D%AE%E4%BA%8C%E5%8D%81%E6%9D%A1
+2026-05-05 19:59:10.141 | INFO     | __main__:_make_request:63 - 正在请求: https://www.gov.cn/search?q=%E6%95%B0%E6%8D%AE%E8%A6%81%E7%B4%A0%C3%97
+2026-05-05 19:59:12.493 | INFO     | __main__:_make_request:63 - 正在请求: https://www.gov.cn/search?keyword=%E6%95%B0%E6%8D%AE%E8%A6%81%E7%B4%A0%C3%97
+2026-05-05 19:59:14.792 | INFO     | __main__:_make_request:63 - 正在请求: https://www.gov.cn/s?q=%E6%95%B0%E6%8D%AE%E8%A6%81%E7%B4%A0%C3%97
+2026-05-05 19:59:14.964 | WARNING  | __main__:_make_request:68 - 请求失败: https://www.gov.cn/s?q=%E6%95%B0%E6%8D%AE%E8%A6%81%E7%B4%A0%C3%97, 错误: 404 Client Error: Not Found for url: https://www.gov.cn/s?q=%E6%95%B0%E6%8D%AE%E8%A6%81%E7%B4%A0%C3%97
+2026-05-05 19:59:18.973 | INFO     | __main__:_make_request:63 - 正在请求: https://www.gov.cn/s?q=%E6%95%B0%E6%8D%AE%E8%A6%81%E7%B4%A0%C3%97
+2026-05-05 19:59:19.118 | WARNING  | __main__:_make_request:68 - 请求失败: https://www.gov.cn/s?q=%E6%95%B0%E6%8D%AE%E8%A6%81%E7%B4%A0%C3%97, 错误: 404 Client Error: Not Found for url: https://www.gov.cn/s?q=%E6%95%B0%E6%8D%AE%E8%A6%81%E7%B4%A0%C3%97
+2026-05-05 19:59:23.133 | INFO     | __main__:_make_request:63 - 正在请求: https://www.gov.cn/s?q=%E6%95%B0%E6%8D%AE%E8%A6%81%E7%B4%A0%C3%97
+2026-05-05 19:59:23.294 | WARNING  | __main__:_make_request:68 - 请求失败: https://www.gov.cn/s?q=%E6%95%B0%E6%8D%AE%E8%A6%81%E7%B4%A0%C3%97, 错误: 404 Client Error: Not Found for url: https://www.gov.cn/s?q=%E6%95%B0%E6%8D%AE%E8%A6%81%E7%B4%A0%C3%97
+2026-05-05 19:59:27.297 | INFO     | __main__:_make_request:63 - 正在请求: https://www.gov.cn/s?q=%E6%95%B0%E6%8D%AE%E8%A6%81%E7%B4%A0%C3%97
+2026-05-05 19:59:27.440 | WARNING  | __main__:_make_request:68 - 请求失败: https://www.gov.cn/s?q=%E6%95%B0%E6%8D%AE%E8%A6%81%E7%B4%A0%C3%97, 错误: 404 Client Error: Not Found for url: https://www.gov.cn/s?q=%E6%95%B0%E6%8D%AE%E8%A6%81%E7%B4%A0%C3%97
+2026-05-05 19:59:27.441 | INFO     | __main__:_make_request:63 - 正在请求: https://www.gov.cn/s/%E6%95%B0%E6%8D%AE%E8%A6%81%E7%B4%A0%C3%97
+2026-05-05 19:59:27.601 | WARNING  | __main__:_make_request:68 - 请求失败: https://www.gov.cn/s/%E6%95%B0%E6%8D%AE%E8%A6%81%E7%B4%A0%C3%97, 错误: 404 Client Error: Not Found for url: https://www.gov.cn/s/%E6%95%B0%E6%8D%AE%E8%A6%81%E7%B4%A0%C3%97
+2026-05-05 19:59:31.603 | INFO     | __main__:_make_request:63 - 正在请求: https://www.gov.cn/s/%E6%95%B0%E6%8D%AE%E8%A6%81%E7%B4%A0%C3%97
+2026-05-05 19:59:31.768 | WARNING  | __main__:_make_request:68 - 请求失败: https://www.gov.cn/s/%E6%95%B0%E6%8D%AE%E8%A6%81%E7%B4%A0%C3%97, 错误: 404 Client Error: Not Found for url: https://www.gov.cn/s/%E6%95%B0%E6%8D%AE%E8%A6%81%E7%B4%A0%C3%97
+2026-05-05 19:59:35.779 | INFO     | __main__:_make_request:63 - 正在请求: https://www.gov.cn/s/%E6%95%B0%E6%8D%AE%E8%A6%81%E7%B4%A0%C3%97
+2026-05-05 19:59:36.046 | WARNING  | __main__:_make_request:68 - 请求失败: https://www.gov.cn/s/%E6%95%B0%E6%8D%AE%E8%A6%81%E7%B4%A0%C3%97, 错误: 404 Client Error: Not Found for url: https://www.gov.cn/s/%E6%95%B0%E6%8D%AE%E8%A6%81%E7%B4%A0%C3%97
+2026-05-05 19:59:40.059 | INFO     | __main__:_make_request:63 - 正在请求: https://www.gov.cn/s/%E6%95%B0%E6%8D%AE%E8%A6%81%E7%B4%A0%C3%97
+2026-05-05 19:59:40.247 | WARNING  | __main__:_make_request:68 - 请求失败: https://www.gov.cn/s/%E6%95%B0%E6%8D%AE%E8%A6%81%E7%B4%A0%C3%97, 错误: 404 Client Error: Not Found for url: https://www.gov.cn/s/%E6%95%B0%E6%8D%AE%E8%A6%81%E7%B4%A0%C3%97
+2026-05-05 19:59:40.248 | INFO     | __main__:_make_request:63 - 正在请求: https://www.gov.cn/?s=%E6%95%B0%E6%8D%AE%E8%A6%81%E7%B4%A0%C3%97
+2026-05-05 19:59:42.376 | INFO     | __main__:_make_request:63 - 正在请求: https://www.gov.cn/news/search?q=%E6%95%B0%E6%8D%AE%E8%A6%81%E7%B4%A0%C3%97
+2026-05-05 19:59:42.606 | WARNING  | __main__:_make_request:68 - 请求失败: https://www.gov.cn/news/search?q=%E6%95%B0%E6%8D%AE%E8%A6%81%E7%B4%A0%C3%97, 错误: 404 Client Error: Not Found for url: https://www.gov.cn/news/search?q=%E6%95%B0%E6%8D%AE%E8%A6%81%E7%B4%A0%C3%97
+2026-05-05 19:59:46.610 | INFO     | __main__:_make_request:63 - 正在请求: https://www.gov.cn/news/search?q=%E6%95%B0%E6%8D%AE%E8%A6%81%E7%B4%A0%C3%97
+2026-05-05 19:59:46.778 | WARNING  | __main__:_make_request:68 - 请求失败: https://www.gov.cn/news/search?q=%E6%95%B0%E6%8D%AE%E8%A6%81%E7%B4%A0%C3%97, 错误: 404 Client Error: Not Found for url: https://www.gov.cn/news/search?q=%E6%95%B0%E6%8D%AE%E8%A6%81%E7%B4%A0%C3%97
+2026-05-05 19:59:50.789 | INFO     | __main__:_make_request:63 - 正在请求: https://www.gov.cn/news/search?q=%E6%95%B0%E6%8D%AE%E8%A6%81%E7%B4%A0%C3%97
+2026-05-05 19:59:50.939 | WARNING  | __main__:_make_request:68 - 请求失败: https://www.gov.cn/news/search?q=%E6%95%B0%E6%8D%AE%E8%A6%81%E7%B4%A0%C3%97, 错误: 404 Client Error: Not Found for url: https://www.gov.cn/news/search?q=%E6%95%B0%E6%8D%AE%E8%A6%81%E7%B4%A0%C3%97
+2026-05-05 19:59:54.944 | INFO     | __main__:_make_request:63 - 正在请求: https://www.gov.cn/news/search?q=%E6%95%B0%E6%8D%AE%E8%A6%81%E7%B4%A0%C3%97
+2026-05-05 19:59:55.106 | WARNING  | __main__:_make_request:68 - 请求失败: https://www.gov.cn/news/search?q=%E6%95%B0%E6%8D%AE%E8%A6%81%E7%B4%A0%C3%97, 错误: 404 Client Error: Not Found for url: https://www.gov.cn/news/search?q=%E6%95%B0%E6%8D%AE%E8%A6%81%E7%B4%A0%C3%97
+2026-05-05 19:59:55.106 | INFO     | __main__:_make_request:63 - 正在请求: https://www.gov.cn/search?q=%E5%9B%BD%E5%AE%B6%E6%95%B0%E6%8D%AE%E5%B1%80
+2026-05-05 19:59:57.513 | INFO     | __main__:_make_request:63 - 正在请求: https://www.gov.cn/search?keyword=%E5%9B%BD%E5%AE%B6%E6%95%B0%E6%8D%AE%E5%B1%80
+2026-05-05 19:59:59.814 | INFO     | __main__:_make_request:63 - 正在请求: https://www.gov.cn/s?q=%E5%9B%BD%E5%AE%B6%E6%95%B0%E6%8D%AE%E5%B1%80
+2026-05-05 20:00:00.019 | WARNING  | __main__:_make_request:68 - 请求失败: https://www.gov.cn/s?q=%E5%9B%BD%E5%AE%B6%E6%95%B0%E6%8D%AE%E5%B1%80, 错误: 404 Client Error: Not Found for url: https://www.gov.cn/s?q=%E5%9B%BD%E5%AE%B6%E6%95%B0%E6%8D%AE%E5%B1%80
+2026-05-05 20:00:04.019 | INFO     | __main__:_make_request:63 - 正在请求: https://www.gov.cn/s?q=%E5%9B%BD%E5%AE%B6%E6%95%B0%E6%8D%AE%E5%B1%80
+2026-05-05 20:00:04.167 | WARNING  | __main__:_make_request:68 - 请求失败: https://www.gov.cn/s?q=%E5%9B%BD%E5%AE%B6%E6%95%B0%E6%8D%AE%E5%B1%80, 错误: 404 Client Error: Not Found for url: https://www.gov.cn/s?q=%E5%9B%BD%E5%AE%B6%E6%95%B0%E6%8D%AE%E5%B1%80
+2026-05-05 20:00:08.171 | INFO     | __main__:_make_request:63 - 正在请求: https://www.gov.cn/s?q=%E5%9B%BD%E5%AE%B6%E6%95%B0%E6%8D%AE%E5%B1%80
+2026-05-05 20:00:08.330 | WARNING  | __main__:_make_request:68 - 请求失败: https://www.gov.cn/s?q=%E5%9B%BD%E5%AE%B6%E6%95%B0%E6%8D%AE%E5%B1%80, 错误: 404 Client Error: Not Found for url: https://www.gov.cn/s?q=%E5%9B%BD%E5%AE%B6%E6%95%B0%E6%8D%AE%E5%B1%80
+2026-05-05 20:00:12.335 | INFO     | __main__:_make_request:63 - 正在请求: https://www.gov.cn/s?q=%E5%9B%BD%E5%AE%B6%E6%95%B0%E6%8D%AE%E5%B1%80
+2026-05-05 20:00:12.490 | WARNING  | __main__:_make_request:68 - 请求失败: https://www.gov.cn/s?q=%E5%9B%BD%E5%AE%B6%E6%95%B0%E6%8D%AE%E5%B1%80, 错误: 404 Client Error: Not Found for url: https://www.gov.cn/s?q=%E5%9B%BD%E5%AE%B6%E6%95%B0%E6%8D%AE%E5%B1%80
+2026-05-05 20:00:12.491 | INFO     | __main__:_make_request:63 - 正在请求: https://www.gov.cn/s/%E5%9B%BD%E5%AE%B6%E6%95%B0%E6%8D%AE%E5%B1%80
+2026-05-05 20:00:12.619 | WARNING  | __main__:_make_request:68 - 请求失败: https://www.gov.cn/s/%E5%9B%BD%E5%AE%B6%E6%95%B0%E6%8D%AE%E5%B1%80, 错误: 404 Client Error: Not Found for url: https://www.gov.cn/s/%E5%9B%BD%E5%AE%B6%E6%95%B0%E6%8D%AE%E5%B1%80
+2026-05-05 20:00:16.624 | INFO     | __main__:_make_request:63 - 正在请求: https://www.gov.cn/s/%E5%9B%BD%E5%AE%B6%E6%95%B0%E6%8D%AE%E5%B1%80
+2026-05-05 20:00:16.801 | WARNING  | __main__:_make_request:68 - 请求失败: https://www.gov.cn/s/%E5%9B%BD%E5%AE%B6%E6%95%B0%E6%8D%AE%E5%B1%80, 错误: 404 Client Error: Not Found for url: https://www.gov.cn/s/%E5%9B%BD%E5%AE%B6%E6%95%B0%E6%8D%AE%E5%B1%80
+2026-05-05 20:00:20.806 | INFO     | __main__:_make_request:63 - 正在请求: https://www.gov.cn/s/%E5%9B%BD%E5%AE%B6%E6%95%B0%E6%8D%AE%E5%B1%80
+2026-05-05 20:00:20.966 | WARNING  | __main__:_make_request:68 - 请求失败: https://www.gov.cn/s/%E5%9B%BD%E5%AE%B6%E6%95%B0%E6%8D%AE%E5%B1%80, 错误: 404 Client Error: Not Found for url: https://www.gov.cn/s/%E5%9B%BD%E5%AE%B6%E6%95%B0%E6%8D%AE%E5%B1%80
+2026-05-05 20:00:24.978 | INFO     | __main__:_make_request:63 - 正在请求: https://www.gov.cn/s/%E5%9B%BD%E5%AE%B6%E6%95%B0%E6%8D%AE%E5%B1%80
+2026-05-05 20:00:25.161 | WARNING  | __main__:_make_request:68 - 请求失败: https://www.gov.cn/s/%E5%9B%BD%E5%AE%B6%E6%95%B0%E6%8D%AE%E5%B1%80, 错误: 404 Client Error: Not Found for url: https://www.gov.cn/s/%E5%9B%BD%E5%AE%B6%E6%95%B0%E6%8D%AE%E5%B1%80
+2026-05-05 20:00:25.161 | INFO     | __main__:_make_request:63 - 正在请求: https://www.gov.cn/?s=%E5%9B%BD%E5%AE%B6%E6%95%B0%E6%8D%AE%E5%B1%80
+2026-05-05 20:00:27.365 | INFO     | __main__:_make_request:63 - 正在请求: https://www.gov.cn/news/search?q=%E5%9B%BD%E5%AE%B6%E6%95%B0%E6%8D%AE%E5%B1%80
+2026-05-05 20:00:27.510 | WARNING  | __main__:_make_request:68 - 请求失败: https://www.gov.cn/news/search?q=%E5%9B%BD%E5%AE%B6%E6%95%B0%E6%8D%AE%E5%B1%80, 错误: 404 Client Error: Not Found for url: https://www.gov.cn/news/search?q=%E5%9B%BD%E5%AE%B6%E6%95%B0%E6%8D%AE%E5%B1%80
+2026-05-05 20:00:31.526 | INFO     | __main__:_make_request:63 - 正在请求: https://www.gov.cn/news/search?q=%E5%9B%BD%E5%AE%B6%E6%95%B0%E6%8D%AE%E5%B1%80
+2026-05-05 20:00:31.664 | WARNING  | __main__:_make_request:68 - 请求失败: https://www.gov.cn/news/search?q=%E5%9B%BD%E5%AE%B6%E6%95%B0%E6%8D%AE%E5%B1%80, 错误: 404 Client Error: Not Found for url: https://www.gov.cn/news/search?q=%E5%9B%BD%E5%AE%B6%E6%95%B0%E6%8D%AE%E5%B1%80
+2026-05-05 20:00:35.671 | INFO     | __main__:_make_request:63 - 正在请求: https://www.gov.cn/news/search?q=%E5%9B%BD%E5%AE%B6%E6%95%B0%E6%8D%AE%E5%B1%80
+2026-05-05 20:00:35.825 | WARNING  | __main__:_make_request:68 - 请求失败: https://www.gov.cn/news/search?q=%E5%9B%BD%E5%AE%B6%E6%95%B0%E6%8D%AE%E5%B1%80, 错误: 404 Client Error: Not Found for url: https://www.gov.cn/news/search?q=%E5%9B%BD%E5%AE%B6%E6%95%B0%E6%8D%AE%E5%B1%80
+2026-05-05 20:00:39.828 | INFO     | __main__:_make_request:63 - 正在请求: https://www.gov.cn/news/search?q=%E5%9B%BD%E5%AE%B6%E6%95%B0%E6%8D%AE%E5%B1%80
+2026-05-05 20:00:40.009 | WARNING  | __main__:_make_request:68 - 请求失败: https://www.gov.cn/news/search?q=%E5%9B%BD%E5%AE%B6%E6%95%B0%E6%8D%AE%E5%B1%80, 错误: 404 Client Error: Not Found for url: https://www.gov.cn/news/search?q=%E5%9B%BD%E5%AE%B6%E6%95%B0%E6%8D%AE%E5%B1%80
+2026-05-05 20:00:40.010 | INFO     | __main__:_make_request:63 - 正在请求: https://www.gov.cn
+2026-05-05 20:00:40.127 | INFO     | __main__:crawl_policy_sources:176 - 从 中国政府网-数据要素 采集到 0 条政策资讯
+2026-05-05 20:00:42.138 | INFO     | __main__:crawl_news_sources:186 - 开始采集行业资讯...
+2026-05-05 20:13:21.480 | INFO     | __main__:run:425 - ==================================================
+2026-05-05 20:13:21.481 | INFO     | __main__:run:426 - 开始数据要素资讯采集任务
+2026-05-05 20:13:21.481 | INFO     | __main__:run:427 - 时间: 2026-05-05T20:13:21.481018
+2026-05-05 20:13:21.481 | INFO     | __main__:run:428 - ==================================================
+2026-05-05 20:13:21.481 | INFO     | __main__:crawl_policy_sources:150 - 开始采集政策法规类资讯...
+2026-05-05 20:13:26.186 | INFO     | __main__:_make_request:63 - 正在请求: https://www.nda.gov.cn/search?q=%E6%95%B0%E6%8D%AE%E4%BA%8C%E5%8D%81%E6%9D%A1
+2026-05-05 20:13:26.773 | WARNING  | __main__:_make_request:67 - 请求返回 404: https://www.nda.gov.cn/search?q=%E6%95%B0%E6%8D%AE%E4%BA%8C%E5%8D%81%E6%9D%A1
+2026-05-05 20:13:26.774 | INFO     | __main__:_make_request:63 - 正在请求: https://www.nda.gov.cn/?s=%E6%95%B0%E6%8D%AE%E4%BA%8C%E5%8D%81%E6%9D%A1
+2026-05-05 20:13:26.839 | INFO     | __main__:_make_request:63 - 正在请求: https://www.nda.gov.cn
+2026-05-05 20:13:26.944 | INFO     | __main__:crawl_policy_sources:168 - 从 国家数据局 采集到 0 条政策资讯
+2026-05-05 20:13:33.105 | INFO     | __main__:_make_request:63 - 正在请求: https://www.gov.cn/search?q=%E6%95%B0%E6%8D%AE%E4%BA%8C%E5%8D%81%E6%9D%A1
+2026-05-05 20:13:33.796 | INFO     | __main__:_make_request:63 - 正在请求: https://www.gov.cn/?s=%E6%95%B0%E6%8D%AE%E4%BA%8C%E5%8D%81%E6%9D%A1
+2026-05-05 20:13:33.957 | INFO     | __main__:_make_request:63 - 正在请求: https://www.gov.cn
+2026-05-05 20:13:34.105 | INFO     | __main__:crawl_policy_sources:168 - 从 中国政府网-数据要素 采集到 0 条政策资讯
+2026-05-05 20:13:36.109 | INFO     | __main__:crawl_news_sources:178 - 开始采集行业资讯...
+2026-05-05 20:14:38.869 | INFO     | __main__:_make_request:63 - 正在请求: https://www.chinadep.com/search?q=%E6%95%B0%E6%8D%AE%E8%A6%81%E7%B4%A0
+2026-05-05 20:14:39.112 | ERROR    | __main__:crawl_news_sources:201 - 采集 数据交易网 失败: 502 Server Error: Bad Gateway for url: https://www.chinadep.com/search?q=%E6%95%B0%E6%8D%AE%E8%A6%81%E7%B4%A0
+2026-05-05 20:14:40.170 | INFO     | __main__:_try_rss_feed:101 - 从 RSS 订阅获取到 30 条: https://36kr.com/feed
+2026-05-05 20:14:40.172 | INFO     | __main__:_make_request:63 - 正在请求: https://36kr.com/search?q=%E6%95%B0%E6%8D%AE%E8%A6%81%E7%B4%A0
+2026-05-05 20:14:40.504 | WARNING  | __main__:_make_request:67 - 请求返回 404: https://36kr.com/search?q=%E6%95%B0%E6%8D%AE%E8%A6%81%E7%B4%A0
+2026-05-05 20:14:40.504 | INFO     | __main__:_make_request:63 - 正在请求: https://36kr.com/?s=%E6%95%B0%E6%8D%AE%E8%A6%81%E7%B4%A0
+2026-05-05 20:14:40.907 | INFO     | __main__:_make_request:63 - 正在请求: https://36kr.com
+2026-05-05 20:14:41.300 | INFO     | __main__:crawl_news_sources:197 - 从 36氪 采集到 0 条资讯
+2026-05-05 20:14:50.021 | INFO     | __main__:_make_request:63 - 正在请求: https://www.thepaper.cn/search?q=%E6%95%B0%E6%8D%AE%E8%A6%81%E7%B4%A0
+2026-05-05 20:14:50.766 | INFO     | __main__:_make_request:63 - 正在请求: https://www.thepaper.cn/?s=%E6%95%B0%E6%8D%AE%E8%A6%81%E7%B4%A0
+2026-05-05 20:14:50.852 | INFO     | __main__:_make_request:63 - 正在请求: https://www.thepaper.cn
+2026-05-05 20:14:50.931 | INFO     | __main__:crawl_news_sources:197 - 从 澎湃新闻 采集到 0 条资讯
+2026-05-05 20:14:52.947 | INFO     | __main__:crawl_exchange_sources:207 - 开始采集数据交易所资讯...
+2026-05-05 20:14:55.720 | INFO     | __main__:_make_request:63 - 正在请求: https://www.bjidex.com
+2026-05-05 20:14:55.959 | INFO     | __main__:crawl_exchange_sources:220 - 从 北京国际大数据交易所 采集到 0 条资讯
+2026-05-05 20:14:58.246 | INFO     | __main__:_make_request:63 - 正在请求: https://www.shdataexchange.com
+2026-05-05 20:14:58.249 | WARNING  | __main__:_make_request:72 - 请求失败(可重试): https://www.shdataexchange.com, 错误: HTTPSConnectionPool(host='www.shdataexchange.com', port=443): Max retries exceeded with url: / (Caused by NameResolutionError("HTTPSConnection(host='www.shdataexchange.com', port=443): Failed to resolve 'www.shdataexchange.com' ([Errno 11001] getaddrinfo failed)"))
+2026-05-05 20:15:02.263 | INFO     | __main__:_make_request:63 - 正在请求: https://www.shdataexchange.com
+2026-05-05 20:15:02.266 | WARNING  | __main__:_make_request:72 - 请求失败(可重试): https://www.shdataexchange.com, 错误: HTTPSConnectionPool(host='www.shdataexchange.com', port=443): Max retries exceeded with url: / (Caused by NameResolutionError("HTTPSConnection(host='www.shdataexchange.com', port=443): Failed to resolve 'www.shdataexchange.com' ([Errno 11001] getaddrinfo failed)"))
+2026-05-05 20:15:06.275 | INFO     | __main__:_make_request:63 - 正在请求: https://www.shdataexchange.com
+2026-05-05 20:15:06.282 | WARNING  | __main__:_make_request:72 - 请求失败(可重试): https://www.shdataexchange.com, 错误: HTTPSConnectionPool(host='www.shdataexchange.com', port=443): Max retries exceeded with url: / (Caused by NameResolutionError("HTTPSConnection(host='www.shdataexchange.com', port=443): Failed to resolve 'www.shdataexchange.com' ([Errno 11001] getaddrinfo failed)"))
+2026-05-05 20:15:10.295 | INFO     | __main__:_make_request:63 - 正在请求: https://www.shdataexchange.com
+2026-05-05 20:15:10.316 | WARNING  | __main__:_make_request:72 - 请求失败(可重试): https://www.shdataexchange.com, 错误: HTTPSConnectionPool(host='www.shdataexchange.com', port=443): Max retries exceeded with url: / (Caused by NameResolutionError("HTTPSConnection(host='www.shdataexchange.com', port=443): Failed to resolve 'www.shdataexchange.com' ([Errno 11001] getaddrinfo failed)"))
+2026-05-05 20:15:10.316 | INFO     | __main__:crawl_exchange_sources:220 - 从 上海数据交易所 采集到 0 条资讯
+2026-05-05 20:21:59.174 | INFO     | __main__:run:480 - ==================================================
+2026-05-05 20:21:59.175 | INFO     | __main__:run:481 - 开始数据要素资讯采集任务
+2026-05-05 20:21:59.175 | INFO     | __main__:run:482 - 时间: 2026-05-05T20:21:59.175811
+2026-05-05 20:21:59.176 | INFO     | __main__:run:483 - ==================================================
+2026-05-05 20:21:59.176 | INFO     | __main__:crawl_policy_sources:148 - 开始采集政策法规类资讯...
+2026-05-05 20:22:08.698 | INFO     | __main__:_make_request:63 - 正在请求: https://www.nda.gov.cn/search?q=%E6%95%B0%E6%8D%AE%E4%BA%8C%E5%8D%81%E6%9D%A1
+2026-05-05 20:22:09.052 | WARNING  | __main__:_make_request:66 - 请求返回 404: https://www.nda.gov.cn/search?q=%E6%95%B0%E6%8D%AE%E4%BA%8C%E5%8D%81%E6%9D%A1
+2026-05-05 20:22:09.052 | INFO     | __main__:_make_request:63 - 正在请求: https://www.nda.gov.cn/?s=%E6%95%B0%E6%8D%AE%E4%BA%8C%E5%8D%81%E6%9D%A1
+2026-05-05 20:22:09.158 | INFO     | __main__:_make_request:63 - 正在请求: https://www.nda.gov.cn
+2026-05-05 20:22:09.227 | INFO     | __main__:crawl_policy_sources:166 - 从 国家数据局 采集到 0 条政策资讯
+2026-05-05 20:22:15.755 | INFO     | __main__:_make_request:63 - 正在请求: https://www.gov.cn/search?q=%E6%95%B0%E6%8D%AE%E4%BA%8C%E5%8D%81%E6%9D%A1
+2026-05-05 20:22:16.352 | INFO     | __main__:_make_request:63 - 正在请求: https://www.gov.cn/?s=%E6%95%B0%E6%8D%AE%E4%BA%8C%E5%8D%81%E6%9D%A1
+2026-05-05 20:22:16.512 | INFO     | __main__:_make_request:63 - 正在请求: https://www.gov.cn
+2026-05-05 20:22:16.679 | INFO     | __main__:crawl_policy_sources:166 - 从 中国政府网-数据要素 采集到 0 条政策资讯
+2026-05-05 20:22:18.693 | INFO     | __main__:crawl_news_sources:176 - 开始采集行业资讯...
+2026-05-05 20:23:21.845 | INFO     | __main__:_make_request:63 - 正在请求: https://www.chinadep.com/search?q=%E6%95%B0%E6%8D%AE%E8%A6%81%E7%B4%A0
+2026-05-05 20:23:22.220 | WARNING  | __main__:_make_request:66 - 请求返回 502: https://www.chinadep.com/search?q=%E6%95%B0%E6%8D%AE%E8%A6%81%E7%B4%A0
+2026-05-05 20:23:22.220 | INFO     | __main__:_make_request:63 - 正在请求: https://www.chinadep.com/?s=%E6%95%B0%E6%8D%AE%E8%A6%81%E7%B4%A0
+2026-05-05 20:23:22.306 | WARNING  | __main__:_make_request:66 - 请求返回 502: https://www.chinadep.com/?s=%E6%95%B0%E6%8D%AE%E8%A6%81%E7%B4%A0
+2026-05-05 20:23:22.306 | INFO     | __main__:_make_request:63 - 正在请求: https://www.chinadep.com
+2026-05-05 20:23:22.378 | WARNING  | __main__:_make_request:66 - 请求返回 502: https://www.chinadep.com
+2026-05-05 20:23:22.378 | INFO     | __main__:crawl_news_sources:195 - 从 数据交易网 采集到 0 条资讯
+2026-05-05 20:23:25.450 | INFO     | __main__:_try_rss_feed:99 - 从 RSS 订阅获取到 30 条: https://36kr.com/feed
+2026-05-05 20:23:25.465 | INFO     | __main__:crawl_news_sources:195 - 从 36氪 采集到 8 条资讯
+2026-05-05 20:23:32.378 | INFO     | __main__:_make_request:63 - 正在请求: https://www.thepaper.cn/search?q=%E6%95%B0%E6%8D%AE%E8%A6%81%E7%B4%A0
+2026-05-05 20:23:32.845 | INFO     | __main__:_make_request:63 - 正在请求: https://www.thepaper.cn/?s=%E6%95%B0%E6%8D%AE%E8%A6%81%E7%B4%A0
+2026-05-05 20:23:32.908 | INFO     | __main__:_make_request:63 - 正在请求: https://www.thepaper.cn
+2026-05-05 20:23:32.977 | INFO     | __main__:crawl_news_sources:195 - 从 澎湃新闻 采集到 0 条资讯
+2026-05-05 20:23:37.932 | INFO     | __main__:_make_request:63 - 正在请求: https://www.21jingji.com/search?q=%E6%95%B0%E6%8D%AE%E8%A6%81%E7%B4%A0
+2026-05-05 20:23:38.173 | WARNING  | __main__:_make_request:66 - 请求返回 404: https://www.21jingji.com/search?q=%E6%95%B0%E6%8D%AE%E8%A6%81%E7%B4%A0
+2026-05-05 20:23:38.173 | INFO     | __main__:_make_request:63 - 正在请求: https://www.21jingji.com/?s=%E6%95%B0%E6%8D%AE%E8%A6%81%E7%B4%A0
+2026-05-05 20:23:38.374 | INFO     | __main__:_make_request:63 - 正在请求: https://www.21jingji.com
+2026-05-05 20:23:38.455 | INFO     | __main__:crawl_news_sources:195 - 从 21世纪经济报道 采集到 0 条资讯
+2026-05-05 20:23:40.469 | INFO     | __main__:crawl_exchange_sources:205 - 开始采集数据交易所资讯...
+2026-05-05 20:23:42.356 | INFO     | __main__:_make_request:63 - 正在请求: https://www.bjidex.com
+2026-05-05 20:23:42.578 | INFO     | __main__:crawl_exchange_sources:218 - 从 北京国际大数据交易所 采集到 0 条资讯
+2026-05-05 20:33:26.301 | INFO     | __main__:run:480 - ==================================================
+2026-05-05 20:33:26.301 | INFO     | __main__:run:481 - 开始数据要素资讯采集任务
+2026-05-05 20:33:26.302 | INFO     | __main__:run:482 - 时间: 2026-05-05T20:33:26.302766
+2026-05-05 20:33:26.302 | INFO     | __main__:run:483 - ==================================================
+2026-05-05 20:33:26.302 | INFO     | __main__:crawl_policy_sources:148 - 开始采集政策法规类资讯...
+2026-05-05 20:33:30.250 | INFO     | __main__:_make_request:63 - 正在请求: https://www.nda.gov.cn/search?q=%E6%95%B0%E6%8D%AE%E4%BA%8C%E5%8D%81%E6%9D%A1
+2026-05-05 20:33:30.780 | WARNING  | __main__:_make_request:66 - 请求返回 404: https://www.nda.gov.cn/search?q=%E6%95%B0%E6%8D%AE%E4%BA%8C%E5%8D%81%E6%9D%A1
+2026-05-05 20:33:30.780 | INFO     | __main__:_make_request:63 - 正在请求: https://www.nda.gov.cn/?s=%E6%95%B0%E6%8D%AE%E4%BA%8C%E5%8D%81%E6%9D%A1
+2026-05-05 20:33:30.853 | INFO     | __main__:_make_request:63 - 正在请求: https://www.nda.gov.cn
+2026-05-05 20:33:30.929 | INFO     | __main__:crawl_policy_sources:166 - 从 国家数据局 采集到 0 条政策资讯
+2026-05-05 20:33:36.443 | INFO     | __main__:_make_request:63 - 正在请求: https://www.gov.cn/search?q=%E6%95%B0%E6%8D%AE%E4%BA%8C%E5%8D%81%E6%9D%A1
+2026-05-05 20:33:37.062 | INFO     | __main__:_make_request:63 - 正在请求: https://www.gov.cn/?s=%E6%95%B0%E6%8D%AE%E4%BA%8C%E5%8D%81%E6%9D%A1
+2026-05-05 20:33:37.194 | INFO     | __main__:_make_request:63 - 正在请求: https://www.gov.cn
+2026-05-05 20:33:37.269 | INFO     | __main__:crawl_policy_sources:166 - 从 中国政府网-数据要素 采集到 0 条政策资讯
+2026-05-05 20:33:39.278 | INFO     | __main__:crawl_news_sources:176 - 开始采集行业资讯...
+2026-05-05 20:34:24.341 | INFO     | __main__:_make_request:63 - 正在请求: https://www.chinadep.com/search?q=%E6%95%B0%E6%8D%AE%E8%A6%81%E7%B4%A0
+2026-05-05 20:34:28.125 | WARNING  | __main__:_make_request:66 - 请求返回 404: https://www.chinadep.com/search?q=%E6%95%B0%E6%8D%AE%E8%A6%81%E7%B4%A0
+2026-05-05 20:34:28.125 | INFO     | __main__:_make_request:63 - 正在请求: https://www.chinadep.com/?s=%E6%95%B0%E6%8D%AE%E8%A6%81%E7%B4%A0
+2026-05-05 20:34:34.874 | INFO     | __main__:crawl_news_sources:195 - 从 数据交易网 采集到 5 条资讯
+2026-05-05 20:34:38.073 | INFO     | __main__:_try_rss_feed:99 - 从 RSS 订阅获取到 30 条: https://36kr.com/feed
+2026-05-05 20:34:38.094 | INFO     | __main__:crawl_news_sources:195 - 从 36氪 采集到 8 条资讯
+2026-05-05 20:34:45.255 | INFO     | __main__:_make_request:63 - 正在请求: https://www.thepaper.cn/search?q=%E6%95%B0%E6%8D%AE%E8%A6%81%E7%B4%A0
+2026-05-05 20:34:46.015 | INFO     | __main__:_make_request:63 - 正在请求: https://www.thepaper.cn/?s=%E6%95%B0%E6%8D%AE%E8%A6%81%E7%B4%A0
+2026-05-05 20:34:46.108 | INFO     | __main__:_make_request:63 - 正在请求: https://www.thepaper.cn
+2026-05-05 20:34:46.176 | INFO     | __main__:crawl_news_sources:195 - 从 澎湃新闻 采集到 0 条资讯
+2026-05-05 20:34:51.489 | INFO     | __main__:_make_request:63 - 正在请求: https://www.21jingji.com/search?q=%E6%95%B0%E6%8D%AE%E8%A6%81%E7%B4%A0
+2026-05-05 20:34:51.926 | WARNING  | __main__:_make_request:66 - 请求返回 404: https://www.21jingji.com/search?q=%E6%95%B0%E6%8D%AE%E8%A6%81%E7%B4%A0
+2026-05-05 20:34:51.926 | INFO     | __main__:_make_request:63 - 正在请求: https://www.21jingji.com/?s=%E6%95%B0%E6%8D%AE%E8%A6%81%E7%B4%A0
+2026-05-05 20:34:52.101 | INFO     | __main__:_make_request:63 - 正在请求: https://www.21jingji.com
+2026-05-05 20:34:52.186 | INFO     | __main__:crawl_news_sources:195 - 从 21世纪经济报道 采集到 0 条资讯
+2026-05-05 20:34:54.191 | INFO     | __main__:_save_data:576 - 数据已保存到: E:\python\demo\demo\collector\data\news_data.json
+2026-05-05 20:34:54.191 | INFO     | __main__:_save_data:577 - 新增: 13 条, 总计: 21 条
+2026-05-05 20:34:54.191 | INFO     | __main__:crawl_exchange_sources:205 - 开始采集数据交易所资讯...
+2026-05-05 20:34:56.372 | INFO     | __main__:_make_request:63 - 正在请求: https://www.bjidex.com
+2026-05-05 20:34:56.609 | INFO     | __main__:crawl_exchange_sources:218 - 从 北京国际大数据交易所 采集到 0 条资讯
+2026-05-05 20:37:47.323 | INFO     | __main__:_make_request:63 - 正在请求: https://www.gbdex.com
+2026-05-05 20:37:57.379 | WARNING  | __main__:_make_request:70 - 请求失败(重试 1/3): https://www.gbdex.com, 错误: HTTPSConnectionPool(host='www.gbdex.com', port=443): Max retries exceeded with url: / (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.gbdex.com', port=443) at 0x279030158d0>, 'Connection to www.gbdex.com timed out. (connect timeout=10)'))
+2026-05-05 20:38:01.380 | INFO     | __main__:_make_request:63 - 正在请求: https://www.gbdex.com
+2026-05-05 20:38:11.397 | WARNING  | __main__:_make_request:70 - 请求失败(重试 2/3): https://www.gbdex.com, 错误: HTTPSConnectionPool(host='www.gbdex.com', port=443): Max retries exceeded with url: / (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.gbdex.com', port=443) at 0x27903015c30>, 'Connection to www.gbdex.com timed out. (connect timeout=10)'))
+2026-05-05 20:38:15.402 | INFO     | __main__:_make_request:63 - 正在请求: https://www.gbdex.com
+2026-05-05 20:38:25.413 | WARNING  | __main__:_make_request:70 - 请求失败(重试 3/3): https://www.gbdex.com, 错误: HTTPSConnectionPool(host='www.gbdex.com', port=443): Max retries exceeded with url: / (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.gbdex.com', port=443) at 0x27903016050>, 'Connection to www.gbdex.com timed out. (connect timeout=10)'))
+2026-05-05 20:38:29.423 | INFO     | __main__:_make_request:63 - 正在请求: https://www.gbdex.com
+2026-05-05 20:38:39.447 | WARNING  | __main__:_make_request:73 - 请求失败(已达最大重试): https://www.gbdex.com, 错误: HTTPSConnectionPool(host='www.gbdex.com', port=443): Max retries exceeded with url: / (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.gbdex.com', port=443) at 0x2797f285c90>, 'Connection to www.gbdex.com timed out. (connect timeout=10)'))
+2026-05-05 20:38:39.448 | INFO     | __main__:crawl_exchange_sources:218 - 从 贵阳大数据交易所 采集到 0 条资讯
+2026-05-05 20:38:41.467 | INFO     | __main__:_save_data:576 - 数据已保存到: E:\python\demo\demo\collector\data\news_data.json
+2026-05-05 20:38:41.467 | INFO     | __main__:_save_data:577 - 新增: 0 条, 总计: 21 条
+2026-05-05 20:38:41.467 | INFO     | __main__:crawl_wechat_articles:228 - 开始采集微信公众号文章...
+2026-05-05 20:38:41.468 | INFO     | __main__:_make_request:63 - 正在请求: https://weixin.sogou.com/weixin?type=2&query=%E6%95%B0%E6%8D%AE%E8%B5%84%E4%BA%A7&ie=utf8
+2026-05-05 20:38:42.091 | INFO     | __main__:crawl_wechat_articles:245 - 关键词 '数据资产' 搜索到 0 条公众号文章
+2026-05-05 20:38:46.103 | INFO     | __main__:_make_request:63 - 正在请求: https://weixin.sogou.com/weixin?type=2&query=%E5%85%AC%E5%85%B1%E6%95%B0%E6%8D%AE%E6%8E%88%E6%9D%83%E8%BF%90%E8%90%A5&ie=utf8
+2026-05-05 20:38:46.406 | INFO     | __main__:crawl_wechat_articles:245 - 关键词 '公共数据授权运营' 搜索到 0 条公众号文章
+2026-05-05 20:38:50.422 | INFO     | __main__:_make_request:63 - 正在请求: https://weixin.sogou.com/weixin?type=2&query=%E6%95%B0%E6%8D%AE%E8%A6%81%E7%B4%A0%E5%B8%82%E5%9C%BA%E5%8C%96&ie=utf8
+2026-05-05 20:38:50.721 | INFO     | __main__:crawl_wechat_articles:245 - 关键词 '数据要素市场化' 搜索到 0 条公众号文章
+2026-05-05 20:38:54.735 | INFO     | __main__:_make_request:63 - 正在请求: https://weixin.sogou.com/weixin?type=2&query=%E6%95%B0%E6%8D%AE%E8%B5%84%E6%9C%AC%E5%8C%96&ie=utf8
+2026-05-05 20:38:55.053 | INFO     | __main__:crawl_wechat_articles:245 - 关键词 '数据资本化' 搜索到 0 条公众号文章
+2026-05-05 20:38:59.061 | INFO     | __main__:_make_request:63 - 正在请求: https://weixin.sogou.com/weixin?type=2&query=%E6%95%B0%E6%8D%AE%E8%B4%A2%E6%94%BF&ie=utf8
+2026-05-05 20:38:59.365 | INFO     | __main__:crawl_wechat_articles:245 - 关键词 '数据财政' 搜索到 0 条公众号文章
+2026-05-05 20:39:03.382 | INFO     | __main__:_save_data:576 - 数据已保存到: E:\python\demo\demo\collector\data\news_data.json
+2026-05-05 20:39:03.383 | INFO     | __main__:_save_data:577 - 新增: 0 条, 总计: 21 条
+2026-05-05 20:39:03.387 | INFO     | __main__:_save_data:576 - 数据已保存到: E:\python\demo\demo\collector\data\news_data.json
+2026-05-05 20:39:03.387 | INFO     | __main__:_save_data:577 - 新增: 0 条, 总计: 21 条
+2026-05-05 20:39:03.387 | INFO     | __main__:run:544 - ==================================================
+2026-05-05 20:39:03.387 | INFO     | __main__:run:545 - 采集任务完成
+2026-05-05 20:39:03.388 | INFO     | __main__:run:546 - 总计采集: 13 条
+2026-05-05 20:39:03.388 | INFO     | __main__:run:547 - 去重后: 13 条
+2026-05-05 20:39:03.388 | INFO     | __main__:run:548 - 分类统计: {'policy': 0, 'news': 13, 'exchange': 0, 'wechat': 0}
+2026-05-05 20:39:03.388 | INFO     | __main__:run:549 - ==================================================
+2026-05-05 23:18:01.869 | INFO     | __main__:run:589 - ==================================================
+2026-05-05 23:18:01.871 | INFO     | __main__:run:590 - 开始数据要素资讯采集任务
+2026-05-05 23:18:01.872 | INFO     | __main__:run:591 - 时间: 2026-05-05T23:18:01.872218
+2026-05-05 23:18:01.872 | INFO     | __main__:run:592 - ==================================================
+2026-05-05 23:18:01.872 | INFO     | __main__:crawl_policy_sources:245 - 开始采集政策法规类资讯...
+2026-05-05 23:18:04.663 | INFO     | __main__:_make_request:69 - 正在请求: https://www.nda.gov.cn/search?q=%E6%95%B0%E6%8D%AE%E4%BA%8C%E5%8D%81%E6%9D%A1
+2026-05-05 23:18:04.861 | WARNING  | __main__:_make_request:72 - 请求返回 404: https://www.nda.gov.cn/search?q=%E6%95%B0%E6%8D%AE%E4%BA%8C%E5%8D%81%E6%9D%A1
+2026-05-05 23:18:04.862 | INFO     | __main__:_make_request:69 - 正在请求: https://www.nda.gov.cn/?s=%E6%95%B0%E6%8D%AE%E4%BA%8C%E5%8D%81%E6%9D%A1
+2026-05-05 23:18:04.904 | INFO     | __main__:_make_request:69 - 正在请求: https://www.nda.gov.cn
+2026-05-05 23:18:04.942 | INFO     | __main__:crawl_policy_sources:263 - 尝试 Playwright 渲染政策页面: 国家数据局
+2026-05-05 23:18:07.484 | INFO     | __main__:_render_page:97 - Playwright 渲染成功: https://www.nda.gov.cn
+2026-05-05 23:18:07.560 | INFO     | __main__:crawl_policy_sources:267 - 从 国家数据局 采集到 51 条政策资讯
+2026-05-05 23:18:11.325 | INFO     | __main__:_make_request:69 - 正在请求: https://www.gov.cn/search?q=%E6%95%B0%E6%8D%AE%E4%BA%8C%E5%8D%81%E6%9D%A1
+2026-05-05 23:18:11.610 | INFO     | __main__:_make_request:69 - 正在请求: https://www.gov.cn/?s=%E6%95%B0%E6%8D%AE%E4%BA%8C%E5%8D%81%E6%9D%A1
+2026-05-05 23:18:11.672 | INFO     | __main__:_make_request:69 - 正在请求: https://www.gov.cn
+2026-05-05 23:18:11.723 | INFO     | __main__:crawl_policy_sources:263 - 尝试 Playwright 渲染政策页面: 中国政府网-数据要素
+2026-05-05 23:18:14.468 | INFO     | __main__:_render_page:97 - Playwright 渲染成功: https://www.gov.cn
+2026-05-05 23:18:21.473 | INFO     | __main__:crawl_policy_sources:267 - 从 中国政府网-数据要素 采集到 0 条政策资讯
+2026-05-05 23:18:23.493 | INFO     | __main__:_save_data:691 - 数据已保存到: E:\python\demo\demo\collector\data\news_data.json
+2026-05-05 23:18:23.494 | INFO     | __main__:_save_data:692 - 新增: 51 条, 总计: 59 条
+2026-05-05 23:18:23.494 | INFO     | __main__:crawl_news_sources:277 - 开始采集行业资讯...
+2026-05-05 23:19:25.442 | INFO     | __main__:_make_request:69 - 正在请求: https://www.chinadep.com/search?q=%E6%95%B0%E6%8D%AE%E8%A6%81%E7%B4%A0
+2026-05-05 23:19:29.153 | WARNING  | __main__:_make_request:72 - 请求返回 404: https://www.chinadep.com/search?q=%E6%95%B0%E6%8D%AE%E8%A6%81%E7%B4%A0
+2026-05-05 23:19:29.153 | INFO     | __main__:_make_request:69 - 正在请求: https://www.chinadep.com/?s=%E6%95%B0%E6%8D%AE%E8%A6%81%E7%B4%A0
+2026-05-05 23:19:36.691 | INFO     | __main__:crawl_news_sources:300 - 从 数据交易网 采集到 3 条资讯
+2026-05-05 23:19:39.465 | INFO     | __main__:_try_rss_feed:196 - 从 RSS 订阅获取到 30 条: https://36kr.com/feed
+2026-05-05 23:19:39.466 | INFO     | __main__:_make_request:69 - 正在请求: https://36kr.com/search?q=%E6%95%B0%E6%8D%AE%E8%A6%81%E7%B4%A0
+2026-05-05 23:19:39.674 | WARNING  | __main__:_make_request:72 - 请求返回 404: https://36kr.com/search?q=%E6%95%B0%E6%8D%AE%E8%A6%81%E7%B4%A0
+2026-05-05 23:19:39.674 | INFO     | __main__:_make_request:69 - 正在请求: https://36kr.com/?s=%E6%95%B0%E6%8D%AE%E8%A6%81%E7%B4%A0
+2026-05-05 23:19:39.879 | INFO     | __main__:_make_request:69 - 正在请求: https://36kr.com
+2026-05-05 23:19:40.053 | INFO     | __main__:crawl_news_sources:296 - 尝试 Playwright 渲染: 36氪
+2026-05-05 23:19:42.987 | INFO     | __main__:_render_page:97 - Playwright 渲染成功: https://36kr.com
+2026-05-05 23:19:43.032 | INFO     | __main__:crawl_news_sources:300 - 从 36氪 采集到 1 条资讯
+2026-05-05 23:19:48.742 | INFO     | __main__:_make_request:69 - 正在请求: https://www.thepaper.cn/search?q=%E6%95%B0%E6%8D%AE%E8%A6%81%E7%B4%A0
+2026-05-05 23:19:49.301 | INFO     | __main__:_make_request:69 - 正在请求: https://www.thepaper.cn/?s=%E6%95%B0%E6%8D%AE%E8%A6%81%E7%B4%A0
+2026-05-05 23:19:49.381 | INFO     | __main__:_make_request:69 - 正在请求: https://www.thepaper.cn
+2026-05-05 23:19:49.463 | INFO     | __main__:crawl_news_sources:296 - 尝试 Playwright 渲染: 澎湃新闻
+2026-05-05 23:19:53.377 | INFO     | __main__:_render_page:97 - Playwright 渲染成功: https://www.thepaper.cn
+2026-05-05 23:20:00.137 | INFO     | __main__:crawl_news_sources:300 - 从 澎湃新闻 采集到 1 条资讯
+2026-05-05 23:20:03.987 | INFO     | __main__:_make_request:69 - 正在请求: https://www.21jingji.com/search?q=%E6%95%B0%E6%8D%AE%E8%A6%81%E7%B4%A0
+2026-05-05 23:20:04.134 | WARNING  | __main__:_make_request:72 - 请求返回 404: https://www.21jingji.com/search?q=%E6%95%B0%E6%8D%AE%E8%A6%81%E7%B4%A0
+2026-05-05 23:20:04.134 | INFO     | __main__:_make_request:69 - 正在请求: https://www.21jingji.com/?s=%E6%95%B0%E6%8D%AE%E8%A6%81%E7%B4%A0
+2026-05-05 23:20:04.506 | INFO     | __main__:_make_request:69 - 正在请求: https://www.21jingji.com
+2026-05-05 23:20:04.598 | INFO     | __main__:crawl_news_sources:296 - 尝试 Playwright 渲染: 21世纪经济报道
+2026-05-05 23:20:08.409 | INFO     | __main__:_render_page:97 - Playwright 渲染成功: https://www.21jingji.com
+2026-05-05 23:20:08.472 | INFO     | __main__:crawl_news_sources:300 - 从 21世纪经济报道 采集到 1 条资讯
+2026-05-05 23:20:10.492 | INFO     | __main__:_save_data:691 - 数据已保存到: E:\python\demo\demo\collector\data\news_data.json
+2026-05-05 23:20:10.492 | INFO     | __main__:_save_data:692 - 新增: 6 条, 总计: 65 条
+2026-05-05 23:20:10.493 | INFO     | __main__:crawl_exchange_sources:310 - 开始采集数据交易所资讯...
+2026-05-05 23:20:11.992 | INFO     | __main__:_make_request:69 - 正在请求: https://www.bjidex.com
+2026-05-05 23:20:12.176 | INFO     | __main__:crawl_exchange_sources:323 - 从 北京国际大数据交易所 采集到 0 条资讯
+2026-05-05 23:23:02.766 | INFO     | __main__:_make_request:69 - 正在请求: https://www.gbdex.com
+2026-05-05 23:23:12.780 | WARNING  | __main__:_make_request:76 - 请求失败(重试 1/3): https://www.gbdex.com, 错误: HTTPSConnectionPool(host='www.gbdex.com', port=443): Max retries exceeded with url: / (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.gbdex.com', port=443) at 0x20c1a6efbe0>, 'Connection to www.gbdex.com timed out. (connect timeout=10)'))
+2026-05-05 23:23:16.782 | INFO     | __main__:_make_request:69 - 正在请求: https://www.gbdex.com
+2026-05-05 23:23:26.788 | WARNING  | __main__:_make_request:76 - 请求失败(重试 2/3): https://www.gbdex.com, 错误: HTTPSConnectionPool(host='www.gbdex.com', port=443): Max retries exceeded with url: / (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.gbdex.com', port=443) at 0x20c1a6ee710>, 'Connection to www.gbdex.com timed out. (connect timeout=10)'))
+2026-05-05 23:23:30.798 | INFO     | __main__:_make_request:69 - 正在请求: https://www.gbdex.com
+2026-05-05 23:23:40.819 | WARNING  | __main__:_make_request:76 - 请求失败(重试 3/3): https://www.gbdex.com, 错误: HTTPSConnectionPool(host='www.gbdex.com', port=443): Max retries exceeded with url: / (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.gbdex.com', port=443) at 0x20c1a6ee4d0>, 'Connection to www.gbdex.com timed out. (connect timeout=10)'))
+2026-05-05 23:23:44.827 | INFO     | __main__:_make_request:69 - 正在请求: https://www.gbdex.com
+2026-05-05 23:23:54.833 | WARNING  | __main__:_make_request:79 - 请求失败(已达最大重试): https://www.gbdex.com, 错误: HTTPSConnectionPool(host='www.gbdex.com', port=443): Max retries exceeded with url: / (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.gbdex.com', port=443) at 0x20c1a6eddb0>, 'Connection to www.gbdex.com timed out. (connect timeout=10)'))
+2026-05-05 23:23:54.834 | INFO     | __main__:crawl_exchange_sources:323 - 从 贵阳大数据交易所 采集到 0 条资讯
+2026-05-05 23:23:56.851 | INFO     | __main__:_save_data:691 - 数据已保存到: E:\python\demo\demo\collector\data\news_data.json
+2026-05-05 23:23:56.851 | INFO     | __main__:_save_data:692 - 新增: 0 条, 总计: 65 条
+2026-05-05 23:23:56.851 | INFO     | __main__:crawl_wechat_articles:333 - 开始采集微信公众号文章...
+2026-05-05 23:23:56.852 | INFO     | __main__:_make_request:69 - 正在请求: https://weixin.sogou.com/weixin?type=2&query=%E6%95%B0%E6%8D%AE%E8%B5%84%E4%BA%A7&ie=utf8
+2026-05-05 23:23:57.215 | INFO     | __main__:crawl_wechat_articles:354 - 关键词 '数据资产' 搜索到 0 条公众号文章
+2026-05-05 23:24:01.229 | INFO     | __main__:_make_request:69 - 正在请求: https://weixin.sogou.com/weixin?type=2&query=%E5%85%AC%E5%85%B1%E6%95%B0%E6%8D%AE%E6%8E%88%E6%9D%83%E8%BF%90%E8%90%A5&ie=utf8
+2026-05-05 23:24:01.453 | INFO     | __main__:crawl_wechat_articles:354 - 关键词 '公共数据授权运营' 搜索到 0 条公众号文章
+2026-05-05 23:24:05.455 | INFO     | __main__:_make_request:69 - 正在请求: https://weixin.sogou.com/weixin?type=2&query=%E6%95%B0%E6%8D%AE%E8%A6%81%E7%B4%A0%E5%B8%82%E5%9C%BA%E5%8C%96&ie=utf8
+2026-05-05 23:24:05.703 | INFO     | __main__:crawl_wechat_articles:354 - 关键词 '数据要素市场化' 搜索到 0 条公众号文章
+2026-05-05 23:24:09.713 | INFO     | __main__:_make_request:69 - 正在请求: https://weixin.sogou.com/weixin?type=2&query=%E6%95%B0%E6%8D%AE%E8%B5%84%E6%9C%AC%E5%8C%96&ie=utf8
+2026-05-05 23:24:09.936 | INFO     | __main__:crawl_wechat_articles:354 - 关键词 '数据资本化' 搜索到 0 条公众号文章
+2026-05-05 23:24:13.938 | INFO     | __main__:_make_request:69 - 正在请求: https://weixin.sogou.com/weixin?type=2&query=%E6%95%B0%E6%8D%AE%E8%B4%A2%E6%94%BF&ie=utf8
+2026-05-05 23:24:14.153 | INFO     | __main__:crawl_wechat_articles:354 - 关键词 '数据财政' 搜索到 0 条公众号文章
+2026-05-05 23:24:18.163 | INFO     | __main__:_save_data:691 - 数据已保存到: E:\python\demo\demo\collector\data\news_data.json
+2026-05-05 23:24:18.163 | INFO     | __main__:_save_data:692 - 新增: 0 条, 总计: 65 条
+2026-05-05 23:24:18.163 | INFO     | __main__:run:636 - 开始获取文章详细内容...
+2026-05-05 23:24:18.163 | INFO     | __main__:_make_request:69 - 正在请求: https://www.nda.gov.cn/sjj/swdt/xwfb/0429/20260429162826395159001_pc.html
+2026-05-05 23:24:18.322 | INFO     | __main__:run:647 - 已获取 1/57 篇文章内容
+2026-05-05 23:24:20.329 | INFO     | __main__:_make_request:69 - 正在请求: https://www.nda.gov.cn/sjj/zwgk/tzgg/0428/20260428215540161552208_pc.html
+2026-05-05 23:24:20.374 | INFO     | __main__:run:647 - 已获取 2/57 篇文章内容
+2026-05-05 23:24:22.387 | INFO     | __main__:_make_request:69 - 正在请求: https://www.nda.gov.cn/sjj/zwgk/tzgg/0427/20260427215820802616908_pc.html
+2026-05-05 23:24:22.445 | INFO     | __main__:run:647 - 已获取 3/57 篇文章内容
+2026-05-05 23:24:24.451 | INFO     | __main__:_make_request:69 - 正在请求: https://www.nda.gov.cn/sjj/zwgk/tzgg/0427/20260427194243782883135_pc.html
+2026-05-05 23:24:24.567 | INFO     | __main__:run:647 - 已获取 4/57 篇文章内容
+2026-05-05 23:24:26.572 | INFO     | __main__:_make_request:69 - 正在请求: https://www.nda.gov.cn/sjj/zwgk/tzgg/0421/20260421161901902889435_pc.html
+2026-05-05 23:24:26.639 | INFO     | __main__:run:647 - 已获取 5/57 篇文章内容
+2026-05-05 23:24:28.649 | INFO     | __main__:_make_request:69 - 正在请求: https://www.nda.gov.cn/sjj/zwgk/tzgg/0409/20260409092900412958913_pc.html
+2026-05-05 23:24:28.745 | INFO     | __main__:run:647 - 已获取 6/57 篇文章内容
+2026-05-05 23:24:30.756 | INFO     | __main__:_make_request:69 - 正在请求: https://www.nda.gov.cn/sjj/jgsz/jld/llh/llhldhd/0501/20260501133200564947672_pc.html
+2026-05-05 23:24:30.821 | INFO     | __main__:run:647 - 已获取 7/57 篇文章内容
+2026-05-05 23:24:32.834 | INFO     | __main__:_make_request:69 - 正在请求: https://www.nda.gov.cn/sjj/jgsz/jld/llh/llhldhd/0430/20260430130158592119071_pc.html
+2026-05-05 23:24:32.897 | INFO     | __main__:run:647 - 已获取 8/57 篇文章内容
+2026-05-05 23:24:34.899 | INFO     | __main__:_make_request:69 - 正在请求: https://www.nda.gov.cn/sjj/swdt/sjdt/0428/20260428104233455498098_pc.html
+2026-05-05 23:24:34.972 | INFO     | __main__:run:647 - 已获取 9/57 篇文章内容
+2026-05-05 23:24:36.975 | INFO     | __main__:_make_request:69 - 正在请求: https://www.nda.gov.cn/sjj/swdt/sjdt/0410/20260410211657886512631_pc.html
+2026-05-05 23:24:37.057 | INFO     | __main__:run:647 - 已获取 10/57 篇文章内容
+2026-05-05 23:24:39.067 | INFO     | __main__:_make_request:69 - 正在请求: https://www.nda.gov.cn/sjj/swdt/sjdt/0331/20260331220221038741048_pc.html
+2026-05-05 23:24:39.181 | INFO     | __main__:run:647 - 已获取 11/57 篇文章内容
+2026-05-05 23:24:41.182 | INFO     | __main__:_make_request:69 - 正在请求: https://www.nda.gov.cn/sjj/swdt/sjdt/0302/20260302202402550319888_pc.html
+2026-05-05 23:24:41.292 | INFO     | __main__:run:647 - 已获取 12/57 篇文章内容
+2026-05-05 23:24:43.300 | INFO     | __main__:_make_request:69 - 正在请求: https://www.nda.gov.cn/sjj/swdt/sjdt/0213/20260213191900035517557_pc.html
+2026-05-05 23:24:43.388 | INFO     | __main__:run:647 - 已获取 13/57 篇文章内容
+2026-05-05 23:24:45.392 | INFO     | __main__:_make_request:69 - 正在请求: https://www.nda.gov.cn/sjj/swdt/sjdt/0207/20260207120936839984285_pc.html
+2026-05-05 23:24:45.472 | INFO     | __main__:run:647 - 已获取 14/57 篇文章内容
+2026-05-05 23:24:47.473 | INFO     | __main__:_make_request:69 - 正在请求: https://www.nda.gov.cn/sjj/swdt/dfdt/0403/20260403215658815729399_pc.html
+2026-05-05 23:24:47.516 | INFO     | __main__:run:647 - 已获取 15/57 篇文章内容
+2026-05-05 23:24:49.522 | INFO     | __main__:_make_request:69 - 正在请求: https://www.nda.gov.cn/sjj/swdt/dfdt/0331/20260331215916095912484_pc.html
+2026-05-05 23:24:49.562 | INFO     | __main__:run:647 - 已获取 16/57 篇文章内容
+2026-05-05 23:24:51.564 | INFO     | __main__:_make_request:69 - 正在请求: https://www.nda.gov.cn/sjj/zwgk/zcfb/0205/20260205185635251370340_pc.html
+2026-05-05 23:24:51.610 | INFO     | __main__:run:647 - 已获取 17/57 篇文章内容
+2026-05-05 23:24:53.620 | INFO     | __main__:_make_request:69 - 正在请求: https://www.nda.gov.cn/sjj/zwgk/zcjd/0320/20260320161239407376381_pc.html
+2026-05-05 23:24:53.705 | INFO     | __main__:run:647 - 已获取 18/57 篇文章内容
+2026-05-05 23:24:55.709 | INFO     | __main__:_make_request:69 - 正在请求: https://www.nda.gov.cn/sjj/zwgk/zjjd/0429/20260429133557149406600_pc.html
+2026-05-05 23:24:55.746 | INFO     | __main__:run:647 - 已获取 19/57 篇文章内容
+2026-05-05 23:24:57.747 | INFO     | __main__:_make_request:69 - 正在请求: https://www.nda.gov.cn/sjj/ywpd/zcgh/0331/20260331110454416763159_pc.html
+2026-05-05 23:24:57.852 | INFO     | __main__:run:647 - 已获取 20/57 篇文章内容
+2026-05-05 23:24:59.860 | INFO     | __main__:_make_request:69 - 正在请求: https://www.nda.gov.cn/sjj/ywpd/zcgh/0304/20260303170323071267841_pc.html
+2026-05-05 23:24:59.952 | INFO     | __main__:run:647 - 已获取 21/57 篇文章内容
+2026-05-05 23:25:01.961 | INFO     | __main__:_make_request:69 - 正在请求: https://www.nda.gov.cn/sjj/ywpd/zcgh/0303/20260226133602630735233_pc.html
+2026-05-05 23:25:02.026 | INFO     | __main__:run:647 - 已获取 22/57 篇文章内容
+2026-05-05 23:25:04.041 | INFO     | __main__:_make_request:69 - 正在请求: https://www.nda.gov.cn/sjj/ywpd/zcgh/0302/20260226132703357527723_pc.html
+2026-05-05 23:25:04.081 | INFO     | __main__:run:647 - 已获取 23/57 篇文章内容
+2026-05-05 23:25:06.086 | INFO     | __main__:_make_request:69 - 正在请求: https://www.nda.gov.cn/sjj/ywpd/zcgh/0301/20260226131559039204677_pc.html
+2026-05-05 23:25:06.126 | INFO     | __main__:run:647 - 已获取 24/57 篇文章内容
+2026-05-05 23:25:08.134 | INFO     | __main__:_make_request:69 - 正在请求: https://www.nda.gov.cn/sjj/ywpd/zcgh/0228/20260226130408260651437_pc.html
+2026-05-05 23:25:08.231 | INFO     | __main__:run:647 - 已获取 25/57 篇文章内容
+2026-05-05 23:25:10.242 | INFO     | __main__:_make_request:69 - 正在请求: https://www.nda.gov.cn/sjj/ywpd/zcgh/0227/20260226114943442122406_pc.html
+2026-05-05 23:25:10.310 | INFO     | __main__:run:647 - 已获取 26/57 篇文章内容
+2026-05-05 23:25:12.315 | INFO     | __main__:_make_request:69 - 正在请求: https://www.nda.gov.cn/sjj/ywpd/zcgh/0226/20260225162017752841564_pc.html
+2026-05-05 23:25:12.395 | INFO     | __main__:run:647 - 已获取 27/57 篇文章内容
+2026-05-05 23:25:14.396 | INFO     | __main__:_make_request:69 - 正在请求: https://www.nda.gov.cn/sjj/ywpd/sjzy/0430/20260430110107300705938_pc.html
+2026-05-05 23:25:14.462 | INFO     | __main__:run:647 - 已获取 28/57 篇文章内容
+2026-05-05 23:25:16.470 | INFO     | __main__:_make_request:69 - 正在请求: https://www.nda.gov.cn/sjj/ywpd/sjzy/0331/20260331220221038741048_pc.html
+2026-05-05 23:25:16.571 | INFO     | __main__:run:647 - 已获取 29/57 篇文章内容
+2026-05-05 23:25:18.578 | INFO     | __main__:_make_request:69 - 正在请求: https://www.nda.gov.cn/sjj/ywpd/sjzy/0211/20260206214312649022491_pc.html
+2026-05-05 23:25:18.837 | INFO     | __main__:run:647 - 已获取 30/57 篇文章内容
+2026-05-05 23:25:20.842 | INFO     | __main__:_make_request:69 - 正在请求: https://www.nda.gov.cn/sjj/ywpd/szjj/0429/20260429223910961386233_pc.html
+2026-05-05 23:25:20.942 | INFO     | __main__:run:647 - 已获取 31/57 篇文章内容
+2026-05-05 23:25:22.951 | INFO     | __main__:_make_request:69 - 正在请求: https://www.nda.gov.cn/sjj/ywpd/szjj/0429/20260429220056211494277_pc.html
+2026-05-05 23:25:23.011 | INFO     | __main__:run:647 - 已获取 32/57 篇文章内容
+2026-05-05 23:25:25.013 | INFO     | __main__:_make_request:69 - 正在请求: https://www.nda.gov.cn/sjj/ywpd/szjj/0305/20260305102240837764124_pc.html
+2026-05-05 23:25:25.084 | INFO     | __main__:run:647 - 已获取 33/57 篇文章内容
+2026-05-05 23:25:27.088 | INFO     | __main__:_make_request:69 - 正在请求: https://www.nda.gov.cn/sjj/ywpd/szjj/1204/20251203205247795336335_pc.html
+2026-05-05 23:25:27.159 | INFO     | __main__:run:647 - 已获取 34/57 篇文章内容
+2026-05-05 23:25:29.163 | INFO     | __main__:_make_request:69 - 正在请求: https://www.nda.gov.cn/sjj/ywpd/szjj/1015/20251015165833304730555_pc.html
+2026-05-05 23:25:29.266 | INFO     | __main__:run:647 - 已获取 35/57 篇文章内容
+2026-05-05 23:25:31.273 | INFO     | __main__:_make_request:69 - 正在请求: https://www.nda.gov.cn/sjj/ywpd/szjj/0926/20250926212902426738846_pc.html
+2026-05-05 23:25:31.529 | INFO     | __main__:run:647 - 已获取 36/57 篇文章内容
+2026-05-05 23:25:33.537 | INFO     | __main__:_make_request:69 - 正在请求: https://www.nda.gov.cn/sjj/ywpd/szjj/0909/20250909223035231794953_pc.html
+2026-05-05 23:25:33.622 | INFO     | __main__:run:647 - 已获取 37/57 篇文章内容
+2026-05-05 23:25:35.630 | INFO     | __main__:_make_request:69 - 正在请求: https://www.nda.gov.cn/sjj/ywpd/szjj/0707/20250707213021261383849_pc.html
+2026-05-05 23:25:35.900 | INFO     | __main__:run:647 - 已获取 38/57 篇文章内容
+2026-05-05 23:25:37.909 | INFO     | __main__:_make_request:69 - 正在请求: https://www.nda.gov.cn/sjj/ywpd/szsh/1031/20251031115658993647951_pc.html
+2026-05-05 23:25:38.264 | INFO     | __main__:run:647 - 已获取 39/57 篇文章内容
+2026-05-05 23:25:40.278 | INFO     | __main__:_make_request:69 - 正在请求: https://www.nda.gov.cn/sjj/ywpd/szsh/1031/20251031113517721281473_pc.html
+2026-05-05 23:25:40.321 | INFO     | __main__:run:647 - 已获取 40/57 篇文章内容
+2026-05-05 23:25:42.331 | INFO     | __main__:_make_request:69 - 正在请求: https://www.nda.gov.cn/sjj/ywpd/szsh/1010/20250828203356425221494_pc.html
+2026-05-05 23:25:42.400 | INFO     | __main__:run:647 - 已获取 41/57 篇文章内容
+2026-05-05 23:25:44.408 | INFO     | __main__:_make_request:69 - 正在请求: https://www.nda.gov.cn/sjj/ywpd/szsh/0415/20250415122126078410328_pc.html
+2026-05-05 23:25:44.468 | INFO     | __main__:run:647 - 已获取 42/57 篇文章内容
+2026-05-05 23:25:46.473 | INFO     | __main__:_make_request:69 - 正在请求: https://www.nda.gov.cn/sjj/ywpd/szsh/0117/20250117141935016432388_pc.html
+2026-05-05 23:25:46.601 | INFO     | __main__:run:647 - 已获取 43/57 篇文章内容
+2026-05-05 23:25:48.610 | INFO     | __main__:_make_request:69 - 正在请求: https://www.nda.gov.cn/sjj/ywpd/szkjyjcss/0228/20260228171848897152605_pc.html
+2026-05-05 23:25:48.748 | INFO     | __main__:run:647 - 已获取 44/57 篇文章内容
+2026-05-05 23:25:50.760 | INFO     | __main__:_make_request:69 - 正在请求: https://www.nda.gov.cn/sjj/ywpd/szkjyjcss/1231/20251231140559685683190_pc.html
+2026-05-05 23:25:50.799 | INFO     | __main__:run:647 - 已获取 45/57 篇文章内容
+2026-05-05 23:25:52.804 | INFO     | __main__:_make_request:69 - 正在请求: https://www.nda.gov.cn/sjj/ywpd/szkjyjcss/1224/20251224214256383742013_pc.html
+2026-05-05 23:25:52.842 | INFO     | __main__:run:647 - 已获取 46/57 篇文章内容
+2026-05-05 23:25:54.849 | INFO     | __main__:_make_request:69 - 正在请求: https://www.nda.gov.cn/sjj/ywpd/gjjlhz/0430/20260430164740535030988_pc.html
+2026-05-05 23:25:54.888 | INFO     | __main__:run:647 - 已获取 47/57 篇文章内容
+2026-05-05 23:25:56.890 | INFO     | __main__:_make_request:69 - 正在请求: https://www.nda.gov.cn/sjj/ywpd/gjjlhz/1215/20251215173009849094704_pc.html
+2026-05-05 23:25:57.068 | INFO     | __main__:run:647 - 已获取 48/57 篇文章内容
+2026-05-05 23:25:59.071 | INFO     | __main__:_make_request:69 - 正在请求: https://www.nda.gov.cn/sjj/ywpd/gjjlhz/0902/20250902232634899933561_pc.html
+2026-05-05 23:25:59.192 | INFO     | __main__:run:647 - 已获取 49/57 篇文章内容
+2026-05-05 23:26:01.204 | INFO     | __main__:_make_request:69 - 正在请求: https://www.nda.gov.cn/sjj/ywpd/gjjlhz/0717/20250717220535428439409_pc.html
+2026-05-05 23:26:01.332 | INFO     | __main__:run:647 - 已获取 50/57 篇文章内容
+2026-05-05 23:26:03.334 | INFO     | __main__:_make_request:69 - 正在请求: https://www.nda.gov.cn/sjj/ywpd/gjjlhz/0713/20250713153353728653064_pc.html
+2026-05-05 23:26:03.438 | INFO     | __main__:run:647 - 已获取 51/57 篇文章内容
+2026-05-05 23:26:05.451 | INFO     | __main__:_make_request:69 - 正在请求: https://nidts.chinadep.com/
+2026-05-05 23:26:09.949 | INFO     | __main__:_render_page:97 - Playwright 渲染成功: https://nidts.chinadep.com/
+2026-05-05 23:26:09.990 | INFO     | __main__:run:647 - 已获取 52/57 篇文章内容
+2026-05-05 23:26:11.994 | INFO     | __main__:_make_request:69 - 正在请求: https://www.chinadep.com/website/transaction-service
+2026-05-05 23:26:12.176 | INFO     | __main__:run:647 - 已获取 53/57 篇文章内容
+2026-05-05 23:26:14.179 | INFO     | __main__:_make_request:69 - 正在请求: https://dtxp.chinadep.com/home/index
+2026-05-05 23:26:21.086 | INFO     | __main__:_render_page:97 - Playwright 渲染成功: https://dtxp.chinadep.com/home/index
+2026-05-05 23:26:21.141 | INFO     | __main__:run:647 - 已获取 54/57 篇文章内容
+2026-05-05 23:26:23.145 | INFO     | __main__:_make_request:69 - 正在请求: https://36kr.com/user/14286433
+2026-05-05 23:26:27.105 | INFO     | __main__:_render_page:97 - Playwright 渲染成功: https://36kr.com/user/14286433
+2026-05-05 23:26:27.118 | INFO     | __main__:run:647 - 已获取 55/57 篇文章内容
+2026-05-05 23:26:29.128 | INFO     | __main__:_make_request:69 - 正在请求: https://www.thepaper.cn/newsDetail_forward_33094106
+2026-05-05 23:26:29.257 | INFO     | __main__:run:647 - 已获取 56/57 篇文章内容
+2026-05-05 23:26:31.268 | INFO     | __main__:_make_request:69 - 正在请求: https://www.21jingji.com/article/20260210/herald/92fab891dfb3049079183520fd41dd67.html
+2026-05-05 23:26:31.440 | INFO     | __main__:run:647 - 已获取 57/57 篇文章内容
+2026-05-05 23:26:33.456 | INFO     | __main__:_save_data:691 - 数据已保存到: E:\python\demo\demo\collector\data\news_data.json
+2026-05-05 23:26:33.456 | INFO     | __main__:_save_data:692 - 新增: 0 条, 总计: 65 条
+2026-05-05 23:26:33.456 | INFO     | __main__:run:659 - ==================================================
+2026-05-05 23:26:33.456 | INFO     | __main__:run:660 - 采集任务完成
+2026-05-05 23:26:33.456 | INFO     | __main__:run:661 - 总计采集: 57 条
+2026-05-05 23:26:33.456 | INFO     | __main__:run:662 - 去重后: 57 条
+2026-05-05 23:26:33.456 | INFO     | __main__:run:663 - 分类统计: {'policy': 51, 'news': 6, 'exchange': 0, 'wechat': 0}
+2026-05-05 23:26:33.456 | INFO     | __main__:run:664 - ==================================================
+2026-05-05 23:33:28.166 | INFO     | __main__:run:601 - ==================================================
+2026-05-05 23:33:28.167 | INFO     | __main__:run:602 - 开始数据要素资讯采集任务
+2026-05-05 23:33:28.168 | INFO     | __main__:run:603 - 时间: 2026-05-05T23:33:28.168322
+2026-05-05 23:33:28.168 | INFO     | __main__:run:604 - ==================================================
+2026-05-05 23:33:28.168 | INFO     | __main__:crawl_policy_sources:245 - 开始采集政策法规类资讯...
+2026-05-05 23:33:30.083 | INFO     | __main__:_make_request:69 - 正在请求: https://www.nda.gov.cn/search?q=%E6%95%B0%E6%8D%AE%E4%BA%8C%E5%8D%81%E6%9D%A1
+2026-05-05 23:33:30.365 | WARNING  | __main__:_make_request:72 - 请求返回 404: https://www.nda.gov.cn/search?q=%E6%95%B0%E6%8D%AE%E4%BA%8C%E5%8D%81%E6%9D%A1
+2026-05-05 23:33:30.366 | INFO     | __main__:_make_request:69 - 正在请求: https://www.nda.gov.cn/?s=%E6%95%B0%E6%8D%AE%E4%BA%8C%E5%8D%81%E6%9D%A1
+2026-05-05 23:33:30.407 | INFO     | __main__:_make_request:69 - 正在请求: https://www.nda.gov.cn
+2026-05-05 23:33:30.450 | INFO     | __main__:crawl_policy_sources:263 - 尝试 Playwright 渲染政策页面: 国家数据局
+2026-05-05 23:33:33.120 | INFO     | __main__:_render_page:97 - Playwright 渲染成功: https://www.nda.gov.cn
+2026-05-05 23:33:33.159 | INFO     | __main__:crawl_policy_sources:267 - 从 国家数据局 采集到 51 条政策资讯
+2026-05-05 23:33:36.752 | INFO     | __main__:_make_request:69 - 正在请求: https://www.gov.cn/search?q=%E6%95%B0%E6%8D%AE%E4%BA%8C%E5%8D%81%E6%9D%A1
+2026-05-05 23:33:37.069 | INFO     | __main__:_make_request:69 - 正在请求: https://www.gov.cn/?s=%E6%95%B0%E6%8D%AE%E4%BA%8C%E5%8D%81%E6%9D%A1
+2026-05-05 23:33:37.123 | INFO     | __main__:_make_request:69 - 正在请求: https://www.gov.cn
+2026-05-05 23:33:37.177 | INFO     | __main__:crawl_policy_sources:263 - 尝试 Playwright 渲染政策页面: 中国政府网-数据要素
+2026-05-05 23:33:40.947 | INFO     | __main__:_render_page:97 - Playwright 渲染成功: https://www.gov.cn
+2026-05-05 23:33:47.074 | INFO     | __main__:crawl_policy_sources:267 - 从 中国政府网-数据要素 采集到 0 条政策资讯
+2026-05-05 23:33:49.092 | INFO     | __main__:_save_data:703 - 数据已保存到: e:\python\demo\demo\collector\data\news_data.json
+2026-05-05 23:33:49.093 | INFO     | __main__:_save_data:704 - 新增: 0 条, 总计: 65 条
+2026-05-05 23:33:49.093 | INFO     | __main__:crawl_news_sources:277 - 开始采集行业资讯...
+2026-05-05 23:34:31.888 | INFO     | __main__:_make_request:69 - 正在请求: https://www.chinadep.com/search?q=%E6%95%B0%E6%8D%AE%E8%A6%81%E7%B4%A0
+2026-05-05 23:35:02.025 | WARNING  | __main__:_make_request:76 - 请求失败(重试 1/3): https://www.chinadep.com/search?q=%E6%95%B0%E6%8D%AE%E8%A6%81%E7%B4%A0, 错误: HTTPSConnectionPool(host='www.chinadep.com', port=443): Read timed out. (read timeout=30)
+2026-05-05 23:35:06.038 | INFO     | __main__:_make_request:69 - 正在请求: https://www.chinadep.com/search?q=%E6%95%B0%E6%8D%AE%E8%A6%81%E7%B4%A0
+2026-05-05 23:35:22.415 | WARNING  | __main__:_make_request:72 - 请求返回 404: https://www.chinadep.com/search?q=%E6%95%B0%E6%8D%AE%E8%A6%81%E7%B4%A0
+2026-05-05 23:35:22.416 | INFO     | __main__:_make_request:69 - 正在请求: https://www.chinadep.com/?s=%E6%95%B0%E6%8D%AE%E8%A6%81%E7%B4%A0
+2026-05-05 23:35:26.370 | INFO     | __main__:crawl_news_sources:300 - 从 数据交易网 采集到 3 条资讯
+2026-05-05 23:35:29.715 | INFO     | __main__:_make_request:69 - 正在请求: https://36kr.com/search?q=%E6%95%B0%E6%8D%AE%E8%A6%81%E7%B4%A0
+2026-05-05 23:35:29.892 | INFO     | __main__:_make_request:69 - 正在请求: https://36kr.com/?s=%E6%95%B0%E6%8D%AE%E8%A6%81%E7%B4%A0
+2026-05-05 23:35:30.091 | INFO     | __main__:_make_request:69 - 正在请求: https://36kr.com
+2026-05-05 23:35:30.249 | INFO     | __main__:crawl_news_sources:296 - 尝试 Playwright 渲染: 36氪
+2026-05-05 23:35:33.792 | INFO     | __main__:_render_page:97 - Playwright 渲染成功: https://36kr.com
+2026-05-05 23:35:40.719 | INFO     | __main__:crawl_news_sources:300 - 从 36氪 采集到 0 条资讯
+2026-05-05 23:35:46.077 | INFO     | __main__:_make_request:69 - 正在请求: https://www.thepaper.cn/search?q=%E6%95%B0%E6%8D%AE%E8%A6%81%E7%B4%A0
+2026-05-05 23:35:46.493 | INFO     | __main__:_make_request:69 - 正在请求: https://www.thepaper.cn/?s=%E6%95%B0%E6%8D%AE%E8%A6%81%E7%B4%A0
+2026-05-05 23:35:46.553 | INFO     | __main__:_make_request:69 - 正在请求: https://www.thepaper.cn
+2026-05-05 23:35:46.622 | INFO     | __main__:crawl_news_sources:296 - 尝试 Playwright 渲染: 澎湃新闻
+2026-05-05 23:35:50.343 | INFO     | __main__:_render_page:97 - Playwright 渲染成功: https://www.thepaper.cn
+2026-05-05 23:35:57.561 | INFO     | __main__:crawl_news_sources:300 - 从 澎湃新闻 采集到 1 条资讯
+2026-05-05 23:36:01.709 | INFO     | __main__:_make_request:69 - 正在请求: https://www.21jingji.com/search?q=%E6%95%B0%E6%8D%AE%E8%A6%81%E7%B4%A0
+2026-05-05 23:36:02.001 | WARNING  | __main__:_make_request:72 - 请求返回 404: https://www.21jingji.com/search?q=%E6%95%B0%E6%8D%AE%E8%A6%81%E7%B4%A0
+2026-05-05 23:36:02.002 | INFO     | __main__:_make_request:69 - 正在请求: https://www.21jingji.com/?s=%E6%95%B0%E6%8D%AE%E8%A6%81%E7%B4%A0
+2026-05-05 23:36:02.356 | INFO     | __main__:_make_request:69 - 正在请求: https://www.21jingji.com
+2026-05-05 23:36:02.473 | INFO     | __main__:crawl_news_sources:296 - 尝试 Playwright 渲染: 21世纪经济报道
+2026-05-05 23:36:05.904 | INFO     | __main__:_render_page:97 - Playwright 渲染成功: https://www.21jingji.com
+2026-05-05 23:36:05.937 | INFO     | __main__:crawl_news_sources:300 - 从 21世纪经济报道 采集到 1 条资讯
+2026-05-05 23:36:07.959 | INFO     | __main__:_save_data:703 - 数据已保存到: e:\python\demo\demo\collector\data\news_data.json
+2026-05-05 23:36:07.959 | INFO     | __main__:_save_data:704 - 新增: 0 条, 总计: 65 条
+2026-05-05 23:36:07.959 | INFO     | __main__:crawl_exchange_sources:310 - 开始采集数据交易所资讯...
+2026-05-05 23:36:09.339 | INFO     | __main__:_make_request:69 - 正在请求: https://www.bjidex.com
+2026-05-05 23:36:09.558 | INFO     | __main__:crawl_exchange_sources:323 - 从 北京国际大数据交易所 采集到 0 条资讯
+2026-05-05 23:39:00.169 | INFO     | __main__:_make_request:69 - 正在请求: https://www.gbdex.com
+2026-05-05 23:39:10.182 | WARNING  | __main__:_make_request:76 - 请求失败(重试 1/3): https://www.gbdex.com, 错误: HTTPSConnectionPool(host='www.gbdex.com', port=443): Max retries exceeded with url: / (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.gbdex.com', port=443) at 0x247efa820e0>, 'Connection to www.gbdex.com timed out. (connect timeout=10)'))
+2026-05-05 23:39:14.197 | INFO     | __main__:_make_request:69 - 正在请求: https://www.gbdex.com
+2026-05-05 23:39:24.216 | WARNING  | __main__:_make_request:76 - 请求失败(重试 2/3): https://www.gbdex.com, 错误: HTTPSConnectionPool(host='www.gbdex.com', port=443): Max retries exceeded with url: / (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.gbdex.com', port=443) at 0x247efa81db0>, 'Connection to www.gbdex.com timed out. (connect timeout=10)'))
+2026-05-05 23:39:28.228 | INFO     | __main__:_make_request:69 - 正在请求: https://www.gbdex.com
+2026-05-05 23:39:38.245 | WARNING  | __main__:_make_request:76 - 请求失败(重试 3/3): https://www.gbdex.com, 错误: HTTPSConnectionPool(host='www.gbdex.com', port=443): Max retries exceeded with url: / (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.gbdex.com', port=443) at 0x247efa81990>, 'Connection to www.gbdex.com timed out. (connect timeout=10)'))
+2026-05-05 23:39:42.254 | INFO     | __main__:_make_request:69 - 正在请求: https://www.gbdex.com
+2026-05-05 23:39:52.271 | WARNING  | __main__:_make_request:79 - 请求失败(已达最大重试): https://www.gbdex.com, 错误: HTTPSConnectionPool(host='www.gbdex.com', port=443): Max retries exceeded with url: / (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.gbdex.com', port=443) at 0x247efa81510>, 'Connection to www.gbdex.com timed out. (connect timeout=10)'))
+2026-05-05 23:39:52.272 | INFO     | __main__:crawl_exchange_sources:323 - 从 贵阳大数据交易所 采集到 0 条资讯
+2026-05-05 23:39:54.290 | INFO     | __main__:_save_data:703 - 数据已保存到: e:\python\demo\demo\collector\data\news_data.json
+2026-05-05 23:39:54.290 | INFO     | __main__:_save_data:704 - 新增: 0 条, 总计: 65 条
+2026-05-05 23:39:54.291 | INFO     | __main__:crawl_wechat_articles:333 - 开始采集微信公众号文章...
+2026-05-05 23:39:54.291 | INFO     | __main__:_make_request:69 - 正在请求: https://weixin.sogou.com/weixin?type=2&query=%E6%95%B0%E6%8D%AE%E8%B5%84%E4%BA%A7&ie=utf8
+2026-05-05 23:39:54.665 | INFO     | __main__:crawl_wechat_articles:354 - 关键词 '数据资产' 搜索到 0 条公众号文章
+2026-05-05 23:39:58.670 | INFO     | __main__:_make_request:69 - 正在请求: https://weixin.sogou.com/weixin?type=2&query=%E5%85%AC%E5%85%B1%E6%95%B0%E6%8D%AE%E6%8E%88%E6%9D%83%E8%BF%90%E8%90%A5&ie=utf8
+2026-05-05 23:39:58.870 | INFO     | __main__:crawl_wechat_articles:354 - 关键词 '公共数据授权运营' 搜索到 0 条公众号文章
+2026-05-05 23:40:02.876 | INFO     | __main__:_make_request:69 - 正在请求: https://weixin.sogou.com/weixin?type=2&query=%E6%95%B0%E6%8D%AE%E8%A6%81%E7%B4%A0%E5%B8%82%E5%9C%BA%E5%8C%96&ie=utf8
+2026-05-05 23:40:03.072 | INFO     | __main__:crawl_wechat_articles:354 - 关键词 '数据要素市场化' 搜索到 0 条公众号文章
+2026-05-05 23:40:07.081 | INFO     | __main__:_make_request:69 - 正在请求: https://weixin.sogou.com/weixin?type=2&query=%E6%95%B0%E6%8D%AE%E8%B5%84%E6%9C%AC%E5%8C%96&ie=utf8
+2026-05-05 23:40:07.283 | INFO     | __main__:crawl_wechat_articles:354 - 关键词 '数据资本化' 搜索到 0 条公众号文章
+2026-05-05 23:40:11.290 | INFO     | __main__:_make_request:69 - 正在请求: https://weixin.sogou.com/weixin?type=2&query=%E6%95%B0%E6%8D%AE%E8%B4%A2%E6%94%BF&ie=utf8
+2026-05-05 23:40:11.504 | INFO     | __main__:crawl_wechat_articles:354 - 关键词 '数据财政' 搜索到 0 条公众号文章
+2026-05-05 23:40:15.509 | INFO     | __main__:_save_data:703 - 数据已保存到: e:\python\demo\demo\collector\data\news_data.json
+2026-05-05 23:40:15.510 | INFO     | __main__:_save_data:704 - 新增: 0 条, 总计: 65 条
+2026-05-05 23:40:15.510 | INFO     | __main__:run:648 - 开始获取文章详细内容...
+2026-05-05 23:40:15.510 | INFO     | __main__:_make_request:69 - 正在请求: https://www.nda.gov.cn/sjj/swdt/xwfb/0429/20260429162826395159001_pc.html
+2026-05-05 23:40:15.650 | INFO     | __main__:run:659 - 已获取 1/56 篇文章内容
+2026-05-05 23:40:17.659 | INFO     | __main__:_make_request:69 - 正在请求: https://www.nda.gov.cn/sjj/zwgk/tzgg/0428/20260428215540161552208_pc.html
+2026-05-05 23:40:17.700 | INFO     | __main__:run:659 - 已获取 2/56 篇文章内容
+2026-05-05 23:40:19.707 | INFO     | __main__:_make_request:69 - 正在请求: https://www.nda.gov.cn/sjj/zwgk/tzgg/0427/20260427215820802616908_pc.html
+2026-05-05 23:40:19.763 | INFO     | __main__:run:659 - 已获取 3/56 篇文章内容
+2026-05-05 23:40:21.773 | INFO     | __main__:_make_request:69 - 正在请求: https://www.nda.gov.cn/sjj/zwgk/tzgg/0427/20260427194243782883135_pc.html
+2026-05-05 23:40:21.810 | INFO     | __main__:run:659 - 已获取 4/56 篇文章内容
+2026-05-05 23:40:23.826 | INFO     | __main__:_make_request:69 - 正在请求: https://www.nda.gov.cn/sjj/zwgk/tzgg/0421/20260421161901902889435_pc.html
+2026-05-05 23:40:23.862 | INFO     | __main__:run:659 - 已获取 5/56 篇文章内容
+2026-05-05 23:40:25.865 | INFO     | __main__:_make_request:69 - 正在请求: https://www.nda.gov.cn/sjj/zwgk/tzgg/0409/20260409092900412958913_pc.html
+2026-05-05 23:40:25.902 | INFO     | __main__:run:659 - 已获取 6/56 篇文章内容
+2026-05-05 23:40:27.903 | INFO     | __main__:_make_request:69 - 正在请求: https://www.nda.gov.cn/sjj/jgsz/jld/llh/llhldhd/0501/20260501133200564947672_pc.html
+2026-05-05 23:40:27.944 | INFO     | __main__:run:659 - 已获取 7/56 篇文章内容
+2026-05-05 23:40:29.954 | INFO     | __main__:_make_request:69 - 正在请求: https://www.nda.gov.cn/sjj/jgsz/jld/llh/llhldhd/0430/20260430130158592119071_pc.html
+2026-05-05 23:40:29.994 | INFO     | __main__:run:659 - 已获取 8/56 篇文章内容
+2026-05-05 23:40:31.997 | INFO     | __main__:_make_request:69 - 正在请求: https://www.nda.gov.cn/sjj/swdt/sjdt/0428/20260428104233455498098_pc.html
+2026-05-05 23:40:32.038 | INFO     | __main__:run:659 - 已获取 9/56 篇文章内容
+2026-05-05 23:40:34.040 | INFO     | __main__:_make_request:69 - 正在请求: https://www.nda.gov.cn/sjj/swdt/sjdt/0410/20260410211657886512631_pc.html
+2026-05-05 23:40:34.084 | INFO     | __main__:run:659 - 已获取 10/56 篇文章内容
+2026-05-05 23:40:36.096 | INFO     | __main__:_make_request:69 - 正在请求: https://www.nda.gov.cn/sjj/swdt/sjdt/0331/20260331220221038741048_pc.html
+2026-05-05 23:40:36.154 | INFO     | __main__:run:659 - 已获取 11/56 篇文章内容
+2026-05-05 23:40:38.169 | INFO     | __main__:_make_request:69 - 正在请求: https://www.nda.gov.cn/sjj/swdt/sjdt/0302/20260302202402550319888_pc.html
+2026-05-05 23:40:38.245 | INFO     | __main__:run:659 - 已获取 12/56 篇文章内容
+2026-05-05 23:40:40.259 | INFO     | __main__:_make_request:69 - 正在请求: https://www.nda.gov.cn/sjj/swdt/sjdt/0213/20260213191900035517557_pc.html
+2026-05-05 23:40:40.296 | INFO     | __main__:run:659 - 已获取 13/56 篇文章内容
+2026-05-05 23:40:42.309 | INFO     | __main__:_make_request:69 - 正在请求: https://www.nda.gov.cn/sjj/swdt/sjdt/0207/20260207120936839984285_pc.html
+2026-05-05 23:40:42.351 | INFO     | __main__:run:659 - 已获取 14/56 篇文章内容
+2026-05-05 23:40:44.352 | INFO     | __main__:_make_request:69 - 正在请求: https://www.nda.gov.cn/sjj/swdt/dfdt/0403/20260403215658815729399_pc.html
+2026-05-05 23:40:44.393 | INFO     | __main__:run:659 - 已获取 15/56 篇文章内容
+2026-05-05 23:40:46.401 | INFO     | __main__:_make_request:69 - 正在请求: https://www.nda.gov.cn/sjj/swdt/dfdt/0331/20260331215916095912484_pc.html
+2026-05-05 23:40:46.443 | INFO     | __main__:run:659 - 已获取 16/56 篇文章内容
+2026-05-05 23:40:48.451 | INFO     | __main__:_make_request:69 - 正在请求: https://www.nda.gov.cn/sjj/zwgk/zcfb/0205/20260205185635251370340_pc.html
+2026-05-05 23:40:48.491 | INFO     | __main__:run:659 - 已获取 17/56 篇文章内容
+2026-05-05 23:40:50.505 | INFO     | __main__:_make_request:69 - 正在请求: https://www.nda.gov.cn/sjj/zwgk/zcjd/0320/20260320161239407376381_pc.html
+2026-05-05 23:40:50.544 | INFO     | __main__:run:659 - 已获取 18/56 篇文章内容
+2026-05-05 23:40:52.560 | INFO     | __main__:_make_request:69 - 正在请求: https://www.nda.gov.cn/sjj/zwgk/zjjd/0429/20260429133557149406600_pc.html
+2026-05-05 23:40:52.596 | INFO     | __main__:run:659 - 已获取 19/56 篇文章内容
+2026-05-05 23:40:54.604 | INFO     | __main__:_make_request:69 - 正在请求: https://www.nda.gov.cn/sjj/ywpd/zcgh/0331/20260331110454416763159_pc.html
+2026-05-05 23:40:54.646 | INFO     | __main__:run:659 - 已获取 20/56 篇文章内容
+2026-05-05 23:40:56.661 | INFO     | __main__:_make_request:69 - 正在请求: https://www.nda.gov.cn/sjj/ywpd/zcgh/0304/20260303170323071267841_pc.html
+2026-05-05 23:40:56.701 | INFO     | __main__:run:659 - 已获取 21/56 篇文章内容
+2026-05-05 23:40:58.710 | INFO     | __main__:_make_request:69 - 正在请求: https://www.nda.gov.cn/sjj/ywpd/zcgh/0303/20260226133602630735233_pc.html
+2026-05-05 23:40:58.754 | INFO     | __main__:run:659 - 已获取 22/56 篇文章内容
+2026-05-05 23:41:00.769 | INFO     | __main__:_make_request:69 - 正在请求: https://www.nda.gov.cn/sjj/ywpd/zcgh/0302/20260226132703357527723_pc.html
+2026-05-05 23:41:00.807 | INFO     | __main__:run:659 - 已获取 23/56 篇文章内容
+2026-05-05 23:41:02.814 | INFO     | __main__:_make_request:69 - 正在请求: https://www.nda.gov.cn/sjj/ywpd/zcgh/0301/20260226131559039204677_pc.html
+2026-05-05 23:41:02.858 | INFO     | __main__:run:659 - 已获取 24/56 篇文章内容
+2026-05-05 23:41:04.858 | INFO     | __main__:_make_request:69 - 正在请求: https://www.nda.gov.cn/sjj/ywpd/zcgh/0228/20260226130408260651437_pc.html
+2026-05-05 23:41:04.898 | INFO     | __main__:run:659 - 已获取 25/56 篇文章内容
+2026-05-05 23:41:06.903 | INFO     | __main__:_make_request:69 - 正在请求: https://www.nda.gov.cn/sjj/ywpd/zcgh/0227/20260226114943442122406_pc.html
+2026-05-05 23:41:06.942 | INFO     | __main__:run:659 - 已获取 26/56 篇文章内容
+2026-05-05 23:41:08.947 | INFO     | __main__:_make_request:69 - 正在请求: https://www.nda.gov.cn/sjj/ywpd/zcgh/0226/20260225162017752841564_pc.html
+2026-05-05 23:41:08.989 | INFO     | __main__:run:659 - 已获取 27/56 篇文章内容
+2026-05-05 23:41:10.997 | INFO     | __main__:_make_request:69 - 正在请求: https://www.nda.gov.cn/sjj/ywpd/sjzy/0430/20260430110107300705938_pc.html
+2026-05-05 23:41:11.032 | INFO     | __main__:run:659 - 已获取 28/56 篇文章内容
+2026-05-05 23:41:13.046 | INFO     | __main__:_make_request:69 - 正在请求: https://www.nda.gov.cn/sjj/ywpd/sjzy/0331/20260331220221038741048_pc.html
+2026-05-05 23:41:13.082 | INFO     | __main__:run:659 - 已获取 29/56 篇文章内容
+2026-05-05 23:41:15.085 | INFO     | __main__:_make_request:69 - 正在请求: https://www.nda.gov.cn/sjj/ywpd/sjzy/0211/20260206214312649022491_pc.html
+2026-05-05 23:41:15.124 | INFO     | __main__:run:659 - 已获取 30/56 篇文章内容
+2026-05-05 23:41:17.128 | INFO     | __main__:_make_request:69 - 正在请求: https://www.nda.gov.cn/sjj/ywpd/szjj/0429/20260429223910961386233_pc.html
+2026-05-05 23:41:17.168 | INFO     | __main__:run:659 - 已获取 31/56 篇文章内容
+2026-05-05 23:41:19.172 | INFO     | __main__:_make_request:69 - 正在请求: https://www.nda.gov.cn/sjj/ywpd/szjj/0429/20260429220056211494277_pc.html
+2026-05-05 23:41:19.207 | INFO     | __main__:run:659 - 已获取 32/56 篇文章内容
+2026-05-05 23:41:21.219 | INFO     | __main__:_make_request:69 - 正在请求: https://www.nda.gov.cn/sjj/ywpd/szjj/0305/20260305102240837764124_pc.html
+2026-05-05 23:41:21.568 | INFO     | __main__:run:659 - 已获取 33/56 篇文章内容
+2026-05-05 23:41:23.570 | INFO     | __main__:_make_request:69 - 正在请求: https://www.nda.gov.cn/sjj/ywpd/szjj/1204/20251203205247795336335_pc.html
+2026-05-05 23:41:23.608 | INFO     | __main__:run:659 - 已获取 34/56 篇文章内容
+2026-05-05 23:41:25.614 | INFO     | __main__:_make_request:69 - 正在请求: https://www.nda.gov.cn/sjj/ywpd/szjj/1015/20251015165833304730555_pc.html
+2026-05-05 23:41:25.655 | INFO     | __main__:run:659 - 已获取 35/56 篇文章内容
+2026-05-05 23:41:27.658 | INFO     | __main__:_make_request:69 - 正在请求: https://www.nda.gov.cn/sjj/ywpd/szjj/0926/20250926212902426738846_pc.html
+2026-05-05 23:41:27.693 | INFO     | __main__:run:659 - 已获取 36/56 篇文章内容
+2026-05-05 23:41:29.697 | INFO     | __main__:_make_request:69 - 正在请求: https://www.nda.gov.cn/sjj/ywpd/szjj/0909/20250909223035231794953_pc.html
+2026-05-05 23:41:29.737 | INFO     | __main__:run:659 - 已获取 37/56 篇文章内容
+2026-05-05 23:41:31.743 | INFO     | __main__:_make_request:69 - 正在请求: https://www.nda.gov.cn/sjj/ywpd/szjj/0707/20250707213021261383849_pc.html
+2026-05-05 23:41:31.783 | INFO     | __main__:run:659 - 已获取 38/56 篇文章内容
+2026-05-05 23:41:33.790 | INFO     | __main__:_make_request:69 - 正在请求: https://www.nda.gov.cn/sjj/ywpd/szsh/1031/20251031115658993647951_pc.html
+2026-05-05 23:41:33.829 | INFO     | __main__:run:659 - 已获取 39/56 篇文章内容
+2026-05-05 23:41:35.834 | INFO     | __main__:_make_request:69 - 正在请求: https://www.nda.gov.cn/sjj/ywpd/szsh/1031/20251031113517721281473_pc.html
+2026-05-05 23:41:35.881 | INFO     | __main__:run:659 - 已获取 40/56 篇文章内容
+2026-05-05 23:41:37.889 | INFO     | __main__:_make_request:69 - 正在请求: https://www.nda.gov.cn/sjj/ywpd/szsh/1010/20250828203356425221494_pc.html
+2026-05-05 23:41:37.924 | INFO     | __main__:run:659 - 已获取 41/56 篇文章内容
+2026-05-05 23:41:39.936 | INFO     | __main__:_make_request:69 - 正在请求: https://www.nda.gov.cn/sjj/ywpd/szsh/0415/20250415122126078410328_pc.html
+2026-05-05 23:41:39.975 | INFO     | __main__:run:659 - 已获取 42/56 篇文章内容
+2026-05-05 23:41:41.982 | INFO     | __main__:_make_request:69 - 正在请求: https://www.nda.gov.cn/sjj/ywpd/szsh/0117/20250117141935016432388_pc.html
+2026-05-05 23:41:42.027 | INFO     | __main__:run:659 - 已获取 43/56 篇文章内容
+2026-05-05 23:41:44.042 | INFO     | __main__:_make_request:69 - 正在请求: https://www.nda.gov.cn/sjj/ywpd/szkjyjcss/0228/20260228171848897152605_pc.html
+2026-05-05 23:41:44.082 | INFO     | __main__:run:659 - 已获取 44/56 篇文章内容
+2026-05-05 23:41:46.098 | INFO     | __main__:_make_request:69 - 正在请求: https://www.nda.gov.cn/sjj/ywpd/szkjyjcss/1231/20251231140559685683190_pc.html
+2026-05-05 23:41:46.138 | INFO     | __main__:run:659 - 已获取 45/56 篇文章内容
+2026-05-05 23:41:48.145 | INFO     | __main__:_make_request:69 - 正在请求: https://www.nda.gov.cn/sjj/ywpd/szkjyjcss/1224/20251224214256383742013_pc.html
+2026-05-05 23:41:48.182 | INFO     | __main__:run:659 - 已获取 46/56 篇文章内容
+2026-05-05 23:41:50.191 | INFO     | __main__:_make_request:69 - 正在请求: https://www.nda.gov.cn/sjj/ywpd/gjjlhz/0430/20260430164740535030988_pc.html
+2026-05-05 23:41:50.232 | INFO     | __main__:run:659 - 已获取 47/56 篇文章内容
+2026-05-05 23:41:52.241 | INFO     | __main__:_make_request:69 - 正在请求: https://www.nda.gov.cn/sjj/ywpd/gjjlhz/1215/20251215173009849094704_pc.html
+2026-05-05 23:41:52.279 | INFO     | __main__:run:659 - 已获取 48/56 篇文章内容
+2026-05-05 23:41:54.294 | INFO     | __main__:_make_request:69 - 正在请求: https://www.nda.gov.cn/sjj/ywpd/gjjlhz/0902/20250902232634899933561_pc.html
+2026-05-05 23:41:54.335 | INFO     | __main__:run:659 - 已获取 49/56 篇文章内容
+2026-05-05 23:41:56.340 | INFO     | __main__:_make_request:69 - 正在请求: https://www.nda.gov.cn/sjj/ywpd/gjjlhz/0717/20250717220535428439409_pc.html
+2026-05-05 23:41:56.377 | INFO     | __main__:run:659 - 已获取 50/56 篇文章内容
+2026-05-05 23:41:58.386 | INFO     | __main__:_make_request:69 - 正在请求: https://www.nda.gov.cn/sjj/ywpd/gjjlhz/0713/20250713153353728653064_pc.html
+2026-05-05 23:41:58.425 | INFO     | __main__:run:659 - 已获取 51/56 篇文章内容
+2026-05-05 23:42:00.431 | INFO     | __main__:_make_request:69 - 正在请求: https://nidts.chinadep.com/
+2026-05-05 23:42:00.659 | INFO     | __main__:run:659 - 已获取 52/56 篇文章内容
+2026-05-05 23:42:02.661 | INFO     | __main__:_make_request:69 - 正在请求: https://www.chinadep.com/website/transaction-service
+2026-05-05 23:42:03.130 | INFO     | __main__:run:659 - 已获取 53/56 篇文章内容
+2026-05-05 23:42:05.142 | INFO     | __main__:_make_request:69 - 正在请求: https://dtxp.chinadep.com/home/index
+2026-05-05 23:42:13.489 | INFO     | __main__:_render_page:97 - Playwright 渲染成功: https://dtxp.chinadep.com/home/index
+2026-05-05 23:42:13.542 | INFO     | __main__:run:659 - 已获取 54/56 篇文章内容
+2026-05-05 23:42:15.548 | INFO     | __main__:_make_request:69 - 正在请求: https://www.thepaper.cn/newsDetail_forward_33094106
+2026-05-05 23:42:15.720 | INFO     | __main__:run:659 - 已获取 55/56 篇文章内容
+2026-05-05 23:42:17.727 | INFO     | __main__:_make_request:69 - 正在请求: https://www.21jingji.com/article/20260210/herald/92fab891dfb3049079183520fd41dd67.html
+2026-05-05 23:42:17.830 | INFO     | __main__:run:659 - 已获取 56/56 篇文章内容
+2026-05-05 23:42:19.833 | INFO     | __main__:_save_data:703 - 数据已保存到: e:\python\demo\demo\collector\data\news_data.json
+2026-05-05 23:42:19.833 | INFO     | __main__:_save_data:704 - 新增: 0 条, 总计: 65 条
+2026-05-05 23:42:19.834 | INFO     | __main__:run:671 - ==================================================
+2026-05-05 23:42:19.834 | INFO     | __main__:run:672 - 采集任务完成
+2026-05-05 23:42:19.834 | INFO     | __main__:run:673 - 总计采集: 56 条
+2026-05-05 23:42:19.834 | INFO     | __main__:run:674 - 去重后: 56 条
+2026-05-05 23:42:19.835 | INFO     | __main__:run:675 - 分类统计: {'policy': 51, 'news': 5, 'exchange': 0, 'wechat': 0}
+2026-05-05 23:42:19.835 | INFO     | __main__:run:676 - ==================================================
+2026-05-06 11:03:13.483 | INFO     | __main__:run:582 - ==================================================
+2026-05-06 11:03:13.486 | INFO     | __main__:run:583 - 开始数据要素资讯采集任务
+2026-05-06 11:03:13.487 | INFO     | __main__:run:584 - 时间: 2026-05-06T11:03:13.487507
+2026-05-06 11:03:13.487 | INFO     | __main__:run:585 - ==================================================
+2026-05-06 11:03:13.487 | INFO     | __main__:crawl_policy_sources:245 - 开始采集政策法规类资讯...
+2026-05-06 11:03:17.384 | INFO     | __main__:_make_request:69 - 正在请求: https://www.nda.gov.cn/search?q=%E6%95%B0%E6%8D%AE%E4%BA%8C%E5%8D%81%E6%9D%A1
+2026-05-06 11:03:17.843 | WARNING  | __main__:_make_request:72 - 请求返回 404: https://www.nda.gov.cn/search?q=%E6%95%B0%E6%8D%AE%E4%BA%8C%E5%8D%81%E6%9D%A1
+2026-05-06 11:03:17.843 | INFO     | __main__:_make_request:69 - 正在请求: https://www.nda.gov.cn/?s=%E6%95%B0%E6%8D%AE%E4%BA%8C%E5%8D%81%E6%9D%A1
+2026-05-06 11:03:17.992 | INFO     | __main__:_make_request:69 - 正在请求: https://www.nda.gov.cn
+2026-05-06 11:03:18.063 | INFO     | __main__:crawl_policy_sources:263 - 尝试 Playwright 渲染政策页面: 国家数据局
+2026-05-06 11:03:21.521 | INFO     | __main__:_render_page:97 - Playwright 渲染成功: https://www.nda.gov.cn
+2026-05-06 11:03:21.566 | INFO     | __main__:crawl_policy_sources:267 - 从 国家数据局 采集到 51 条政策资讯
+2026-05-06 11:03:26.231 | INFO     | __main__:_make_request:69 - 正在请求: https://www.gov.cn/search?q=%E6%95%B0%E6%8D%AE%E4%BA%8C%E5%8D%81%E6%9D%A1
+2026-05-06 11:03:26.673 | INFO     | __main__:_make_request:69 - 正在请求: https://www.gov.cn/?s=%E6%95%B0%E6%8D%AE%E4%BA%8C%E5%8D%81%E6%9D%A1
+2026-05-06 11:03:26.777 | INFO     | __main__:_make_request:69 - 正在请求: https://www.gov.cn
+2026-05-06 11:03:26.873 | INFO     | __main__:crawl_policy_sources:263 - 尝试 Playwright 渲染政策页面: 中国政府网-数据要素
+2026-05-06 11:03:30.672 | INFO     | __main__:_render_page:97 - Playwright 渲染成功: https://www.gov.cn
+2026-05-06 11:03:37.491 | INFO     | __main__:crawl_policy_sources:267 - 从 中国政府网-数据要素 采集到 0 条政策资讯
+2026-05-06 11:03:43.594 | INFO     | __main__:_make_request:69 - 正在请求: https://zfsg.gd.gov.cn/search?q=%E6%95%B0%E6%8D%AE%E4%BA%8C%E5%8D%81%E6%9D%A1
+2026-05-06 11:03:44.081 | WARNING  | __main__:_make_request:72 - 请求返回 404: https://zfsg.gd.gov.cn/search?q=%E6%95%B0%E6%8D%AE%E4%BA%8C%E5%8D%81%E6%9D%A1
+2026-05-06 11:03:44.081 | INFO     | __main__:_make_request:69 - 正在请求: https://zfsg.gd.gov.cn/?s=%E6%95%B0%E6%8D%AE%E4%BA%8C%E5%8D%81%E6%9D%A1
+2026-05-06 11:03:44.254 | INFO     | __main__:crawl_policy_sources:267 - 从 广东省政务服务和数据管理局 采集到 2 条政策资讯
+2026-05-06 15:58:22.092 | INFO     | __main__:run:390 - ==================================================
+2026-05-06 15:58:22.093 | INFO     | __main__:run:391 - 数据要素资讯采集任务启动
+2026-05-06 15:58:22.093 | INFO     | __main__:run:392 - 时间: 2026-05-06T15:58:22.093360
+2026-05-06 15:58:22.093 | INFO     | __main__:run:393 - ==================================================
+2026-05-06 15:58:22.093 | INFO     | __main__:crawl_policy_sources:235 - ========================================
+2026-05-06 15:58:22.093 | INFO     | __main__:crawl_policy_sources:236 - 【政策法规】采集开始
+2026-05-06 15:58:22.093 | INFO     | __main__:_make_request:66 - 请求: https://www.nda.gov.cn
+2026-05-06 15:58:22.455 | INFO     | __main__:crawl_policy_sources:247 -   √ 直爬 国家数据局 → 0 条
+2026-05-06 15:58:24.461 | INFO     | __main__:_make_request:66 - 请求: https://www.gov.cn
+2026-05-06 15:58:24.747 | INFO     | __main__:crawl_policy_sources:247 -   √ 直爬 中国政府网-数据要素 → 0 条
+2026-05-06 15:58:26.749 | INFO     | __main__:_make_request:66 - 请求: https://zfsg.gd.gov.cn
+2026-05-06 15:58:29.511 | INFO     | __main__:crawl_policy_sources:247 -   √ 直爬 广东省政务服务和数据管理局 → 7 条
+2026-05-06 15:58:31.514 | INFO     | __main__:_make_request:66 - 请求: https://bdb.shandong.gov.cn
+2026-05-06 15:58:55.647 | INFO     | __main__:_make_request:66 - 请求: https://bdb.shandong.gov.cn
+2026-05-06 15:59:19.674 | INFO     | __main__:_make_request:66 - 请求: https://bdb.shandong.gov.cn
+2026-05-06 15:59:43.710 | INFO     | __main__:_make_request:66 - 请求: https://bdb.shandong.gov.cn
+2026-05-06 16:00:03.740 | WARNING  | __main__:_make_request:73 - 请求失败: https://bdb.shandong.gov.cn, HTTPSConnectionPool(host='bdb.shandong.gov.cn', port=443): Max retries exceeded with url: / (Caused by ConnectTimeoutError(<HTTPSConnection(host='bdb.shandong.gov.cn', port=443) at 0x22a46319b70>, 'Connection to bdb.shandong.gov.cn timed out. (connect timeout=10)'))
+2026-05-06 16:00:05.750 | INFO     | __main__:_make_request:66 - 请求: https://dsj.guizhou.gov.cn
+2026-05-06 16:00:06.344 | INFO     | __main__:crawl_policy_sources:247 -   √ 直爬 贵州省大数据发展管理局 → 0 条
+2026-05-06 16:00:08.346 | INFO     | __main__:_make_request:66 - 请求: https://www.zj.gov.cn
+2026-05-06 16:00:09.207 | INFO     | __main__:crawl_policy_sources:247 -   √ 直爬 浙江省大数据发展管理局 → 1 条
+2026-05-06 16:00:11.217 | INFO     | __main__:_make_request:66 - 请求: https://www.beijing.gov.cn
+2026-05-06 16:00:12.653 | INFO     | __main__:crawl_policy_sources:247 -   √ 直爬 北京市大数据中心 → 1 条
+2026-05-06 16:00:14.664 | INFO     | __main__:_search_bing:109 - Bing 搜索: category=policy, site='gov.cn', keywords=27个
+2026-05-06 16:00:14.665 | INFO     | __main__:_make_request:66 - 请求: https://www.bing.com/search?q=site%3Agov.cn%20%E6%95%B0%E6%8D%AE%E4%BA%8C%E5%8D%81%E6%9D%A1&count=20
+2026-05-06 16:00:15.428 | INFO     | __main__:_search_bing:158 -   [policy] '数据二十条' → 10 条
+2026-05-06 16:00:19.441 | INFO     | __main__:_make_request:66 - 请求: https://www.bing.com/search?q=site%3Agov.cn%20%E6%95%B0%E6%8D%AE%E8%A6%81%E7%B4%A0%C3%97&count=20
+2026-05-06 16:00:19.761 | INFO     | __main__:_search_bing:158 -   [policy] '数据要素×' → 10 条
+2026-05-06 16:00:23.766 | INFO     | __main__:_make_request:66 - 请求: https://www.bing.com/search?q=site%3Agov.cn%20%E5%9B%BD%E5%AE%B6%E6%95%B0%E6%8D%AE%E5%B1%80&count=20
+2026-05-06 16:00:24.114 | INFO     | __main__:_search_bing:158 -   [policy] '国家数据局' → 10 条
+2026-05-06 16:00:28.125 | INFO     | __main__:_make_request:66 - 请求: https://www.bing.com/search?q=site%3Agov.cn%20%E5%A4%A7%E6%95%B0%E6%8D%AE%E5%B1%80&count=20
+2026-05-06 16:00:28.466 | INFO     | __main__:_search_bing:158 -   [policy] '大数据局' → 10 条
+2026-05-06 16:00:32.476 | INFO     | __main__:_make_request:66 - 请求: https://www.bing.com/search?q=site%3Agov.cn%20%E6%95%B0%E6%8D%AE%E6%9D%A1%E4%BE%8B&count=20
+2026-05-06 16:00:32.751 | INFO     | __main__:_search_bing:158 -   [policy] '数据条例' → 10 条
+2026-05-06 16:00:36.766 | INFO     | __main__:_make_request:66 - 请求: https://www.bing.com/search?q=site%3Agov.cn%20%E6%95%B0%E6%8D%AE%E8%B5%84%E4%BA%A7%E8%AF%84%E4%BC%B0&count=20
+2026-05-06 16:00:37.114 | INFO     | __main__:_search_bing:158 -   [policy] '数据资产评估' → 10 条
+2026-05-06 16:00:41.122 | INFO     | __main__:_make_request:66 - 请求: https://www.bing.com/search?q=site%3Agov.cn%20%E6%95%B0%E6%8D%AE%E8%B5%84%E4%BA%A7%E7%99%BB%E8%AE%B0&count=20
+2026-05-06 16:00:41.485 | INFO     | __main__:_search_bing:158 -   [policy] '数据资产登记' → 10 条
+2026-05-06 16:00:45.491 | INFO     | __main__:_make_request:66 - 请求: https://www.bing.com/search?q=site%3Agov.cn%20%E6%95%B0%E6%8D%AE%E7%9F%A5%E8%AF%86%E4%BA%A7%E6%9D%83&count=20
+2026-05-06 16:00:45.877 | INFO     | __main__:_search_bing:158 -   [policy] '数据知识产权' → 10 条
+2026-05-06 16:00:49.879 | INFO     | __main__:_make_request:66 - 请求: https://www.bing.com/search?q=site%3Agov.cn%20%E6%95%B0%E6%8D%AE%E8%A6%81%E7%B4%A0%20%E6%94%BF%E7%AD%96&count=20
+2026-05-06 16:00:50.209 | INFO     | __main__:_search_bing:158 -   [policy] '数据要素 政策' → 10 条
+2026-05-06 16:00:54.223 | INFO     | __main__:_make_request:66 - 请求: https://www.bing.com/search?q=site%3Agov.cn%20%E8%B4%A2%E6%94%BF%E9%83%A8%20%E6%95%B0%E6%8D%AE%E8%B5%84%E4%BA%A7&count=20
+2026-05-06 16:00:54.665 | INFO     | __main__:_search_bing:158 -   [policy] '财政部 数据资产' → 10 条
+2026-05-06 16:00:58.668 | INFO     | __main__:_make_request:66 - 请求: https://www.bing.com/search?q=site%3Agov.cn%20%E5%85%AC%E5%85%B1%E6%95%B0%E6%8D%AE%20%E7%AE%A1%E7%90%86&count=20
+2026-05-06 16:00:59.005 | INFO     | __main__:_search_bing:158 -   [policy] '公共数据 管理' → 10 条
+2026-05-06 16:01:03.018 | INFO     | __main__:_make_request:66 - 请求: https://www.bing.com/search?q=site%3Agov.cn%20%E6%95%B0%E6%8D%AE%E8%A6%81%E7%B4%A0%20%E5%B8%82%E5%9C%BA%E5%8C%96%20%E9%85%8D%E7%BD%AE&count=20
+2026-05-06 16:01:03.433 | INFO     | __main__:_search_bing:158 -   [policy] '数据要素 市场化 配置' → 10 条
+2026-05-06 16:01:07.442 | INFO     | __main__:_make_request:66 - 请求: https://www.bing.com/search?q=site%3Agov.cn%20%E6%95%B0%E6%8D%AE%E4%BA%A7%E6%9D%83%20%E5%88%B6%E5%BA%A6&count=20
+2026-05-06 16:01:07.759 | INFO     | __main__:_search_bing:158 -   [policy] '数据产权 制度' → 10 条
+2026-05-06 16:01:11.761 | INFO     | __main__:_make_request:66 - 请求: https://www.bing.com/search?q=site%3Agov.cn%20%E5%85%AC%E5%85%B1%E6%95%B0%E6%8D%AE%E6%8E%88%E6%9D%83%E8%BF%90%E8%90%A5&count=20
+2026-05-06 16:01:12.050 | INFO     | __main__:_search_bing:158 -   [policy] '公共数据授权运营' → 10 条
+2026-05-06 16:01:16.058 | INFO     | __main__:_make_request:66 - 请求: https://www.bing.com/search?q=site%3Agov.cn%20%E6%95%B0%E6%8D%AE%E8%A6%81%E7%B4%A0%E5%B8%82%E5%9C%BA%E5%8C%96%E9%85%8D%E7%BD%AE&count=20
+2026-05-06 16:01:16.324 | INFO     | __main__:_search_bing:158 -   [policy] '数据要素市场化配置' → 10 条
+2026-05-06 16:01:20.331 | INFO     | __main__:_make_request:66 - 请求: https://www.bing.com/search?q=site%3Agov.cn%20%E6%95%B0%E6%8D%AE%E8%B5%84%E6%9C%AC%E5%8C%96&count=20
+2026-05-06 16:01:20.727 | INFO     | __main__:_search_bing:158 -   [policy] '数据资本化' → 10 条
+2026-05-06 16:01:24.736 | INFO     | __main__:_make_request:66 - 请求: https://www.bing.com/search?q=site%3Agov.cn%20%E6%95%B0%E6%8D%AE%E8%B4%A2%E6%94%BF&count=20
+2026-05-06 16:01:25.029 | INFO     | __main__:_search_bing:158 -   [policy] '数据财政' → 10 条
+2026-05-06 16:01:29.042 | INFO     | __main__:_make_request:66 - 请求: https://www.bing.com/search?q=site%3Agov.cn%20%E6%95%B0%E6%8D%AE%E8%A6%81%E7%B4%A0%E6%B5%81%E9%80%9A&count=20
+2026-05-06 16:01:29.330 | INFO     | __main__:_search_bing:158 -   [policy] '数据要素流通' → 9 条
+2026-05-06 16:01:33.338 | INFO     | __main__:_make_request:66 - 请求: https://www.bing.com/search?q=site%3Agov.cn%20%E8%B4%A2%E6%94%BF%E9%83%A8%E6%95%B0%E6%8D%AE%E8%B5%84%E4%BA%A7%E5%85%A5%E8%A1%A8&count=20
+2026-05-06 16:01:33.627 | INFO     | __main__:_search_bing:158 -   [policy] '财政部数据资产入表' → 10 条
+2026-05-06 16:01:37.642 | INFO     | __main__:_make_request:66 - 请求: https://www.bing.com/search?q=site%3Agov.cn%20RWA%E6%95%B0%E6%8D%AE%E8%B5%84%E4%BA%A7&count=20
+2026-05-06 16:01:37.928 | INFO     | __main__:_search_bing:158 -   [policy] 'RWA数据资产' → 10 条
+2026-05-06 16:01:41.941 | INFO     | __main__:_make_request:66 - 请求: https://www.bing.com/search?q=site%3Agov.cn%20%E6%95%B0%E6%8D%AE%E4%BF%A1%E6%89%98&count=20
+2026-05-06 16:01:42.289 | INFO     | __main__:_search_bing:158 -   [policy] '数据信托' → 10 条
+2026-05-06 16:01:46.302 | INFO     | __main__:_make_request:66 - 请求: https://www.bing.com/search?q=site%3Agov.cn%20%E6%95%B0%E6%8D%AE%E8%A6%81%E7%B4%A0&count=20
+2026-05-06 16:01:46.585 | INFO     | __main__:_search_bing:158 -   [policy] '数据要素' → 10 条
+2026-05-06 16:01:50.585 | INFO     | __main__:_make_request:66 - 请求: https://www.bing.com/search?q=site%3Agov.cn%20%E6%95%B0%E6%8D%AE%E8%B5%84%E4%BA%A7%E5%8C%96&count=20
+2026-05-06 16:01:50.863 | INFO     | __main__:_search_bing:158 -   [policy] '数据资产化' → 10 条
+2026-05-06 16:01:54.876 | INFO     | __main__:_make_request:66 - 请求: https://www.bing.com/search?q=site%3Agov.cn%20%E6%95%B0%E6%8D%AE%E8%B5%84%E4%BA%A7%E5%85%A5%E8%A1%A8&count=20
+2026-05-06 16:01:55.176 | INFO     | __main__:_search_bing:158 -   [policy] '数据资产入表' → 10 条
+2026-05-06 16:01:59.190 | INFO     | __main__:_make_request:66 - 请求: https://www.bing.com/search?q=site%3Agov.cn%20%E6%95%B0%E6%8D%AE%E7%A1%AE%E6%9D%83&count=20
+2026-05-06 16:01:59.486 | INFO     | __main__:_search_bing:158 -   [policy] '数据确权' → 10 条
+2026-05-06 16:02:03.492 | INFO     | __main__:_make_request:66 - 请求: https://www.bing.com/search?q=site%3Agov.cn%20%E6%95%B0%E6%8D%AE%E4%BA%A7%E6%9D%83&count=20
+2026-05-06 16:02:03.766 | INFO     | __main__:_search_bing:158 -   [policy] '数据产权' → 10 条
+2026-05-06 16:02:07.773 | INFO     | __main__:_make_request:66 - 请求: https://www.bing.com/search?q=site%3Agov.cn%20%E6%95%B0%E6%8D%AE%E4%BA%A4%E6%98%93&count=20
+2026-05-06 16:02:08.127 | INFO     | __main__:_search_bing:158 -   [policy] '数据交易' → 10 条
+2026-05-06 16:02:12.140 | INFO     | __main__:crawl_policy_sources:264 - 【政策法规】采集完成，共 208 条
+2026-05-06 16:02:12.148 | INFO     | __main__:_save_data:482 - 数据保存: E:\python\demo\demo\collector\data\news_data.json (新增 208 条, 总计 273 条)
+2026-05-06 16:02:12.148 | INFO     | __main__:crawl_news_sources:273 - ========================================
+2026-05-06 16:02:12.148 | INFO     | __main__:crawl_news_sources:274 - 【行业资讯】采集开始
+2026-05-06 16:02:12.148 | INFO     | __main__:_make_request:66 - 请求: https://www.chinadep.com
+2026-05-06 16:02:16.945 | INFO     | __main__:crawl_news_sources:285 -   √ 直爬 数据交易网 → 3 条
+2026-05-06 16:02:18.959 | INFO     | __main__:_make_request:66 - 请求: https://36kr.com
+2026-05-06 16:02:19.324 | INFO     | __main__:crawl_news_sources:285 -   √ 直爬 36氪 → 0 条
+2026-05-06 16:02:21.325 | INFO     | __main__:_make_request:66 - 请求: https://www.thepaper.cn
+2026-05-06 16:02:21.697 | INFO     | __main__:crawl_news_sources:285 -   √ 直爬 澎湃新闻 → 0 条
+2026-05-06 16:02:23.701 | INFO     | __main__:_make_request:66 - 请求: https://www.21jingji.com
+2026-05-06 16:02:24.016 | INFO     | __main__:crawl_news_sources:285 -   √ 直爬 21世纪经济报道 → 0 条
+2026-05-06 16:02:26.030 | INFO     | __main__:_make_request:66 - 请求: https://xueqiu.com
+2026-05-06 16:02:26.473 | INFO     | __main__:crawl_news_sources:285 -   √ 直爬 雪球 → 0 条
+2026-05-06 16:02:28.474 | INFO     | __main__:_search_bing:109 - Bing 搜索: category=news, site='-', keywords=28个
+2026-05-06 16:02:28.474 | INFO     | __main__:_make_request:66 - 请求: https://www.bing.com/search?q=%E6%95%B0%E6%8D%AE%E8%A6%81%E7%B4%A0&count=20
+2026-05-06 16:02:28.754 | INFO     | __main__:_search_bing:158 -   [news] '数据要素' → 10 条
+2026-05-06 16:02:32.762 | INFO     | __main__:_make_request:66 - 请求: https://www.bing.com/search?q=%E6%95%B0%E6%8D%AE%E8%B5%84%E4%BA%A7%E5%8C%96&count=20
+2026-05-06 16:02:33.130 | INFO     | __main__:_search_bing:158 -   [news] '数据资产化' → 10 条
+2026-05-06 16:02:37.134 | INFO     | __main__:_make_request:66 - 请求: https://www.bing.com/search?q=%E6%95%B0%E6%8D%AE%E8%B5%84%E4%BA%A7%E5%85%A5%E8%A1%A8&count=20
+2026-05-06 16:02:37.439 | INFO     | __main__:_search_bing:158 -   [news] '数据资产入表' → 10 条
+2026-05-06 16:02:41.443 | INFO     | __main__:_make_request:66 - 请求: https://www.bing.com/search?q=%E6%95%B0%E6%8D%AE%E7%A1%AE%E6%9D%83&count=20
+2026-05-06 16:02:41.795 | INFO     | __main__:_search_bing:158 -   [news] '数据确权' → 10 条
+2026-05-06 16:02:45.802 | INFO     | __main__:_make_request:66 - 请求: https://www.bing.com/search?q=%E6%95%B0%E6%8D%AE%E4%BA%A7%E6%9D%83&count=20
+2026-05-06 16:02:46.227 | INFO     | __main__:_search_bing:158 -   [news] '数据产权' → 10 条
+2026-05-06 16:02:50.231 | INFO     | __main__:_make_request:66 - 请求: https://www.bing.com/search?q=%E6%95%B0%E6%8D%AE%E4%BA%A4%E6%98%93&count=20
+2026-05-06 16:02:50.573 | INFO     | __main__:_search_bing:158 -   [news] '数据交易' → 10 条
+2026-05-06 16:02:54.581 | INFO     | __main__:_make_request:66 - 请求: https://www.bing.com/search?q=%E6%95%B0%E6%8D%AE%E6%B2%BB%E7%90%86&count=20
+2026-05-06 16:02:54.924 | INFO     | __main__:_search_bing:158 -   [news] '数据治理' → 10 条
+2026-05-06 16:02:58.934 | INFO     | __main__:_make_request:66 - 请求: https://www.bing.com/search?q=%E5%85%AC%E5%85%B1%E6%95%B0%E6%8D%AE&count=20
+2026-05-06 16:02:59.310 | INFO     | __main__:_search_bing:158 -   [news] '公共数据' → 10 条
+2026-05-06 16:03:03.323 | INFO     | __main__:_make_request:66 - 请求: https://www.bing.com/search?q=%E4%BC%81%E4%B8%9A%E6%95%B0%E6%8D%AE&count=20
+2026-05-06 16:03:03.729 | INFO     | __main__:_search_bing:158 -   [news] '企业数据' → 10 条
+2026-05-06 16:03:07.745 | INFO     | __main__:_make_request:66 - 请求: https://www.bing.com/search?q=%E4%B8%AA%E4%BA%BA%E6%95%B0%E6%8D%AE&count=20
+2026-05-06 16:03:08.078 | INFO     | __main__:_search_bing:158 -   [news] '个人数据' → 10 条
+2026-05-06 16:03:12.094 | INFO     | __main__:_make_request:66 - 请求: https://www.bing.com/search?q=%E6%95%B0%E6%8D%AE%E4%BA%A7%E5%93%81&count=20
+2026-05-06 16:03:12.426 | INFO     | __main__:_search_bing:158 -   [news] '数据产品' → 10 条
+2026-05-06 16:03:16.436 | INFO     | __main__:_make_request:66 - 请求: https://www.bing.com/search?q=%E6%95%B0%E6%8D%AE%E6%9C%8D%E5%8A%A1&count=20
+2026-05-06 16:03:16.768 | INFO     | __main__:_search_bing:158 -   [news] '数据服务' → 10 条
+2026-05-06 16:03:20.780 | INFO     | __main__:_make_request:66 - 请求: https://www.bing.com/search?q=%E6%95%B0%E6%8D%AE%E4%BA%A4%E6%98%93%E6%89%80&count=20
+2026-05-06 16:03:21.112 | INFO     | __main__:_search_bing:158 -   [news] '数据交易所' → 10 条
+2026-05-06 16:03:25.119 | INFO     | __main__:_make_request:66 - 请求: https://www.bing.com/search?q=%E6%95%B0%E6%8D%AE%E4%BA%A4%E6%98%93%E4%B8%AD%E5%BF%83&count=20
+2026-05-06 16:03:25.455 | INFO     | __main__:_search_bing:158 -   [news] '数据交易中心' → 10 条
+2026-05-06 16:03:29.465 | INFO     | __main__:_make_request:66 - 请求: https://www.bing.com/search?q=%E6%95%B0%E6%8D%AE%E7%BB%8F%E7%BA%AA&count=20
+2026-05-06 16:03:29.827 | INFO     | __main__:_search_bing:158 -   [news] '数据经纪' → 10 条
+2026-05-06 16:03:33.836 | INFO     | __main__:_make_request:66 - 请求: https://www.bing.com/search?q=%E6%95%B0%E6%8D%AE%E6%92%AE%E5%90%88&count=20
+2026-05-06 16:03:34.147 | INFO     | __main__:_search_bing:158 -   [news] '数据撮合' → 10 条
+2026-05-06 16:03:38.149 | INFO     | __main__:_make_request:66 - 请求: https://www.bing.com/search?q=%E6%95%B0%E6%8D%AE%E5%AE%9A%E4%BB%B7&count=20
+2026-05-06 16:03:38.455 | INFO     | __main__:_search_bing:158 -   [news] '数据定价' → 10 条
+2026-05-06 16:03:42.464 | INFO     | __main__:_make_request:66 - 请求: https://www.bing.com/search?q=%E6%95%B0%E6%8D%AE%E5%90%88%E8%A7%84&count=20
+2026-05-06 16:03:42.791 | INFO     | __main__:_search_bing:158 -   [news] '数据合规' → 10 条
+2026-05-06 16:03:46.805 | INFO     | __main__:_make_request:66 - 请求: https://www.bing.com/search?q=%E6%95%B0%E6%8D%AE%E5%AE%89%E5%85%A8&count=20
+2026-05-06 16:03:47.143 | INFO     | __main__:_search_bing:158 -   [news] '数据安全' → 10 条
+2026-05-06 16:03:51.147 | INFO     | __main__:_make_request:66 - 请求: https://www.bing.com/search?q=%E6%95%B0%E6%8D%AE%E8%B7%A8%E5%A2%83&count=20
+2026-05-06 16:03:51.540 | INFO     | __main__:_search_bing:158 -   [news] '数据跨境' → 10 条
+2026-05-06 16:03:55.554 | INFO     | __main__:_make_request:66 - 请求: https://www.bing.com/search?q=%E5%85%AC%E5%85%B1%E6%95%B0%E6%8D%AE%E6%8E%88%E6%9D%83%E8%BF%90%E8%90%A5&count=20
+2026-05-06 16:03:55.874 | INFO     | __main__:_search_bing:158 -   [news] '公共数据授权运营' → 10 条
+2026-05-06 16:03:59.886 | INFO     | __main__:_make_request:66 - 请求: https://www.bing.com/search?q=%E6%95%B0%E6%8D%AE%E8%A6%81%E7%B4%A0%E5%B8%82%E5%9C%BA%E5%8C%96%E9%85%8D%E7%BD%AE&count=20
+2026-05-06 16:04:00.311 | INFO     | __main__:_search_bing:158 -   [news] '数据要素市场化配置' → 10 条
+2026-05-06 16:04:04.314 | INFO     | __main__:_make_request:66 - 请求: https://www.bing.com/search?q=%E6%95%B0%E6%8D%AE%E8%B5%84%E6%9C%AC%E5%8C%96&count=20
+2026-05-06 16:04:04.648 | INFO     | __main__:_search_bing:158 -   [news] '数据资本化' → 10 条
+2026-05-06 16:04:08.650 | INFO     | __main__:_make_request:66 - 请求: https://www.bing.com/search?q=%E6%95%B0%E6%8D%AE%E8%B4%A2%E6%94%BF&count=20
+2026-05-06 16:04:08.979 | INFO     | __main__:_search_bing:158 -   [news] '数据财政' → 10 条
+2026-05-06 16:04:12.988 | INFO     | __main__:_make_request:66 - 请求: https://www.bing.com/search?q=%E6%95%B0%E6%8D%AE%E8%A6%81%E7%B4%A0%E6%B5%81%E9%80%9A&count=20
+2026-05-06 16:04:13.349 | INFO     | __main__:_search_bing:158 -   [news] '数据要素流通' → 9 条
+2026-05-06 16:04:17.354 | INFO     | __main__:_make_request:66 - 请求: https://www.bing.com/search?q=%E8%B4%A2%E6%94%BF%E9%83%A8%E6%95%B0%E6%8D%AE%E8%B5%84%E4%BA%A7%E5%85%A5%E8%A1%A8&count=20
+2026-05-06 16:04:17.667 | INFO     | __main__:_search_bing:158 -   [news] '财政部数据资产入表' → 10 条
+2026-05-06 16:04:21.673 | INFO     | __main__:_make_request:66 - 请求: https://www.bing.com/search?q=RWA%E6%95%B0%E6%8D%AE%E8%B5%84%E4%BA%A7&count=20
+2026-05-06 16:04:21.988 | INFO     | __main__:_search_bing:158 -   [news] 'RWA数据资产' → 10 条
+2026-05-06 16:04:26.001 | INFO     | __main__:_make_request:66 - 请求: https://www.bing.com/search?q=%E6%95%B0%E6%8D%AE%E4%BF%A1%E6%89%98&count=20
+2026-05-06 16:04:26.323 | INFO     | __main__:_search_bing:158 -   [news] '数据信托' → 10 条
+2026-05-06 16:04:30.337 | INFO     | __main__:crawl_news_sources:302 - 【行业资讯】采集完成，共 243 条
+2026-05-06 16:04:30.355 | INFO     | __main__:_save_data:482 - 数据保存: E:\python\demo\demo\collector\data\news_data.json (新增 123 条, 总计 396 条)
+2026-05-06 16:04:30.356 | INFO     | __main__:crawl_exchange_sources:311 - ========================================
+2026-05-06 16:04:30.356 | INFO     | __main__:crawl_exchange_sources:312 - 【市场实践】采集开始
+2026-05-06 16:04:30.356 | INFO     | __main__:_make_request:66 - 请求: https://www.bjidex.com
+2026-05-06 16:04:30.730 | INFO     | __main__:crawl_exchange_sources:323 -   √ 直爬 北京国际大数据交易所 → 0 条
+2026-05-06 16:04:32.739 | INFO     | __main__:_make_request:66 - 请求: https://www.shdataexchange.com
+2026-05-06 16:04:36.911 | INFO     | __main__:_make_request:66 - 请求: https://www.shdataexchange.com
+2026-05-06 16:04:40.926 | INFO     | __main__:_make_request:66 - 请求: https://www.shdataexchange.com
+2026-05-06 16:04:44.941 | INFO     | __main__:_make_request:66 - 请求: https://www.shdataexchange.com
+2026-05-06 16:04:44.964 | WARNING  | __main__:_make_request:73 - 请求失败: https://www.shdataexchange.com, HTTPSConnectionPool(host='www.shdataexchange.com', port=443): Max retries exceeded with url: / (Caused by NameResolutionError("HTTPSConnection(host='www.shdataexchange.com', port=443): Failed to resolve 'www.shdataexchange.com' ([Errno 11001] getaddrinfo failed)"))
+2026-05-06 16:04:46.966 | INFO     | __main__:_make_request:66 - 请求: https://www.szdex.com
+2026-05-06 16:04:48.187 | INFO     | __main__:crawl_exchange_sources:323 -   √ 直爬 深圳数据交易所 → 0 条
+2026-05-06 16:04:50.195 | INFO     | __main__:_make_request:66 - 请求: https://www.gdex.com
+2026-05-06 16:04:53.392 | INFO     | __main__:crawl_exchange_sources:323 -   √ 直爬 广州数据交易所 → 0 条
+2026-05-06 16:04:55.398 | INFO     | __main__:_make_request:66 - 请求: https://www.gbdex.com
+2026-05-06 16:05:11.348 | INFO     | __main__:_make_request:66 - 请求: https://www.gbdex.com
+2026-05-06 16:05:25.381 | INFO     | __main__:_make_request:66 - 请求: https://www.gbdex.com
+2026-05-06 16:05:39.416 | INFO     | __main__:_make_request:66 - 请求: https://www.gbdex.com
+2026-05-06 16:05:49.434 | WARNING  | __main__:_make_request:73 - 请求失败: https://www.gbdex.com, HTTPSConnectionPool(host='www.gbdex.com', port=443): Max retries exceeded with url: / (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.gbdex.com', port=443) at 0x22a47bbd8d0>, 'Connection to www.gbdex.com timed out. (connect timeout=10)'))
+2026-05-06 16:05:51.440 | INFO     | __main__:_make_request:66 - 请求: https://www.ipex.com
+2026-05-06 16:05:55.783 | INFO     | __main__:_make_request:66 - 请求: https://www.ipex.com
+2026-05-06 16:05:59.792 | INFO     | __main__:_make_request:66 - 请求: https://www.ipex.com
+2026-05-06 16:06:03.814 | INFO     | __main__:_make_request:66 - 请求: https://www.ipex.com
+2026-05-06 16:06:03.818 | WARNING  | __main__:_make_request:73 - 请求失败: https://www.ipex.com, HTTPSConnectionPool(host='www.ipex.com', port=443): Max retries exceeded with url: / (Caused by NameResolutionError("HTTPSConnection(host='www.ipex.com', port=443): Failed to resolve 'www.ipex.com' ([Errno 11001] getaddrinfo failed)"))
+2026-05-06 16:06:05.825 | INFO     | __main__:_search_bing:109 - Bing 搜索: category=exchange, site='-', keywords=24个
+2026-05-06 16:06:05.828 | INFO     | __main__:_make_request:66 - 请求: https://www.bing.com/search?q=%E5%8C%97%E4%BA%AC%E5%9B%BD%E9%99%85%E5%A4%A7%E6%95%B0%E6%8D%AE%E4%BA%A4%E6%98%93%E6%89%80&count=20
+2026-05-06 16:06:06.733 | INFO     | __main__:_search_bing:158 -   [exchange] '北京国际大数据交易所' → 10 条
+2026-05-06 16:06:10.746 | INFO     | __main__:_make_request:66 - 请求: https://www.bing.com/search?q=%E5%8C%97%E4%BA%AC%E5%9B%BD%E9%99%85%E5%A4%A7%E6%95%B0%E6%8D%AE%E4%BA%A4%E6%98%93%E6%89%80%20%E6%95%B0%E6%8D%AE%E4%BA%A7%E5%93%81&count=20
+2026-05-06 16:06:11.126 | INFO     | __main__:_search_bing:158 -   [exchange] '北京国际大数据交易所 数据产品' → 10 条
+2026-05-06 16:06:15.137 | INFO     | __main__:_make_request:66 - 请求: https://www.bing.com/search?q=%E5%8C%97%E4%BA%AC%E5%9B%BD%E9%99%85%E5%A4%A7%E6%95%B0%E6%8D%AE%E4%BA%A4%E6%98%93%E6%89%80%20%E4%BA%A4%E6%98%93&count=20
+2026-05-06 16:06:15.445 | INFO     | __main__:_search_bing:158 -   [exchange] '北京国际大数据交易所 交易' → 10 条
+2026-05-06 16:06:19.457 | INFO     | __main__:_make_request:66 - 请求: https://www.bing.com/search?q=%E4%B8%8A%E6%B5%B7%E6%95%B0%E6%8D%AE%E4%BA%A4%E6%98%93%E6%89%80&count=20
+2026-05-06 16:06:19.870 | INFO     | __main__:_search_bing:158 -   [exchange] '上海数据交易所' → 10 条
+2026-05-06 16:06:23.882 | INFO     | __main__:_make_request:66 - 请求: https://www.bing.com/search?q=%E4%B8%8A%E6%B5%B7%E6%95%B0%E6%8D%AE%E4%BA%A4%E6%98%93%E6%89%80%20%E6%95%B0%E6%8D%AE%E4%BA%A7%E5%93%81&count=20
+2026-05-06 16:06:24.273 | INFO     | __main__:_search_bing:158 -   [exchange] '上海数据交易所 数据产品' → 10 条
+2026-05-06 16:06:28.278 | INFO     | __main__:_make_request:66 - 请求: https://www.bing.com/search?q=%E4%B8%8A%E6%B5%B7%E6%95%B0%E6%8D%AE%E4%BA%A4%E6%98%93%E6%89%80%20%E4%BA%A4%E6%98%93&count=20
+2026-05-06 16:06:29.041 | INFO     | __main__:_search_bing:158 -   [exchange] '上海数据交易所 交易' → 10 条
+2026-05-06 16:06:33.056 | INFO     | __main__:_make_request:66 - 请求: https://www.bing.com/search?q=%E6%B7%B1%E5%9C%B3%E6%95%B0%E6%8D%AE%E4%BA%A4%E6%98%93%E6%89%80&count=20
+2026-05-06 16:06:33.516 | INFO     | __main__:_search_bing:158 -   [exchange] '深圳数据交易所' → 10 条
+2026-05-06 16:06:37.521 | INFO     | __main__:_make_request:66 - 请求: https://www.bing.com/search?q=%E6%B7%B1%E5%9C%B3%E6%95%B0%E6%8D%AE%E4%BA%A4%E6%98%93%E6%89%80%20%E6%95%B0%E6%8D%AE%E4%BA%A7%E5%93%81&count=20
+2026-05-06 16:06:37.964 | INFO     | __main__:_search_bing:158 -   [exchange] '深圳数据交易所 数据产品' → 10 条
+2026-05-06 16:06:41.977 | INFO     | __main__:_make_request:66 - 请求: https://www.bing.com/search?q=%E6%B7%B1%E5%9C%B3%E6%95%B0%E6%8D%AE%E4%BA%A4%E6%98%93%E6%89%80%20%E4%BA%A4%E6%98%93&count=20
+2026-05-06 16:06:42.336 | INFO     | __main__:_search_bing:158 -   [exchange] '深圳数据交易所 交易' → 10 条
+2026-05-06 16:06:46.349 | INFO     | __main__:_make_request:66 - 请求: https://www.bing.com/search?q=%E5%B9%BF%E5%B7%9E%E6%95%B0%E6%8D%AE%E4%BA%A4%E6%98%93%E6%89%80&count=20
+2026-05-06 16:06:46.782 | INFO     | __main__:_search_bing:158 -   [exchange] '广州数据交易所' → 10 条
+2026-05-06 16:06:50.793 | INFO     | __main__:_make_request:66 - 请求: https://www.bing.com/search?q=%E5%B9%BF%E5%B7%9E%E6%95%B0%E6%8D%AE%E4%BA%A4%E6%98%93%E6%89%80%20%E6%95%B0%E6%8D%AE%E4%BA%A7%E5%93%81&count=20
+2026-05-06 16:06:51.146 | INFO     | __main__:_search_bing:158 -   [exchange] '广州数据交易所 数据产品' → 10 条
+2026-05-06 16:06:55.160 | INFO     | __main__:_make_request:66 - 请求: https://www.bing.com/search?q=%E5%B9%BF%E5%B7%9E%E6%95%B0%E6%8D%AE%E4%BA%A4%E6%98%93%E6%89%80%20%E4%BA%A4%E6%98%93&count=20
+2026-05-06 16:06:56.528 | INFO     | __main__:_search_bing:158 -   [exchange] '广州数据交易所 交易' → 10 条
+2026-05-06 16:07:00.542 | INFO     | __main__:_make_request:66 - 请求: https://www.bing.com/search?q=%E8%B4%B5%E9%98%B3%E5%A4%A7%E6%95%B0%E6%8D%AE%E4%BA%A4%E6%98%93%E6%89%80&count=20
+2026-05-06 16:07:00.882 | INFO     | __main__:_search_bing:158 -   [exchange] '贵阳大数据交易所' → 2 条
+2026-05-06 16:07:04.882 | INFO     | __main__:_make_request:66 - 请求: https://www.bing.com/search?q=%E8%B4%B5%E9%98%B3%E5%A4%A7%E6%95%B0%E6%8D%AE%E4%BA%A4%E6%98%93%E6%89%80%20%E6%95%B0%E6%8D%AE%E4%BA%A7%E5%93%81&count=20
+2026-05-06 16:07:05.335 | INFO     | __main__:_search_bing:158 -   [exchange] '贵阳大数据交易所 数据产品' → 10 条
+2026-05-06 16:07:09.344 | INFO     | __main__:_make_request:66 - 请求: https://www.bing.com/search?q=%E8%B4%B5%E9%98%B3%E5%A4%A7%E6%95%B0%E6%8D%AE%E4%BA%A4%E6%98%93%E6%89%80%20%E4%BA%A4%E6%98%93&count=20
+2026-05-06 16:07:09.850 | INFO     | __main__:_search_bing:158 -   [exchange] '贵阳大数据交易所 交易' → 10 条
+2026-05-06 16:07:13.853 | INFO     | __main__:_make_request:66 - 请求: https://www.bing.com/search?q=%E6%B5%B7%E5%8D%97%E5%9B%BD%E9%99%85%E7%9F%A5%E8%AF%86%E4%BA%A7%E6%9D%83%E4%BA%A4%E6%98%93%E6%89%80&count=20
+2026-05-06 16:07:14.245 | INFO     | __main__:_search_bing:158 -   [exchange] '海南国际知识产权交易所' → 10 条
+2026-05-06 16:07:18.258 | INFO     | __main__:_make_request:66 - 请求: https://www.bing.com/search?q=%E6%B5%B7%E5%8D%97%E5%9B%BD%E9%99%85%E7%9F%A5%E8%AF%86%E4%BA%A7%E6%9D%83%E4%BA%A4%E6%98%93%E6%89%80%20%E6%95%B0%E6%8D%AE%E4%BA%A7%E5%93%81&count=20
+2026-05-06 16:07:18.615 | INFO     | __main__:_search_bing:158 -   [exchange] '海南国际知识产权交易所 数据产品' → 10 条
+2026-05-06 16:07:22.624 | INFO     | __main__:_make_request:66 - 请求: https://www.bing.com/search?q=%E6%B5%B7%E5%8D%97%E5%9B%BD%E9%99%85%E7%9F%A5%E8%AF%86%E4%BA%A7%E6%9D%83%E4%BA%A4%E6%98%93%E6%89%80%20%E4%BA%A4%E6%98%93&count=20
+2026-05-06 16:07:22.941 | INFO     | __main__:_search_bing:158 -   [exchange] '海南国际知识产权交易所 交易' → 10 条
+2026-05-06 16:07:26.956 | INFO     | __main__:_make_request:66 - 请求: https://www.bing.com/search?q=%E6%95%B0%E6%8D%AE%E8%B5%84%E4%BA%A7%E5%8C%96%20%E6%A1%88%E4%BE%8B&count=20
+2026-05-06 16:07:27.281 | INFO     | __main__:_search_bing:158 -   [exchange] '数据资产化 案例' → 10 条
+2026-05-06 16:07:31.291 | INFO     | __main__:_make_request:66 - 请求: https://www.bing.com/search?q=%E4%BC%81%E4%B8%9A%E6%95%B0%E6%8D%AE%E8%B5%84%E4%BA%A7%20%E5%85%A5%E8%A1%A8%20%E6%A1%88%E4%BE%8B&count=20
+2026-05-06 16:07:31.595 | INFO     | __main__:_search_bing:158 -   [exchange] '企业数据资产 入表 案例' → 10 条
+2026-05-06 16:07:35.603 | INFO     | __main__:_make_request:66 - 请求: https://www.bing.com/search?q=%E6%95%B0%E6%8D%AE%E4%BA%A7%E5%93%81%20%E6%8C%82%E7%89%8C&count=20
+2026-05-06 16:07:35.940 | INFO     | __main__:_search_bing:158 -   [exchange] '数据产品 挂牌' → 10 条
+2026-05-06 16:07:39.948 | INFO     | __main__:_make_request:66 - 请求: https://www.bing.com/search?q=%E6%95%B0%E6%8D%AE%E4%BA%A4%E6%98%93%20%E6%A1%88%E4%BE%8B&count=20
+2026-05-06 16:07:40.340 | INFO     | __main__:_search_bing:158 -   [exchange] '数据交易 案例' → 10 条
+2026-05-06 16:07:44.345 | INFO     | __main__:_make_request:66 - 请求: https://www.bing.com/search?q=%E6%95%B0%E6%8D%AE%E8%B5%84%E4%BA%A7%20%E8%9E%8D%E8%B5%84%20%E6%A1%88%E4%BE%8B&count=20
+2026-05-06 16:07:44.766 | INFO     | __main__:_search_bing:158 -   [exchange] '数据资产 融资 案例' → 10 条
+2026-05-06 16:07:48.776 | INFO     | __main__:_make_request:66 - 请求: https://www.bing.com/search?q=%E6%95%B0%E6%8D%AE%E4%BA%A7%E5%93%81%20%E4%B8%8A%E6%9E%B6&count=20
+2026-05-06 16:07:49.188 | INFO     | __main__:_search_bing:158 -   [exchange] '数据产品 上架' → 10 条
+2026-05-06 16:07:53.198 | INFO     | __main__:crawl_exchange_sources:345 - 【市场实践】采集完成，共 122 条
+2026-05-06 16:07:53.209 | INFO     | __main__:_save_data:482 - 数据保存: E:\python\demo\demo\collector\data\news_data.json (新增 112 条, 总计 508 条)
+2026-05-06 16:07:53.209 | INFO     | __main__:crawl_insight_sources:354 - ========================================
+2026-05-06 16:07:53.209 | INFO     | __main__:crawl_insight_sources:355 - 【深度观点】采集开始
+2026-05-06 16:07:53.209 | INFO     | __main__:_search_bing:109 - Bing 搜索: category=wechat, site='mp.weixin.qq.com', keywords=29个
+2026-05-06 16:07:53.209 | INFO     | __main__:_make_request:66 - 请求: https://www.bing.com/search?q=site%3Amp.weixin.qq.com%20%E6%95%B0%E6%8D%AE%E8%A6%81%E7%B4%A0%20%E8%A1%8C%E4%B8%9A%E5%88%86%E6%9E%90&count=20
+2026-05-06 16:07:53.561 | INFO     | __main__:_search_bing:158 -   [wechat] '数据要素 行业分析' → 10 条
+2026-05-06 16:07:57.567 | INFO     | __main__:_make_request:66 - 请求: https://www.bing.com/search?q=site%3Amp.weixin.qq.com%20%E6%95%B0%E6%8D%AE%E8%B5%84%E4%BA%A7%E5%8C%96%20%E6%A1%88%E4%BE%8B&count=20
+2026-05-06 16:07:57.853 | INFO     | __main__:_search_bing:158 -   [wechat] '数据资产化 案例' → 10 条
+2026-05-06 16:08:01.860 | INFO     | __main__:_make_request:66 - 请求: https://www.bing.com/search?q=site%3Amp.weixin.qq.com%20%E6%95%B0%E6%8D%AE%E4%BA%A4%E6%98%93%20%E5%B8%82%E5%9C%BA&count=20
+2026-05-06 16:08:02.193 | INFO     | __main__:_search_bing:158 -   [wechat] '数据交易 市场' → 10 条
+2026-05-06 16:08:06.201 | INFO     | __main__:_make_request:66 - 请求: https://www.bing.com/search?q=site%3Amp.weixin.qq.com%20%E6%95%B0%E6%8D%AE%E8%A6%81%E7%B4%A0%20%E8%B6%8B%E5%8A%BF&count=20
+2026-05-06 16:08:06.474 | INFO     | __main__:_search_bing:158 -   [wechat] '数据要素 趋势' → 10 条
+2026-05-06 16:08:10.481 | INFO     | __main__:_make_request:66 - 请求: https://www.bing.com/search?q=site%3Amp.weixin.qq.com%20%E6%95%B0%E6%8D%AE%E8%B5%84%E4%BA%A7%20%E8%9E%8D%E8%B5%84&count=20
+2026-05-06 16:08:10.787 | INFO     | __main__:_search_bing:158 -   [wechat] '数据资产 融资' → 10 条
+2026-05-06 16:08:14.789 | INFO     | __main__:_make_request:66 - 请求: https://www.bing.com/search?q=site%3Amp.weixin.qq.com%20%E6%95%B0%E6%8D%AE%E8%A6%81%E7%B4%A0%20%E6%8A%A5%E5%91%8A&count=20
+2026-05-06 16:08:15.089 | INFO     | __main__:_search_bing:158 -   [wechat] '数据要素 报告' → 10 条
+2026-05-06 16:08:19.091 | INFO     | __main__:_make_request:66 - 请求: https://www.bing.com/search?q=site%3Amp.weixin.qq.com%20%E4%BC%81%E4%B8%9A%E6%95%B0%E6%8D%AE%E8%B5%84%E4%BA%A7%20%E5%AE%9E%E8%B7%B5&count=20
+2026-05-06 16:08:19.396 | INFO     | __main__:_search_bing:158 -   [wechat] '企业数据资产 实践' → 10 条
+2026-05-06 16:08:23.406 | INFO     | __main__:_make_request:66 - 请求: https://www.bing.com/search?q=site%3Amp.weixin.qq.com%20%E6%95%B0%E6%8D%AE%E8%A6%81%E7%B4%A0%20%E8%A7%82%E7%82%B9&count=20
+2026-05-06 16:08:23.727 | INFO     | __main__:_search_bing:158 -   [wechat] '数据要素 观点' → 10 条
+2026-05-06 16:08:27.743 | INFO     | __main__:_make_request:66 - 请求: https://www.bing.com/search?q=site%3Amp.weixin.qq.com%20%E6%95%B0%E6%8D%AE%E8%B5%84%E4%BA%A7%20%E5%85%A5%E8%A1%A8%20%E6%A1%88%E4%BE%8B&count=20
+2026-05-06 16:08:28.153 | INFO     | __main__:_search_bing:158 -   [wechat] '数据资产 入表 案例' → 10 条
+2026-05-06 16:08:32.163 | INFO     | __main__:_make_request:66 - 请求: https://www.bing.com/search?q=site%3Amp.weixin.qq.com%20%E5%85%AC%E5%85%B1%E6%95%B0%E6%8D%AE%E6%8E%88%E6%9D%83%E8%BF%90%E8%90%A5&count=20
+2026-05-06 16:08:32.510 | INFO     | __main__:_search_bing:158 -   [wechat] '公共数据授权运营' → 10 条
+2026-05-06 16:08:36.519 | INFO     | __main__:_make_request:66 - 请求: https://www.bing.com/search?q=site%3Amp.weixin.qq.com%20%E6%95%B0%E6%8D%AE%E8%A6%81%E7%B4%A0%E5%B8%82%E5%9C%BA%E5%8C%96%E9%85%8D%E7%BD%AE&count=20
+2026-05-06 16:08:36.866 | INFO     | __main__:_search_bing:158 -   [wechat] '数据要素市场化配置' → 10 条
+2026-05-06 16:08:40.874 | INFO     | __main__:_make_request:66 - 请求: https://www.bing.com/search?q=site%3Amp.weixin.qq.com%20%E6%95%B0%E6%8D%AE%E8%B5%84%E6%9C%AC%E5%8C%96&count=20
+2026-05-06 16:08:41.182 | INFO     | __main__:_search_bing:158 -   [wechat] '数据资本化' → 10 条
+2026-05-06 16:08:45.190 | INFO     | __main__:_make_request:66 - 请求: https://www.bing.com/search?q=site%3Amp.weixin.qq.com%20%E6%95%B0%E6%8D%AE%E8%B4%A2%E6%94%BF&count=20
+2026-05-06 16:08:45.461 | INFO     | __main__:_search_bing:158 -   [wechat] '数据财政' → 10 条
+2026-05-06 16:08:49.462 | INFO     | __main__:_make_request:66 - 请求: https://www.bing.com/search?q=site%3Amp.weixin.qq.com%20%E6%95%B0%E6%8D%AE%E8%A6%81%E7%B4%A0%E6%B5%81%E9%80%9A&count=20
+2026-05-06 16:08:49.806 | INFO     | __main__:_search_bing:158 -   [wechat] '数据要素流通' → 9 条
+2026-05-06 16:08:53.820 | INFO     | __main__:_make_request:66 - 请求: https://www.bing.com/search?q=site%3Amp.weixin.qq.com%20%E8%B4%A2%E6%94%BF%E9%83%A8%E6%95%B0%E6%8D%AE%E8%B5%84%E4%BA%A7%E5%85%A5%E8%A1%A8&count=20
+2026-05-06 16:08:54.139 | INFO     | __main__:_search_bing:158 -   [wechat] '财政部数据资产入表' → 10 条
+2026-05-06 16:08:58.145 | INFO     | __main__:_make_request:66 - 请求: https://www.bing.com/search?q=site%3Amp.weixin.qq.com%20RWA%E6%95%B0%E6%8D%AE%E8%B5%84%E4%BA%A7&count=20
+2026-05-06 16:08:58.560 | INFO     | __main__:_search_bing:158 -   [wechat] 'RWA数据资产' → 10 条
+2026-05-06 16:09:02.569 | INFO     | __main__:_make_request:66 - 请求: https://www.bing.com/search?q=site%3Amp.weixin.qq.com%20%E6%95%B0%E6%8D%AE%E4%BF%A1%E6%89%98&count=20
+2026-05-06 16:09:02.867 | INFO     | __main__:_search_bing:158 -   [wechat] '数据信托' → 10 条
+2026-05-06 16:09:06.881 | INFO     | __main__:_make_request:66 - 请求: https://www.bing.com/search?q=site%3Amp.weixin.qq.com%20%E6%95%B0%E6%8D%AE%E8%A6%81%E7%B4%A0&count=20
+2026-05-06 16:09:07.243 | INFO     | __main__:_search_bing:158 -   [wechat] '数据要素' → 10 条
+2026-05-06 16:09:11.248 | INFO     | __main__:_make_request:66 - 请求: https://www.bing.com/search?q=site%3Amp.weixin.qq.com%20%E6%95%B0%E6%8D%AE%E8%B5%84%E4%BA%A7%E5%8C%96&count=20
+2026-05-06 16:09:11.566 | INFO     | __main__:_search_bing:158 -   [wechat] '数据资产化' → 10 条
+2026-05-06 16:09:15.570 | INFO     | __main__:_make_request:66 - 请求: https://www.bing.com/search?q=site%3Amp.weixin.qq.com%20%E6%95%B0%E6%8D%AE%E8%B5%84%E4%BA%A7%E5%85%A5%E8%A1%A8&count=20
+2026-05-06 16:09:15.869 | INFO     | __main__:_search_bing:158 -   [wechat] '数据资产入表' → 10 条
+2026-05-06 16:09:19.872 | INFO     | __main__:_make_request:66 - 请求: https://www.bing.com/search?q=site%3Amp.weixin.qq.com%20%E6%95%B0%E6%8D%AE%E7%A1%AE%E6%9D%83&count=20
+2026-05-06 16:09:20.748 | INFO     | __main__:_search_bing:158 -   [wechat] '数据确权' → 10 条
+2026-05-06 16:09:24.761 | INFO     | __main__:_make_request:66 - 请求: https://www.bing.com/search?q=site%3Amp.weixin.qq.com%20%E6%95%B0%E6%8D%AE%E4%BA%A7%E6%9D%83&count=20
+2026-05-06 16:09:25.067 | INFO     | __main__:_search_bing:158 -   [wechat] '数据产权' → 10 条
+2026-05-06 16:09:29.077 | INFO     | __main__:_make_request:66 - 请求: https://www.bing.com/search?q=site%3Amp.weixin.qq.com%20%E6%95%B0%E6%8D%AE%E4%BA%A4%E6%98%93&count=20
+2026-05-06 16:09:29.415 | INFO     | __main__:_search_bing:158 -   [wechat] '数据交易' → 10 条
+2026-05-06 16:09:33.422 | INFO     | __main__:_make_request:66 - 请求: https://www.bing.com/search?q=site%3Amp.weixin.qq.com%20%E6%95%B0%E6%8D%AE%E6%B2%BB%E7%90%86&count=20
+2026-05-06 16:09:33.774 | INFO     | __main__:_search_bing:158 -   [wechat] '数据治理' → 10 条
+2026-05-06 16:09:37.778 | INFO     | __main__:_make_request:66 - 请求: https://www.bing.com/search?q=site%3Amp.weixin.qq.com%20%E5%85%AC%E5%85%B1%E6%95%B0%E6%8D%AE&count=20
+2026-05-06 16:09:38.335 | INFO     | __main__:_search_bing:158 -   [wechat] '公共数据' → 10 条
+2026-05-06 16:09:42.344 | INFO     | __main__:_make_request:66 - 请求: https://www.bing.com/search?q=site%3Amp.weixin.qq.com%20%E4%BC%81%E4%B8%9A%E6%95%B0%E6%8D%AE&count=20
+2026-05-06 16:09:42.758 | INFO     | __main__:_search_bing:158 -   [wechat] '企业数据' → 10 条
+2026-05-06 16:09:46.761 | INFO     | __main__:_make_request:66 - 请求: https://www.bing.com/search?q=site%3Amp.weixin.qq.com%20%E4%B8%AA%E4%BA%BA%E6%95%B0%E6%8D%AE&count=20
+2026-05-06 16:09:47.061 | INFO     | __main__:_search_bing:158 -   [wechat] '个人数据' → 10 条
+2026-05-06 16:09:51.071 | INFO     | __main__:_make_request:66 - 请求: https://www.bing.com/search?q=site%3Amp.weixin.qq.com%20%E6%95%B0%E6%8D%AE%E4%BA%A7%E5%93%81&count=20
+2026-05-06 16:09:51.411 | INFO     | __main__:_search_bing:158 -   [wechat] '数据产品' → 10 条
+2026-05-06 16:09:55.423 | INFO     | __main__:_make_request:66 - 请求: https://www.bing.com/search?q=site%3Amp.weixin.qq.com%20%E6%95%B0%E6%8D%AE%E6%9C%8D%E5%8A%A1&count=20
+2026-05-06 16:09:55.764 | INFO     | __main__:_search_bing:158 -   [wechat] '数据服务' → 10 条
+2026-05-06 16:09:59.771 | INFO     | __main__:_search_bing:109 - Bing 搜索: category=xueqiu, site='xueqiu.com', keywords=25个
+2026-05-06 16:09:59.771 | INFO     | __main__:_make_request:66 - 请求: https://www.bing.com/search?q=site%3Axueqiu.com%20%E6%95%B0%E6%8D%AE%E8%A6%81%E7%B4%A0%20%E8%A1%8C%E4%B8%9A%E5%88%86%E6%9E%90&count=20
+2026-05-06 16:10:00.077 | INFO     | __main__:_search_bing:158 -   [xueqiu] '数据要素 行业分析' → 10 条
+2026-05-06 16:10:04.081 | INFO     | __main__:_make_request:66 - 请求: https://www.bing.com/search?q=site%3Axueqiu.com%20%E6%95%B0%E6%8D%AE%E8%B5%84%E4%BA%A7%E5%8C%96%20%E6%A1%88%E4%BE%8B&count=20
+2026-05-06 16:10:04.399 | INFO     | __main__:_search_bing:158 -   [xueqiu] '数据资产化 案例' → 10 条
+2026-05-06 16:10:08.413 | INFO     | __main__:_make_request:66 - 请求: https://www.bing.com/search?q=site%3Axueqiu.com%20%E6%95%B0%E6%8D%AE%E4%BA%A4%E6%98%93%20%E5%B8%82%E5%9C%BA&count=20
+2026-05-06 16:10:08.754 | INFO     | __main__:_search_bing:158 -   [xueqiu] '数据交易 市场' → 10 条
+2026-05-06 16:10:12.765 | INFO     | __main__:_make_request:66 - 请求: https://www.bing.com/search?q=site%3Axueqiu.com%20%E6%95%B0%E6%8D%AE%E8%A6%81%E7%B4%A0%20%E8%B6%8B%E5%8A%BF&count=20
+2026-05-06 16:10:13.077 | INFO     | __main__:_search_bing:158 -   [xueqiu] '数据要素 趋势' → 10 条
+2026-05-06 16:10:17.090 | INFO     | __main__:_make_request:66 - 请求: https://www.bing.com/search?q=site%3Axueqiu.com%20%E6%95%B0%E6%8D%AE%E8%B5%84%E4%BA%A7%20%E8%9E%8D%E8%B5%84&count=20
+2026-05-06 16:10:17.402 | INFO     | __main__:_search_bing:158 -   [xueqiu] '数据资产 融资' → 10 条
+2026-05-06 16:10:21.403 | INFO     | __main__:_make_request:66 - 请求: https://www.bing.com/search?q=site%3Axueqiu.com%20%E6%95%B0%E6%8D%AE%E8%A6%81%E7%B4%A0%20%E6%8A%A5%E5%91%8A&count=20
+2026-05-06 16:10:21.729 | INFO     | __main__:_search_bing:158 -   [xueqiu] '数据要素 报告' → 10 条
+2026-05-06 16:10:25.737 | INFO     | __main__:_make_request:66 - 请求: https://www.bing.com/search?q=site%3Axueqiu.com%20%E4%BC%81%E4%B8%9A%E6%95%B0%E6%8D%AE%E8%B5%84%E4%BA%A7%20%E5%AE%9E%E8%B7%B5&count=20
+2026-05-06 16:10:26.046 | INFO     | __main__:_search_bing:158 -   [xueqiu] '企业数据资产 实践' → 10 条
+2026-05-06 16:10:30.048 | INFO     | __main__:_make_request:66 - 请求: https://www.bing.com/search?q=site%3Axueqiu.com%20%E6%95%B0%E6%8D%AE%E8%A6%81%E7%B4%A0%20%E8%A7%82%E7%82%B9&count=20
+2026-05-06 16:10:30.377 | INFO     | __main__:_search_bing:158 -   [xueqiu] '数据要素 观点' → 10 条
+2026-05-06 16:10:34.392 | INFO     | __main__:_make_request:66 - 请求: https://www.bing.com/search?q=site%3Axueqiu.com%20%E6%95%B0%E6%8D%AE%E8%B5%84%E4%BA%A7%20%E5%85%A5%E8%A1%A8%20%E6%A1%88%E4%BE%8B&count=20
+2026-05-06 16:10:34.745 | INFO     | __main__:_search_bing:158 -   [xueqiu] '数据资产 入表 案例' → 10 条
+2026-05-06 16:10:38.760 | INFO     | __main__:_make_request:66 - 请求: https://www.bing.com/search?q=site%3Axueqiu.com%20%E6%95%B0%E6%8D%AE%E8%A6%81%E7%B4%A0&count=20
+2026-05-06 16:10:39.077 | INFO     | __main__:_search_bing:158 -   [xueqiu] '数据要素' → 10 条
+2026-05-06 16:10:43.085 | INFO     | __main__:_make_request:66 - 请求: https://www.bing.com/search?q=site%3Axueqiu.com%20%E6%95%B0%E6%8D%AE%E8%B5%84%E4%BA%A7%E5%8C%96&count=20
+2026-05-06 16:10:43.416 | INFO     | __main__:_search_bing:158 -   [xueqiu] '数据资产化' → 10 条
+2026-05-06 16:10:47.431 | INFO     | __main__:_make_request:66 - 请求: https://www.bing.com/search?q=site%3Axueqiu.com%20%E6%95%B0%E6%8D%AE%E8%B5%84%E4%BA%A7%E5%85%A5%E8%A1%A8&count=20
+2026-05-06 16:10:47.770 | INFO     | __main__:_search_bing:158 -   [xueqiu] '数据资产入表' → 10 条
+2026-05-06 16:10:51.783 | INFO     | __main__:_make_request:66 - 请求: https://www.bing.com/search?q=site%3Axueqiu.com%20%E6%95%B0%E6%8D%AE%E7%A1%AE%E6%9D%83&count=20
+2026-05-06 16:10:52.129 | INFO     | __main__:_search_bing:158 -   [xueqiu] '数据确权' → 10 条
+2026-05-06 16:10:56.139 | INFO     | __main__:_make_request:66 - 请求: https://www.bing.com/search?q=site%3Axueqiu.com%20%E6%95%B0%E6%8D%AE%E4%BA%A7%E6%9D%83&count=20
+2026-05-06 16:10:56.538 | INFO     | __main__:_search_bing:158 -   [xueqiu] '数据产权' → 10 条
+2026-05-06 16:11:00.542 | INFO     | __main__:_make_request:66 - 请求: https://www.bing.com/search?q=site%3Axueqiu.com%20%E6%95%B0%E6%8D%AE%E4%BA%A4%E6%98%93&count=20
+2026-05-06 16:11:00.964 | INFO     | __main__:_search_bing:158 -   [xueqiu] '数据交易' → 10 条
+2026-05-06 16:11:04.968 | INFO     | __main__:_make_request:66 - 请求: https://www.bing.com/search?q=site%3Axueqiu.com%20%E6%95%B0%E6%8D%AE%E6%B2%BB%E7%90%86&count=20
+2026-05-06 16:11:05.307 | INFO     | __main__:_search_bing:158 -   [xueqiu] '数据治理' → 10 条
+2026-05-06 16:11:09.317 | INFO     | __main__:_make_request:66 - 请求: https://www.bing.com/search?q=site%3Axueqiu.com%20%E5%85%AC%E5%85%B1%E6%95%B0%E6%8D%AE&count=20
+2026-05-06 16:11:09.651 | INFO     | __main__:_search_bing:158 -   [xueqiu] '公共数据' → 10 条
+2026-05-06 16:11:13.651 | INFO     | __main__:_make_request:66 - 请求: https://www.bing.com/search?q=site%3Axueqiu.com%20%E5%85%AC%E5%85%B1%E6%95%B0%E6%8D%AE%E6%8E%88%E6%9D%83%E8%BF%90%E8%90%A5&count=20
+2026-05-06 16:11:14.172 | INFO     | __main__:_search_bing:158 -   [xueqiu] '公共数据授权运营' → 10 条
+2026-05-06 16:11:18.188 | INFO     | __main__:_make_request:66 - 请求: https://www.bing.com/search?q=site%3Axueqiu.com%20%E6%95%B0%E6%8D%AE%E8%A6%81%E7%B4%A0%E5%B8%82%E5%9C%BA%E5%8C%96%E9%85%8D%E7%BD%AE&count=20
+2026-05-06 16:11:18.484 | INFO     | __main__:_search_bing:158 -   [xueqiu] '数据要素市场化配置' → 10 条
+2026-05-06 16:11:22.494 | INFO     | __main__:_make_request:66 - 请求: https://www.bing.com/search?q=site%3Axueqiu.com%20%E6%95%B0%E6%8D%AE%E8%B5%84%E6%9C%AC%E5%8C%96&count=20
+2026-05-06 16:11:22.853 | INFO     | __main__:_search_bing:158 -   [xueqiu] '数据资本化' → 10 条
+2026-05-06 16:11:26.866 | INFO     | __main__:_make_request:66 - 请求: https://www.bing.com/search?q=site%3Axueqiu.com%20%E6%95%B0%E6%8D%AE%E8%B4%A2%E6%94%BF&count=20
+2026-05-06 16:11:27.604 | INFO     | __main__:_search_bing:158 -   [xueqiu] '数据财政' → 10 条
+2026-05-06 16:11:31.613 | INFO     | __main__:_make_request:66 - 请求: https://www.bing.com/search?q=site%3Axueqiu.com%20%E6%95%B0%E6%8D%AE%E8%A6%81%E7%B4%A0%E6%B5%81%E9%80%9A&count=20
+2026-05-06 16:11:31.980 | INFO     | __main__:_search_bing:158 -   [xueqiu] '数据要素流通' → 9 条
+2026-05-06 16:11:35.991 | INFO     | __main__:_make_request:66 - 请求: https://www.bing.com/search?q=site%3Axueqiu.com%20%E8%B4%A2%E6%94%BF%E9%83%A8%E6%95%B0%E6%8D%AE%E8%B5%84%E4%BA%A7%E5%85%A5%E8%A1%A8&count=20
+2026-05-06 16:11:36.324 | INFO     | __main__:_search_bing:158 -   [xueqiu] '财政部数据资产入表' → 10 条
+2026-05-06 16:11:40.331 | INFO     | __main__:_make_request:66 - 请求: https://www.bing.com/search?q=site%3Axueqiu.com%20RWA%E6%95%B0%E6%8D%AE%E8%B5%84%E4%BA%A7&count=20
+2026-05-06 16:11:40.647 | INFO     | __main__:_search_bing:158 -   [xueqiu] 'RWA数据资产' → 10 条
+2026-05-06 16:11:44.651 | INFO     | __main__:_make_request:66 - 请求: https://www.bing.com/search?q=site%3Axueqiu.com%20%E6%95%B0%E6%8D%AE%E4%BF%A1%E6%89%98&count=20
+2026-05-06 16:11:44.998 | INFO     | __main__:_search_bing:158 -   [xueqiu] '数据信托' → 10 条
+2026-05-06 16:11:49.004 | INFO     | __main__:crawl_insight_sources:380 - 【深度观点】采集完成，共 200 条
+2026-05-06 16:11:49.025 | INFO     | __main__:_save_data:482 - 数据保存: E:\python\demo\demo\collector\data\news_data.json (新增 14 条, 总计 522 条)
+2026-05-06 16:11:49.045 | INFO     | __main__:_save_data:482 - 数据保存: E:\python\demo\demo\collector\data\news_data.json (新增 0 条, 总计 522 条)
+2026-05-06 16:11:49.045 | INFO     | __main__:run:445 - ==================================================
+2026-05-06 16:11:49.045 | INFO     | __main__:run:446 - 采集任务完成
+2026-05-06 16:11:49.046 | INFO     | __main__:run:447 - 总计（去重前）: 773 条
+2026-05-06 16:11:49.046 | INFO     | __main__:run:448 - 去重后: 460 条
+2026-05-06 16:11:49.046 | INFO     | __main__:run:449 - 分类统计: {'policy': 208, 'news': 243, 'exchange': 122, 'insight': 200}
+2026-05-06 16:11:49.046 | INFO     | __main__:run:450 - ==================================================
